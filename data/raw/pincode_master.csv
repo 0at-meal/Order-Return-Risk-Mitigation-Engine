@@ -1,0 +1,2001 @@
+pin_code,city,district,state,tier_classification,urban_rural_flag,latitude,longitude,is_serviceable,region
+216739,Patna,Ratlam,Telangana,Tier-2,Urban,8.67529,75.97585,True,South
+246316,Yamunanagar,Kollam,Delhi,Tier-2,Urban,27.884723,87.624285,True,North
+671858,Tumkur,Jalna,Bihar,Tier-2,Urban,10.347348,80.235733,True,East
+198246,Agartala,Eluru,Maharashtra,Tier-3,Rural,13.903225,82.655303,True,West
+688508,Thoothukudi,Bathinda,Maharashtra,Tier-3,Rural,13.368617,86.846649,True,West
+539898,Bhalswa Jahangir Pur,Tinsukia,Punjab,Rural,Rural,13.951897,85.088705,True,North
+106814,Aligarh,Khora ,Kerala,Metro,Urban,28.487799,72.63012,True,South
+456778,Chittoor,Bhind,Uttar Pradesh,Tier-3,Rural,15.502526,74.244099,True,North
+452944,Gulbarga,Ambala,Kerala,Rural,Rural,10.759677,79.017892,True,South
+988662,Munger,Khandwa,Rajasthan,Rural,Rural,17.286805,75.671105,True,North
+865179,Gandhinagar,Tiruppur,Maharashtra,Rural,Rural,20.404472,71.619959,True,West
+496922,Ratlam,Rajkot,Bihar,Tier-3,Rural,10.127605,76.50217,True,East
+748564,Tiruchirappalli,Tadepalligudem,Telangana,Rural,Rural,31.907197,78.487416,True,South
+838797,Kanpur,Ambala,Delhi,Tier-2,Urban,9.877989,87.176636,True,North
+403445,Berhampore,Meerut,Kerala,Tier-3,Rural,34.600981,92.804214,True,South
+205907,Baranagar,Bikaner,Assam,Metro,Urban,18.263408,81.148899,True,Northeast
+482554,Yamunanagar,Ghaziabad,Assam,Metro,Urban,12.391661,78.30285,True,Northeast
+379946,Pallavaram,Durg,Telangana,Tier-2,Urban,26.949148,87.822882,True,South
+738720,Shivpuri,Latur,Karnataka,Metro,Urban,25.144414,83.490056,True,South
+271339,Alappuzha,Silchar,Delhi,Tier-2,Urban,20.481026,75.828487,True,North
+771088,Anand,Avadi,Bihar,Tier-2,Urban,26.580373,74.36884,True,East
+983794,Chennai,Nagpur,Rajasthan,Metro,Urban,28.744467,69.6222,True,North
+133659,Phusro,Guntur,Assam,Rural,Rural,29.736237,79.633779,True,Northeast
+321231,Tirunelveli,Jalgaon,Karnataka,Metro,Urban,32.654675,84.448221,True,South
+429963,Gorakhpur,Tezpur,Madhya Pradesh,Tier-3,Rural,13.740917,82.477707,True,Central
+774079,Durgapur,Phusro,Bihar,Tier-2,Urban,20.389,75.681525,True,East
+881177,Indore,Ambala,Delhi,Rural,Rural,23.15694,75.619507,True,North
+549245,Shivpuri,Patna,Haryana,Rural,Rural,32.241218,79.582615,True,Central
+245051,Karawal Nagar,Hospet,Delhi,Tier-3,Rural,21.75721,70.636373,True,North
+214975,Thrissur,New Delhi,Maharashtra,Tier-3,Rural,12.126716,72.639478,True,West
+542666,Suryapet,Madurai,Telangana,Metro,Urban,24.103044,79.158252,True,South
+590785,Kumbakonam,Chennai,Haryana,Rural,Rural,22.286087,96.161273,True,Central
+112038,Bhavnagar,Dibrugarh,Assam,Rural,Rural,26.367652,71.322001,True,Northeast
+663054,Barasat,Begusarai,Bihar,Rural,Rural,28.273701,90.289363,True,East
+216970,Parbhani,Karawal Nagar,Rajasthan,Tier-3,Rural,15.924503,72.586575,True,North
+857168,Lucknow,Bardhaman,Maharashtra,Tier-2,Urban,31.648029,75.638282,True,West
+898975,Gwalior,Chapra,Punjab,Rural,Rural,12.823601,94.466207,True,North
+755674,Delhi,Chennai,Assam,Tier-2,Urban,16.058009,86.529535,True,Northeast
+308573,Gorakhpur,Sikar,Haryana,Tier-3,Rural,12.12666,90.112813,True,Central
+916449,Thanjavur,Nellore,Punjab,Metro,Urban,32.90572,94.636311,True,North
+439902,Naihati,Kulti,Haryana,Rural,Rural,21.192354,71.244164,True,Central
+972064,Pimpri-Chinchwad,Rajkot,Rajasthan,Metro,Urban,29.78292,74.944117,True,North
+694916,Davanagere,Davanagere,Delhi,Tier-2,Urban,33.567635,70.48395,True,North
+955662,Surat,Bhavnagar,West Bengal,Tier-3,Rural,9.868738,90.057463,True,East
+231869,Kishanganj,Shivpuri,Kerala,Rural,Rural,11.46657,81.783189,True,South
+273148,Aurangabad,Jhansi,Punjab,Tier-3,Rural,15.156529,93.300558,True,North
+322086,Tiruvottiyur,Dindigul,Uttar Pradesh,Tier-2,Urban,33.080664,89.902691,True,North
+310922,Vijayawada,Kavali,Madhya Pradesh,Metro,Urban,27.249622,79.570777,True,Central
+781446,Bhimavaram,Uluberia,Telangana,Rural,Rural,18.082354,94.088808,True,South
+226882,Thanjavur,Tadipatri,West Bengal,Rural,Rural,14.693452,69.856751,True,East
+716886,Etawah,Chittoor,Maharashtra,Rural,Rural,22.955881,85.064763,True,West
+174441,Ahmedabad,Ongole,Maharashtra,Tier-3,Rural,27.111706,69.707339,True,West
+132938,Panihati,Vasai-Virar,Karnataka,Rural,Rural,31.210156,70.054863,True,South
+392004,Amroha,Solapur,Delhi,Tier-3,Rural,26.0624,74.212867,True,North
+858490,Khammam,Bidar,Tamil Nadu,Tier-3,Rural,33.258884,84.56025,True,South
+354801,Miryalaguda,Kochi,West Bengal,Tier-3,Rural,29.184724,91.417413,True,East
+198907,Thanjavur,Anand,Delhi,Tier-3,Rural,10.617132,80.500484,True,North
+531071,Ratlam,Tiruppur,Uttar Pradesh,Rural,Rural,20.609666,89.1432,True,North
+785197,Katni,Jehanabad,Telangana,Tier-3,Rural,34.572461,70.854118,True,South
+863587,Mumbai,Bhavnagar,Uttar Pradesh,Tier-2,Urban,17.16117,92.988504,True,North
+300896,Ongole,Moradabad,Delhi,Tier-2,Urban,13.135641,81.009793,True,North
+292401,Dehradun,Siliguri,Uttar Pradesh,Metro,Urban,15.520719,75.244387,True,North
+179046,Solapur,Singrauli,Bihar,Tier-3,Rural,19.96453,92.979124,True,East
+202664,Bhind,Kadapa,Punjab,Tier-2,Urban,9.365885,96.979192,True,North
+115474,Bulandshahr,Suryapet,Assam,Metro,Urban,34.162899,94.864643,True,Northeast
+347861,Nagpur,Tadipatri,Assam,Tier-3,Rural,12.4904,82.083593,True,Northeast
+520521,Tirupati,Pune,Delhi,Tier-3,Rural,32.365957,72.774477,True,North
+509386,Lucknow,Nanded,Maharashtra,Rural,Rural,15.160483,90.738047,True,West
+399105,Dewas,Sagar,West Bengal,Tier-3,Rural,19.421202,95.762212,True,East
+682765,Moradabad,Gandhinagar,Kerala,Rural,Rural,25.870525,82.113471,True,South
+411120,Mysore,Bareilly,Delhi,Rural,Rural,13.877924,69.696015,True,North
+668532,Korba,Avadi,Madhya Pradesh,Rural,Rural,9.645854,77.094539,True,Central
+712554,Indore,Davanagere,Maharashtra,Tier-3,Rural,20.87329,94.662227,True,West
+265080,Raurkela Industrial Township,Mahbubnagar,Punjab,Tier-2,Urban,9.535749,82.727026,True,North
+294851,Ramgarh,Bulandshahr,Assam,Rural,Rural,9.850076,69.970865,True,Northeast
+346629,Motihari,Karnal,Assam,Tier-2,Urban,18.90194,95.306288,True,Northeast
+358175,Jammu,Dewas,Haryana,Tier-2,Urban,23.630815,69.152508,True,Central
+539589,Pune,Bidar,Karnataka,Tier-3,Rural,25.749075,84.391581,True,South
+373432,Morbi,Morena,Rajasthan,Metro,Urban,13.514998,88.769562,True,North
+378517,Dindigul,Ongole,Delhi,Rural,Rural,18.686218,87.479016,True,North
+579434,Nadiad,Kochi,Gujarat,Tier-3,Rural,16.536784,89.80407,True,West
+109767,Bongaigaon,Phagwara,Karnataka,Tier-3,Rural,20.373709,96.955179,True,South
+176819,Purnia,Satna,Karnataka,Tier-3,Rural,22.516129,82.670656,True,South
+465962,Madurai,Thoothukudi,Tamil Nadu,Tier-3,Rural,31.783333,93.498837,True,South
+398830,Erode,Dharmavaram,Rajasthan,Metro,Urban,12.259164,92.178604,True,North
+417212,Phusro,Saharsa,Madhya Pradesh,Tier-3,Rural,24.5153,96.629759,True,Central
+654634,Amroha,Dharmavaram,Telangana,Tier-3,Rural,8.211224,91.69602,True,South
+795613,Varanasi,Katihar,Gujarat,Tier-3,Rural,10.796836,93.465682,True,West
+221035,Thrissur,Sasaram,Gujarat,Rural,Rural,32.022243,89.530084,True,West
+385577,Latur,Amritsar,Tamil Nadu,Tier-2,Urban,15.607419,74.10826,True,South
+313487,Bikaner,Mahbubnagar,Rajasthan,Tier-2,Urban,26.562422,92.734472,True,North
+612262,Surat,Thrissur,Punjab,Tier-2,Urban,14.780274,94.336612,True,North
+196781,Ballia,Kurnool,Maharashtra,Tier-2,Urban,25.12568,92.051095,True,West
+103717,Ramgarh,Katihar,Maharashtra,Rural,Rural,17.006027,71.79377,True,West
+269430,Tinsukia,Durgapur,Gujarat,Rural,Rural,28.013235,83.998732,True,West
+688153,Vijayawada,Hazaribagh,Uttar Pradesh,Tier-2,Urban,8.261082,70.182072,True,North
+824586,Medininagar,Thiruvananthapuram,Bihar,Tier-3,Rural,32.406071,83.822118,True,East
+487151,Agra,Patiala,Assam,Tier-3,Rural,23.727758,72.29472,True,Northeast
+143860,Haldia,Berhampore,Tamil Nadu,Tier-2,Urban,16.322975,94.070463,True,South
+141832,Sambhal,Durg,Kerala,Tier-2,Urban,32.270965,74.09222,True,South
+799330,Ramagundam,Rajahmundry,Delhi,Rural,Rural,10.775428,90.623371,True,North
+526117,Amaravati,Dibrugarh,Bihar,Tier-3,Rural,34.2936,89.734851,True,East
+348237,Nangloi Jat,Mau,Bihar,Rural,Rural,31.344354,96.309975,True,East
+285652,Kurnool,Bidhannagar,Kerala,Tier-2,Urban,31.798238,68.718804,True,South
+448321,Bhusawal,Amroha,Madhya Pradesh,Tier-3,Rural,29.124435,79.939682,True,Central
+870763,Uluberia,Mahbubnagar,Telangana,Tier-2,Urban,29.890232,75.737366,True,South
+835343,Belgaum,Udaipur,Kerala,Tier-2,Urban,10.918582,93.292837,True,South
+593554,Gangtok,Kulti,Assam,Tier-3,Rural,14.00571,91.681012,True,Northeast
+466643,Mehsana,Rourkela,West Bengal,Tier-2,Urban,16.240153,91.065019,True,East
+333752,Sasaram,Nandyal,Delhi,Tier-2,Urban,8.63894,73.600764,True,North
+392136,Bhavnagar,Khora ,Rajasthan,Tier-2,Urban,31.337529,96.039784,True,North
+468203,Phagwara,Ahmednagar,Gujarat,Metro,Urban,25.320007,79.590673,True,West
+662262,Patiala,Shahjahanpur,Assam,Tier-3,Rural,16.941046,68.800416,True,Northeast
+373903,Hapur,Muzaffarpur,Bihar,Tier-3,Rural,12.821331,95.913495,True,East
+140115,Durgapur,Nashik,Gujarat,Metro,Urban,10.926869,80.602349,True,West
+924629,Shivpuri,Eluru,Madhya Pradesh,Tier-2,Urban,16.469287,85.580057,True,Central
+221263,Panihati,Coimbatore,Punjab,Metro,Urban,18.400277,84.721053,True,North
+146542,Katihar,Coimbatore,Gujarat,Tier-3,Rural,27.137203,68.049047,True,West
+945687,Khammam,Guntur,Bihar,Metro,Urban,22.538204,88.86347,True,East
+872840,Satara,Gandhidham,Madhya Pradesh,Rural,Rural,26.10697,78.562423,True,Central
+796503,Coimbatore,Guwahati,Karnataka,Metro,Urban,32.860813,86.071507,True,South
+989208,Lucknow,Karawal Nagar,Telangana,Tier-2,Urban,11.364884,94.101358,True,South
+424308,Ambattur,Pimpri-Chinchwad,Punjab,Rural,Rural,26.006108,77.459304,True,North
+410016,Gudivada,Noida,Madhya Pradesh,Tier-3,Rural,22.969137,73.563363,True,Central
+497562,Sagar,Rajpur Sonarpur,Telangana,Metro,Urban,26.287585,94.181361,True,South
+696750,Ludhiana,Tirupati,Haryana,Rural,Rural,16.125647,83.890179,True,Central
+418635,Karaikudi,Bahraich,Maharashtra,Tier-3,Rural,15.74667,80.466756,True,West
+736130,Bidar,Siliguri,Haryana,Rural,Rural,25.677052,81.484658,True,Central
+808446,Adoni,Jorhat,West Bengal,Tier-3,Rural,13.769938,81.722399,True,East
+934692,Berhampur,Bathinda,Bihar,Tier-3,Rural,27.870959,87.106672,True,East
+640490,Bhavnagar,Karnal,Gujarat,Rural,Rural,25.924054,85.958563,True,West
+958179,Dharmavaram,Patiala,Karnataka,Tier-2,Urban,33.703991,74.811189,True,South
+335552,Tiruchirappalli,Dehri,Gujarat,Tier-3,Rural,29.777198,72.273265,True,West
+356736,Maheshtala,Thoothukudi,Maharashtra,Tier-3,Rural,34.566273,85.726945,True,West
+176365,Gangtok,Ramagundam,Kerala,Metro,Urban,20.296237,93.69797,True,South
+303880,Dewas,Navi Mumbai,Haryana,Metro,Urban,27.39534,79.135376,True,Central
+355836,Kakinada,Miryalaguda,Uttar Pradesh,Metro,Urban,11.984426,87.94105,True,North
+887443,Bettiah,Sultan Pur Majra,Bihar,Tier-3,Rural,31.231895,93.678491,True,East
+545798,Hubli–Dharwad,Phusro,Kerala,Tier-3,Rural,13.908711,91.319186,True,South
+643118,Bhilwara,Surendranagar Dudhrej,Madhya Pradesh,Tier-3,Rural,20.542847,84.164768,True,Central
+989545,Mahbubnagar,Bongaigaon,Bihar,Metro,Urban,11.276682,71.866834,True,East
+800005,Satna,Kavali,West Bengal,Tier-3,Rural,22.340561,84.208833,True,East
+891937,Jalna,Jamnagar,Rajasthan,Rural,Rural,32.0685,85.766917,True,North
+629298,Kumbakonam,Rourkela,Madhya Pradesh,Tier-2,Urban,19.522,94.298787,True,Central
+266889,Thane,Shimla,West Bengal,Tier-3,Rural,28.078697,81.765559,True,East
+888295,Ratlam,Ahmednagar,Gujarat,Rural,Rural,14.675473,86.492182,True,West
+915451,Jorhat,Satara,Kerala,Rural,Rural,22.075095,86.175705,True,South
+561239,Guna,Chittoor,Gujarat,Tier-3,Rural,10.092051,76.286116,True,West
+452161,Anantapur,Korba,Gujarat,Rural,Rural,16.632158,83.664414,True,West
+258157,Jaunpur,Panchkula,Tamil Nadu,Tier-2,Urban,14.24406,88.124545,True,South
+324345,Kolhapur,Bhilwara,Madhya Pradesh,Rural,Rural,9.734179,79.820382,True,Central
+588557,Dindigul,Indore,Punjab,Tier-2,Urban,19.225904,73.998197,True,North
+508396,Katni,Jalna,Uttar Pradesh,Tier-2,Urban,32.430639,84.938303,True,North
+120480,Bellary,New Delhi,Madhya Pradesh,Metro,Urban,31.131765,90.202243,True,Central
+600149,Saharsa,Jhansi,Uttar Pradesh,Rural,Rural,8.159194,78.201005,True,North
+508930,Erode,Sirsa,Kerala,Tier-3,Rural,31.043095,95.64948,True,South
+664365,Jamnagar,Shivpuri,Uttar Pradesh,Tier-2,Urban,28.182923,83.837837,True,North
+331251,Vijayanagaram,Kozhikode,Haryana,Tier-2,Urban,21.182196,75.915124,True,Central
+130434,Vellore,Tadepalligudem,West Bengal,Rural,Rural,18.499144,87.397335,True,East
+523956,Mysore,Phagwara,Kerala,Rural,Rural,27.552897,92.374664,True,South
+233827,Jalandhar,Guwahati,Bihar,Tier-3,Rural,34.479493,83.489585,True,East
+513160,Morena,Gopalpur,Bihar,Tier-3,Rural,23.981105,87.226993,True,East
+773971,Jabalpur,Rohtak,Karnataka,Tier-3,Rural,19.572545,93.138689,True,South
+152727,Bhilai,Kharagpur,Tamil Nadu,Tier-2,Urban,15.02422,77.493227,True,South
+442722,Tiruppur,Ichalkaranji,West Bengal,Rural,Rural,17.112515,93.50956,True,East
+888539,Delhi,Latur,Gujarat,Metro,Urban,33.682511,80.22538,True,West
+185884,Ahmednagar,Jalgaon,Assam,Tier-3,Rural,20.698285,89.721704,True,Northeast
+466960,Warangal,Gopalpur,Maharashtra,Tier-2,Urban,14.053998,69.989933,True,West
+142213,Jabalpur,Kota,Telangana,Tier-3,Rural,28.364297,95.53874,True,South
+979995,Navi Mumbai,Maheshtala,Delhi,Tier-3,Rural,8.55026,72.419088,True,North
+596564,Jamalpur,Katni,Tamil Nadu,Tier-3,Rural,26.075389,84.355118,True,South
+587623,Shivpuri,Tiruchirappalli,Delhi,Metro,Urban,26.885554,90.240045,True,North
+735324,Guntakal,Visakhapatnam,Tamil Nadu,Tier-3,Rural,24.395682,89.689844,True,South
+915573,Amaravati,Surat,Karnataka,Tier-2,Urban,30.121132,95.976902,True,South
+706794,Bellary,Jaipur,Karnataka,Tier-2,Urban,8.693317,77.04676,True,South
+493537,Gandhidham,Malegaon,Telangana,Metro,Urban,18.70967,88.735426,True,South
+720859,Khammam,Bhind,Karnataka,Rural,Rural,26.646589,86.190029,True,South
+831059,Aligarh,Vellore,Karnataka,Tier-3,Rural,28.856984,92.658504,True,South
+944657,Gudivada,Baranagar,Haryana,Tier-3,Rural,11.268487,96.531486,True,Central
+143064,Singrauli,Chittoor,Kerala,Tier-3,Rural,17.374502,80.422962,True,South
+172306,Phagwara,Kirari Suleman Nagar,Rajasthan,Tier-3,Rural,21.660941,77.895704,True,North
+540463,Hindupur,Satara,Assam,Tier-3,Rural,30.202935,71.060627,True,Northeast
+766459,Panipat,Rewa,Rajasthan,Tier-2,Urban,32.072525,81.332441,True,North
+556641,Jamalpur,Kadapa,Tamil Nadu,Tier-2,Urban,12.755698,83.130656,True,South
+383201,Katni,Dehri,Telangana,Tier-3,Rural,24.629634,94.668912,True,South
+606983,Proddatur,Naihati,Kerala,Tier-3,Rural,20.551592,91.946303,True,South
+381433,Fatehpur,Amroha,Haryana,Rural,Rural,16.702224,75.11936,True,Central
+190872,Durgapur,Mango,Bihar,Rural,Rural,15.531063,81.073258,True,East
+587282,Mau,Kulti,Kerala,Tier-2,Urban,23.38594,87.377466,True,South
+130094,Tiruvottiyur,Surat,Rajasthan,Metro,Urban,21.346276,77.425411,True,North
+322423,Machilipatnam,Madhyamgram,West Bengal,Tier-3,Rural,17.580274,75.49222,True,East
+725113,Pudukkottai,Tiruppur,Gujarat,Tier-2,Urban,26.931961,76.011789,True,West
+641722,Tadipatri,Khora ,Maharashtra,Metro,Urban,33.59769,70.482776,True,West
+526170,Hubli–Dharwad,Mysore,Madhya Pradesh,Rural,Rural,21.191602,89.986775,True,Central
+599219,Latur,Shivpuri,Madhya Pradesh,Tier-2,Urban,25.439378,82.233819,True,Central
+118080,Imphal,Warangal,Kerala,Rural,Rural,10.51244,74.426296,True,South
+355123,Pondicherry,Erode,Madhya Pradesh,Tier-3,Rural,16.267563,84.865112,True,Central
+680358,Kolhapur,Varanasi,West Bengal,Rural,Rural,22.334892,80.339611,True,East
+677124,Giridih,Ramagundam,Madhya Pradesh,Tier-2,Urban,16.931365,88.382793,True,Central
+421517,Bareilly,Gandhinagar,Gujarat,Tier-2,Urban,14.787899,71.499021,True,West
+430876,Mahbubnagar,Bongaigaon,Delhi,Tier-3,Rural,11.227978,83.540055,True,North
+823688,Warangal,Asansol,Kerala,Tier-2,Urban,12.999046,74.275155,True,South
+389930,Begusarai,Morbi,West Bengal,Tier-2,Urban,27.563795,96.321604,True,East
+725780,Gopalpur,Panipat,Punjab,Tier-2,Urban,15.640965,70.915257,True,North
+410636,Mysore,Bhopal,Delhi,Tier-2,Urban,14.142045,73.203805,True,North
+842411,Patiala,Raurkela Industrial Township,Maharashtra,Tier-2,Urban,22.421647,75.955028,True,West
+680238,Chennai,Malegaon,Maharashtra,Rural,Rural,15.887689,95.378599,True,West
+889359,Guwahati,Anand,Telangana,Tier-2,Urban,21.253725,93.308872,True,South
+398151,Adoni,Bulandshahr,Haryana,Metro,Urban,20.673718,80.773595,True,Central
+153872,Malegaon,Amritsar,Tamil Nadu,Tier-3,Rural,14.816917,92.989966,True,South
+962050,Anantapuram,Ratlam,Karnataka,Rural,Rural,9.764273,82.26065,True,South
+760021,Salem,Bangalore,Haryana,Tier-2,Urban,26.534177,72.400083,True,Central
+690180,Mumbai,Kozhikode,Kerala,Metro,Urban,33.626392,70.470246,True,South
+224205,Deoghar,Kolhapur,Delhi,Tier-3,Rural,23.067972,80.069047,True,North
+929151,Bilaspur,Danapur,Haryana,Rural,Rural,24.697296,90.495113,True,Central
+572398,Satna,Begusarai,Uttar Pradesh,Rural,Rural,32.529618,76.623241,True,North
+549660,North Dumdum,Anantapur,Haryana,Tier-3,Rural,16.245267,86.009792,True,Central
+876039,Aurangabad,Jorhat,Haryana,Tier-2,Urban,10.679307,90.119376,True,Central
+321275,Bellary,Salem,Telangana,Tier-3,Rural,15.145445,70.354436,True,South
+282256,Nagpur,Mahbubnagar,Delhi,Metro,Urban,22.903791,72.539446,True,North
+572387,Tadepalligudem,Proddatur,Uttar Pradesh,Tier-3,Rural,26.613021,81.627462,True,North
+342720,Narasaraopet,Tadipatri,Maharashtra,Tier-3,Rural,15.778832,76.198833,True,West
+576086,Karimnagar,Madhyamgram,Assam,Rural,Rural,9.921854,74.76929,True,Northeast
+926097,Patiala,Amravati,Gujarat,Tier-2,Urban,29.363689,85.103898,True,West
+307428,Madurai,Saharsa,Kerala,Metro,Urban,19.478752,83.792309,True,South
+256226,Sambalpur,Lucknow,Telangana,Tier-3,Rural,32.527109,91.972304,True,South
+162535,Udaipur,Sirsa,Karnataka,Tier-3,Rural,12.479915,76.920743,True,South
+964278,Panipat,Panchkula,Madhya Pradesh,Rural,Rural,23.36859,76.369707,True,Central
+591465,Jodhpur,Satna,Karnataka,Tier-2,Urban,26.594306,88.292277,True,South
+624783,Belgaum,Saharanpur,Gujarat,Tier-2,Urban,22.579502,80.695007,True,West
+141797,Korba,Kavali,Haryana,Tier-3,Rural,32.014418,89.301484,True,Central
+362529,Mira-Bhayandar,Bikaner,Haryana,Tier-2,Urban,8.698352,74.638808,True,Central
+976566,Dhanbad,Thoothukudi,Telangana,Rural,Rural,31.233956,85.026565,True,South
+901909,Kirari Suleman Nagar,Ludhiana,Maharashtra,Tier-3,Rural,26.151603,75.81582,True,West
+900177,Alappuzha,Mirzapur,Maharashtra,Rural,Rural,28.419258,81.644524,True,West
+563711,Fatehpur,Danapur,Telangana,Tier-3,Rural,32.733965,73.263185,True,South
+557058,Firozabad,Aurangabad,Haryana,Rural,Rural,25.139187,82.260048,True,Central
+592841,Guntakal,Latur,Karnataka,Tier-2,Urban,17.394949,77.665943,True,South
+209680,Pudukkottai,Katni,Telangana,Rural,Rural,31.158794,77.564306,True,South
+619536,Saharsa,Jamalpur,Madhya Pradesh,Tier-2,Urban,15.78188,95.410613,True,Central
+897441,Dhanbad,Berhampur,Assam,Tier-3,Rural,22.852608,81.189951,True,Northeast
+364659,Malda,Shivpuri,Rajasthan,Tier-2,Urban,16.728392,96.135357,True,North
+639593,Pune,Udupi,Uttar Pradesh,Tier-3,Rural,30.273034,68.033381,True,North
+668950,Bally,Jamnagar,Assam,Tier-2,Urban,20.473361,69.571918,True,Northeast
+479353,Guntakal,Raebareli,Punjab,Tier-2,Urban,24.811115,82.4563,True,North
+896907,Belgaum,Bhagalpur,West Bengal,Rural,Rural,9.393518,75.744631,True,East
+402020,Kottayam,Pali,Tamil Nadu,Tier-2,Urban,19.829135,88.249251,True,South
+130271,Junagadh,Jalgaon,Karnataka,Rural,Rural,34.274964,85.657278,True,South
+844261,Aurangabad,Jalna,Delhi,Rural,Rural,12.27621,83.974331,True,North
+527809,Bijapur,Bikaner,Punjab,Metro,Urban,10.516648,96.775457,True,North
+218972,Morbi,Erode,Bihar,Tier-3,Rural,20.459093,71.406518,True,East
+261450,Nanded,New Delhi,Assam,Tier-2,Urban,21.456139,88.781496,True,Northeast
+839677,Alwar,Loni,Punjab,Metro,Urban,15.382472,92.206994,True,North
+355570,Karnal,Bhilai,West Bengal,Tier-3,Rural,20.333235,72.194617,True,East
+728492,Dhule,Thane,Delhi,Rural,Rural,21.722504,93.500461,True,North
+173201,Saharsa,Danapur,Assam,Metro,Urban,15.45868,90.910179,True,Northeast
+456385,Pondicherry,Hajipur,Uttar Pradesh,Tier-3,Rural,33.224707,82.724393,True,North
+102689,Tirunelveli,Guntakal,Assam,Tier-3,Rural,15.636653,76.65812,True,Northeast
+708093,Guna,Vadodara,Haryana,Rural,Rural,34.970363,82.19957,True,Central
+568238,Khora ,Mango,Tamil Nadu,Metro,Urban,22.541676,78.008594,True,South
+899929,Mira-Bhayandar,Morena,Punjab,Tier-3,Rural,22.672612,81.204994,True,North
+297816,Bidhannagar,Tumkur,Rajasthan,Tier-3,Rural,34.480915,74.925361,True,North
+344907,Jalgaon,Kolhapur,Uttar Pradesh,Tier-3,Rural,31.11235,79.912478,True,North
+880879,Katihar,Sirsa,Rajasthan,Rural,Rural,20.770359,94.489475,True,North
+504832,Tezpur,Suryapet,Uttar Pradesh,Rural,Rural,34.687178,90.979416,True,North
+259493,Tiruvottiyur,Dhanbad,Telangana,Metro,Urban,21.373874,69.073569,True,South
+718849,Patna,Kollam,Punjab,Tier-3,Rural,16.963857,70.910573,True,North
+561694,Anantapur,Pondicherry,Assam,Tier-2,Urban,10.692216,94.402809,True,Northeast
+857537,Rourkela,Udaipur,Maharashtra,Tier-2,Urban,11.892196,93.257056,True,West
+178463,Ongole,Kharagpur,Tamil Nadu,Tier-3,Rural,20.676246,96.106905,True,South
+753534,Ichalkaranji,Bhagalpur,Rajasthan,Tier-2,Urban,26.703024,86.845263,True,North
+444525,Katihar,Etawah,Assam,Tier-3,Rural,31.013216,92.920923,True,Northeast
+432043,Pimpri-Chinchwad,Srinagar,Uttar Pradesh,Rural,Rural,24.923578,93.735722,True,North
+667296,Hindupur,Dehri,West Bengal,Metro,Urban,8.969276,69.984202,True,East
+817644,Jammu,Tumkur,Telangana,Rural,Rural,32.865086,96.925352,True,South
+194769,Kurnool,Kadapa,Madhya Pradesh,Tier-3,Rural,19.71723,70.854851,True,Central
+838083,New Delhi,Chapra,Telangana,Tier-3,Rural,31.559639,80.866678,True,South
+414012,Rourkela,Jamshedpur,Madhya Pradesh,Rural,Rural,32.39245,69.333738,True,Central
+158845,Dibrugarh,Jhansi,Kerala,Tier-2,Urban,15.92093,78.870392,True,South
+356059,Kavali,Bilaspur,Tamil Nadu,Tier-3,Rural,22.341491,84.411914,True,South
+288803,Gudivada,Gandhinagar,Kerala,Tier-3,Rural,12.589559,70.290082,True,South
+501126,Lucknow,Thanjavur,Assam,Tier-2,Urban,24.73218,74.984064,True,Northeast
+711484,Kumbakonam,Noida,Bihar,Rural,Rural,11.864178,81.373347,True,East
+581894,Darbhanga,Baranagar,Gujarat,Rural,Rural,14.893821,68.272526,True,West
+587853,Khandwa,Sasaram,Kerala,Metro,Urban,32.332654,87.650716,True,South
+177449,Arrah,Warangal,Tamil Nadu,Metro,Urban,19.926704,78.021403,True,South
+413685,Loni,Kumbakonam,Haryana,Tier-3,Rural,25.251345,80.304959,True,Central
+579027,Munger,Panipat,Gujarat,Metro,Urban,30.823206,73.777293,True,West
+994787,Orai,Etawah,Uttar Pradesh,Tier-3,Rural,21.046618,74.878965,True,North
+476395,Bangalore,Imphal,Haryana,Metro,Urban,23.519922,96.788069,True,Central
+123005,Vadodara,Machilipatnam,Gujarat,Tier-3,Rural,34.404501,87.088665,True,West
+108491,Ahmedabad,Davanagere,Gujarat,Metro,Urban,23.280083,87.888185,True,West
+151426,Tadepalligudem,Thane,Madhya Pradesh,Tier-2,Urban,32.586658,89.609992,True,Central
+400096,Bhilai,Faridabad,Assam,Tier-3,Rural,28.945006,74.673433,True,Northeast
+469435,Bhiwani,Srinagar,Kerala,Tier-3,Rural,13.913123,73.513828,True,South
+810687,Korba,Kumbakonam,Gujarat,Rural,Rural,28.400588,90.256652,True,West
+979060,Lucknow,Belgaum,Telangana,Rural,Rural,11.693039,70.817754,True,South
+777737,Durgapur,Bhagalpur,Telangana,Tier-2,Urban,9.064409,90.869704,True,South
+707727,Jaunpur,Hubli–Dharwad,Maharashtra,Metro,Urban,17.851253,71.810942,True,West
+409445,Tenali,Meerut,Bihar,Rural,Rural,16.821416,80.04959,True,East
+238579,Firozabad,Sultan Pur Majra,Delhi,Rural,Rural,29.235846,93.417357,True,North
+656639,Sikar,Nadiad,Rajasthan,Rural,Rural,21.548459,75.903293,True,North
+369452,Purnia,Nizamabad,Tamil Nadu,Metro,Urban,32.679322,95.381447,True,South
+409478,Hubli–Dharwad,Chapra,Kerala,Rural,Rural,28.157102,77.822742,True,South
+591081,Agartala,Surat,Karnataka,Tier-2,Urban,33.998119,72.081953,True,South
+809176,Mathura,Saharanpur,Delhi,Tier-3,Rural,27.553851,96.418325,True,North
+943671,Silchar,Aligarh,Assam,Rural,Rural,23.047441,70.618783,True,Northeast
+114594,Ratlam,Kumbakonam,Uttar Pradesh,Tier-2,Urban,15.140382,71.584073,True,North
+805511,Tenali,Coimbatore,Rajasthan,Rural,Rural,28.223313,75.602681,True,North
+962367,Surendranagar Dudhrej,Katihar,Uttar Pradesh,Tier-2,Urban,25.24083,78.772736,True,North
+345180,Mumbai,Hapur,Telangana,Rural,Rural,20.729875,85.966859,True,South
+443939,Barasat,Burhanpur,Punjab,Tier-2,Urban,32.71191,74.419649,True,North
+766269,Siwan,Bidhannagar,Karnataka,Rural,Rural,30.244094,94.372242,True,South
+780776,Bhalswa Jahangir Pur,Jabalpur,Gujarat,Metro,Urban,19.023988,72.053533,True,West
+419149,Jaunpur,Kavali,Maharashtra,Tier-3,Rural,34.890039,71.367494,True,West
+663658,Warangal,Jamshedpur,Delhi,Tier-3,Rural,11.662929,81.155669,True,North
+879238,Junagadh,Pali,Telangana,Tier-3,Rural,26.805068,83.665582,True,South
+878325,Tirupati,Nizamabad,Haryana,Tier-2,Urban,27.618177,93.677,True,Central
+203831,Rewa,Bellary,Telangana,Tier-3,Rural,30.509713,85.853914,True,South
+134305,Raiganj,Khora ,Gujarat,Tier-2,Urban,26.637578,74.300821,True,West
+347582,Ramagundam,Motihari,West Bengal,Tier-3,Rural,31.097155,70.881284,True,East
+485178,Hajipur,Darbhanga,Telangana,Tier-2,Urban,22.700578,96.357433,True,South
+163491,Junagadh,Sikar,Rajasthan,Rural,Rural,18.74977,73.504448,True,North
+989227,Pondicherry,Tumkur,Karnataka,Metro,Urban,30.253159,70.658529,True,South
+772875,Akola,Allahabad,Delhi,Tier-2,Urban,25.266309,96.161706,True,North
+925013,Sagar,Ozhukarai,Maharashtra,Tier-2,Urban,17.004747,96.675806,True,West
+692002,Secunderabad,Rajahmundry,Kerala,Tier-3,Rural,13.540551,92.064717,True,South
+317220,Loni,Serampore,Punjab,Tier-2,Urban,23.832343,91.578536,True,North
+444519,Aizawl,Gaya,Delhi,Tier-3,Rural,28.907952,90.870669,True,North
+102973,Buxar,Khora ,Haryana,Rural,Rural,15.486421,96.536816,True,Central
+666456,Sultan Pur Majra,Shimoga,Tamil Nadu,Tier-3,Rural,14.767663,73.060417,True,South
+127032,Arrah,Vijayawada,Telangana,Tier-3,Rural,11.558687,78.389026,True,South
+349489,Chittoor,Lucknow,Kerala,Metro,Urban,23.899029,68.457651,True,South
+154944,Salem,Mysore,Gujarat,Tier-3,Rural,11.422481,80.207856,True,West
+881886,Kharagpur,Bihar Sharif,Karnataka,Tier-2,Urban,9.716067,80.999981,True,South
+638169,Aurangabad,Mysore,Rajasthan,Rural,Rural,24.028982,81.108157,True,North
+744986,Kottayam,Burhanpur,Delhi,Tier-2,Urban,9.170856,90.713583,True,North
+790909,Kharagpur,Kollam,Assam,Tier-3,Rural,22.079183,81.283233,True,Northeast
+163780,Nagercoil,Mehsana,Maharashtra,Tier-2,Urban,34.961842,92.571658,True,West
+819425,Meerut,Darbhanga,Uttar Pradesh,Rural,Rural,10.914969,88.659638,True,North
+177060,Purnia,Panipat,West Bengal,Metro,Urban,32.280203,77.341243,True,East
+168872,Bardhaman,Bongaigaon,Tamil Nadu,Tier-3,Rural,11.407173,86.105207,True,South
+674993,Dhule,Muzaffarpur,Haryana,Metro,Urban,27.228126,79.046228,True,Central
+656329,Sambalpur,Ramagundam,Haryana,Tier-3,Rural,15.962239,82.660981,True,Central
+203996,Proddatur,Nadiad,Uttar Pradesh,Rural,Rural,29.413595,71.318008,True,North
+782535,Jalandhar,Shivpuri,Telangana,Tier-3,Rural,31.698068,83.988722,True,South
+325468,Moradabad,Mehsana,Assam,Tier-3,Rural,19.611888,93.75464,True,Northeast
+455395,Hapur,Suryapet,Uttar Pradesh,Rural,Rural,30.340319,79.563175,True,North
+199704,Suryapet,Gorakhpur,Madhya Pradesh,Tier-3,Rural,16.438805,77.063184,True,Central
+492483,Pudukkottai,Hyderabad,Gujarat,Tier-3,Rural,33.746998,87.91781,True,West
+170394,Ujjain,Kishanganj,West Bengal,Tier-3,Rural,10.463069,70.475566,True,East
+201255,North Dumdum,Thiruvananthapuram,Uttar Pradesh,Tier-3,Rural,28.103902,78.806759,True,North
+683397,Muzaffarpur,Bihar Sharif,Tamil Nadu,Metro,Urban,9.619486,95.742114,True,South
+445658,Proddatur,Bettiah,Punjab,Rural,Rural,26.090358,79.91345,True,North
+797660,Pallavaram,Parbhani,Assam,Tier-3,Rural,33.410506,80.265169,True,Northeast
+856086,Ballia,Bhalswa Jahangir Pur,Bihar,Metro,Urban,9.389044,76.341253,True,East
+468727,Shimoga,Bhilai,Gujarat,Rural,Rural,10.797215,82.714964,True,West
+788637,Patna,Malda,Tamil Nadu,Tier-2,Urban,21.019114,92.570971,True,South
+986438,Bhimavaram,Navi Mumbai,Rajasthan,Metro,Urban,23.019168,71.331674,True,North
+701987,Chandrapur,Agra,Gujarat,Tier-3,Rural,14.106296,80.44426,True,West
+904711,Chennai,Bidhannagar,Punjab,Rural,Rural,30.097525,85.793625,True,North
+683783,Sambalpur,Udaipur,Telangana,Rural,Rural,8.708853,94.943444,True,South
+827157,Suryapet,Burhanpur,Assam,Rural,Rural,15.221089,73.232066,True,Northeast
+899444,Ongole,Howrah,Madhya Pradesh,Rural,Rural,16.342587,77.854915,True,Central
+290217,Machilipatnam,Hindupur,Maharashtra,Metro,Urban,31.486293,84.423312,True,West
+172965,Ongole,Solapur,Uttar Pradesh,Tier-2,Urban,11.830616,86.361988,True,North
+196214,Orai,Nangloi Jat,Maharashtra,Rural,Rural,28.145018,74.238854,True,West
+575682,Surat,Mumbai,Uttar Pradesh,Tier-2,Urban,17.204192,78.73154,True,North
+440140,Dehri,Jaipur,Madhya Pradesh,Tier-3,Rural,28.974562,84.460213,True,Central
+155164,Naihati,Lucknow,Karnataka,Tier-3,Rural,12.200657,89.87864,True,South
+806707,Unnao,Latur,Maharashtra,Tier-2,Urban,10.202701,80.850276,True,West
+609253,Sirsa,Fatehpur,Uttar Pradesh,Rural,Rural,24.391052,80.011328,True,North
+891615,Bathinda,Panchkula,Delhi,Tier-3,Rural,21.83335,78.010013,True,North
+397005,Indore,Sangli-Miraj & Kupwad,Karnataka,Tier-3,Rural,26.311883,85.200893,True,South
+799539,Bellary,Begusarai,Punjab,Rural,Rural,16.327324,74.395035,True,North
+157443,Khammam,Kumbakonam,Haryana,Tier-3,Rural,8.207551,76.741161,True,Central
+904624,Belgaum,Jorhat,Delhi,Tier-2,Urban,11.70534,75.410066,True,North
+225812,Sikar,Allahabad,Rajasthan,Tier-3,Rural,8.208707,89.66341,True,North
+235461,Korba,Gangtok,Tamil Nadu,Rural,Rural,18.265601,88.406467,True,South
+685864,Anand,Pimpri-Chinchwad,Punjab,Rural,Rural,30.500563,91.379805,True,North
+516359,Sambhal,Belgaum,Karnataka,Rural,Rural,31.267638,69.226766,True,South
+582087,Munger,Ulhasnagar,Maharashtra,Tier-3,Rural,32.871386,93.00119,True,West
+550137,Imphal,Ramgarh,Haryana,Tier-2,Urban,23.481791,88.57547,True,Central
+403578,Miryalaguda,Hindupur,Uttar Pradesh,Rural,Rural,11.109681,68.60484,True,North
+280222,Allahabad,Surat,Rajasthan,Rural,Rural,29.635698,85.925633,True,North
+823108,Shivpuri,Sambhal,Assam,Tier-2,Urban,32.833783,70.555767,True,Northeast
+211005,Ongole,Agartala,Assam,Metro,Urban,14.569545,85.077267,True,Northeast
+182467,Miryalaguda,Amroha,Punjab,Rural,Rural,18.685701,76.997962,True,North
+332335,Howrah,Cuttack,Rajasthan,Rural,Rural,16.992853,72.875849,True,North
+763984,Ozhukarai,Morena,Punjab,Rural,Rural,11.078719,82.78861,True,North
+913934,Nagpur,Asansol,Bihar,Rural,Rural,17.433132,89.093994,True,East
+776796,Raipur,Panihati,Assam,Tier-3,Rural,30.005999,74.851797,True,Northeast
+368402,Gorakhpur,Mau,Tamil Nadu,Tier-3,Rural,13.326339,85.469571,True,South
+896028,Tinsukia,Khora ,Kerala,Tier-3,Rural,25.698743,73.137238,True,South
+758452,Kirari Suleman Nagar,Tadipatri,Kerala,Metro,Urban,21.34116,89.878929,True,South
+707616,Sambhal,Jaunpur,Kerala,Tier-3,Rural,20.120442,94.800473,True,South
+774225,Aurangabad,Kottayam,Haryana,Tier-3,Rural,25.153055,86.111132,True,Central
+757685,Ballia,Ujjain,Assam,Tier-3,Rural,16.53575,80.753122,True,Northeast
+563688,Dehri,Siwan,West Bengal,Tier-3,Rural,25.047398,91.093561,True,East
+158900,Srikakulam,Hospet,Haryana,Tier-3,Rural,17.50244,70.151529,True,Central
+573866,Jamalpur,Amravati,West Bengal,Tier-2,Urban,9.015396,78.69339,True,East
+180458,Vijayawada,Sirsa,Gujarat,Tier-2,Urban,25.405995,96.343687,True,West
+744883,Raipur,Bhalswa Jahangir Pur,Karnataka,Tier-2,Urban,24.040155,79.149992,True,South
+681242,Mehsana,Kumbakonam,Haryana,Tier-2,Urban,33.76425,89.42871,True,Central
+571579,Saharsa,Hospet,Maharashtra,Rural,Rural,32.544349,84.578044,True,West
+437145,Siwan,Ramagundam,Delhi,Tier-2,Urban,24.335158,82.539652,True,North
+572407,Kulti,Secunderabad,Maharashtra,Tier-2,Urban,10.794551,94.074678,True,West
+849014,Kishanganj,Kharagpur,Rajasthan,Tier-3,Rural,10.276887,86.737686,True,North
+359778,Davanagere,Chittoor,Maharashtra,Tier-3,Rural,27.105786,96.738595,True,West
+648141,Pimpri-Chinchwad,Buxar,Punjab,Tier-2,Urban,24.464746,78.553041,True,North
+396635,Madurai,Gurgaon,Bihar,Rural,Rural,18.460247,90.459479,True,East
+726928,Chinsurah,Kollam,Telangana,Rural,Rural,9.413869,86.295711,True,South
+169113,Jorhat,Ulhasnagar,Rajasthan,Tier-2,Urban,16.90165,84.180933,True,North
+397949,Amritsar,Bijapur,Uttar Pradesh,Tier-2,Urban,14.803886,92.695422,True,North
+731977,Tadipatri,Amritsar,Bihar,Rural,Rural,31.578551,77.667499,True,East
+795847,Serampore,Motihari,Haryana,Rural,Rural,11.818566,78.144803,True,Central
+832409,Tinsukia,Aurangabad,Telangana,Tier-3,Rural,25.877649,71.739598,True,South
+188834,Jaipur,Malda,Madhya Pradesh,Metro,Urban,16.358711,78.9237,True,Central
+444432,Davanagere,Munger,Kerala,Tier-3,Rural,29.955989,87.433376,True,South
+874661,Berhampur,Akola,Assam,Tier-3,Rural,34.923431,94.460992,True,Northeast
+777406,Madanapalle,Unnao,Karnataka,Tier-2,Urban,26.102313,82.746166,True,South
+480211,Gorakhpur,Nagpur,Maharashtra,Tier-3,Rural,16.339384,95.58391,True,West
+903373,Khammam,Srinagar,Rajasthan,Tier-3,Rural,21.129315,74.569748,True,North
+262471,Vellore,Bikaner,Tamil Nadu,Tier-2,Urban,10.083457,92.488423,True,South
+632351,Begusarai,Jamshedpur,Karnataka,Rural,Rural,28.813617,92.218475,True,South
+652108,Aurangabad,Kirari Suleman Nagar,Bihar,Rural,Rural,9.019182,77.766167,True,East
+748052,Giridih,Nashik,Kerala,Tier-2,Urban,11.538324,78.924876,True,South
+289630,Berhampore,Kozhikode,Tamil Nadu,Rural,Rural,30.446317,90.361837,True,South
+273580,Morbi,Shahjahanpur,Kerala,Metro,Urban,27.471941,69.26708,True,South
+809217,Kottayam,Warangal,Rajasthan,Rural,Rural,27.428813,96.118069,True,North
+398768,Howrah,Erode,Haryana,Tier-2,Urban,28.314561,90.73021,True,Central
+659951,Chandrapur,Katni,Delhi,Metro,Urban,14.457549,96.002302,True,North
+591798,Raichur,Jamshedpur,Kerala,Tier-3,Rural,32.407307,73.626469,True,South
+698128,Udaipur,Arrah,Telangana,Tier-3,Rural,34.579874,81.388719,True,South
+915922,Nagercoil,Ujjain,Gujarat,Rural,Rural,18.310556,83.296334,True,West
+956572,Kottayam,Nadiad,Tamil Nadu,Tier-2,Urban,13.391839,85.53524,True,South
+362147,Salem,Mehsana,Assam,Tier-2,Urban,9.408855,81.937129,True,Northeast
+681478,Howrah,Tinsukia,Rajasthan,Tier-3,Rural,33.225926,88.630628,True,North
+992512,Pudukkottai,Kishanganj,Punjab,Tier-3,Rural,11.3663,70.432379,True,North
+386042,Rajahmundry,Ramagundam,Tamil Nadu,Tier-2,Urban,20.131619,82.887229,True,South
+558723,Malda,Hospet,Assam,Tier-3,Rural,10.476266,94.404644,True,Northeast
+573041,Karawal Nagar,Tirunelveli,Assam,Rural,Rural,31.885004,94.983686,True,Northeast
+155843,Gandhinagar,Morena,Uttar Pradesh,Rural,Rural,18.704257,78.844883,True,North
+185569,Hyderabad,Solapur,Uttar Pradesh,Rural,Rural,18.122642,68.817439,True,North
+203896,Lucknow,Parbhani,Bihar,Tier-2,Urban,30.65776,86.84886,True,East
+253143,Jabalpur,Munger,Kerala,Tier-3,Rural,11.715189,76.319503,True,South
+595404,Mira-Bhayandar,Latur,Assam,Tier-2,Urban,26.793944,72.024988,True,Northeast
+591897,Chinsurah,Gandhinagar,Madhya Pradesh,Tier-3,Rural,20.11224,68.152285,True,Central
+119927,South Dumdum,Tiruvottiyur,Karnataka,Tier-3,Rural,14.909946,92.21393,True,South
+862560,Amroha,Bhimavaram,Punjab,Rural,Rural,24.439763,80.274388,True,North
+402096,Tadipatri,Unnao,Kerala,Tier-3,Rural,14.416286,71.533602,True,South
+540218,Kavali,Mumbai,Delhi,Rural,Rural,25.251697,86.061506,True,North
+216242,Bokaro,Kurnool,Karnataka,Rural,Rural,30.590568,82.495047,True,South
+117233,Silchar,Dehradun,Punjab,Rural,Rural,25.062783,84.676376,True,North
+250551,Pune,Hapur,Madhya Pradesh,Rural,Rural,15.864344,68.045366,True,Central
+352249,Aurangabad,Bardhaman,Rajasthan,Tier-3,Rural,23.40792,73.432103,True,North
+189772,Meerut,Gopalpur,Telangana,Tier-2,Urban,22.134083,78.457509,True,South
+670511,Gurgaon,Imphal,Punjab,Tier-2,Urban,21.697848,96.661613,True,North
+121322,New Delhi,Bareilly,Punjab,Metro,Urban,18.542251,81.633917,True,North
+505674,Bathinda,Junagadh,Telangana,Tier-3,Rural,34.488064,75.355858,True,South
+474440,Narasaraopet,North Dumdum,Maharashtra,Tier-3,Rural,29.29004,77.999272,True,West
+789023,Medininagar,Arrah,Madhya Pradesh,Tier-3,Rural,24.962938,90.37354,True,Central
+893435,Tumkur,Kochi,Madhya Pradesh,Rural,Rural,16.978002,69.285735,True,Central
+454992,Chittoor,Akola,Punjab,Rural,Rural,29.964739,73.077585,True,North
+817941,Kirari Suleman Nagar,Sambalpur,Kerala,Tier-2,Urban,20.544818,88.166288,True,South
+291132,Fatehpur,Sri Ganganagar,Telangana,Tier-2,Urban,29.910437,69.829916,True,South
+579911,Jaunpur,Gorakhpur,Kerala,Tier-3,Rural,8.998562,73.846139,True,South
+309159,Karawal Nagar,Alappuzha,Kerala,Tier-2,Urban,31.91634,77.152279,True,South
+640418,Durgapur,Bettiah,Gujarat,Rural,Rural,18.75205,91.646776,True,West
+365618,Akola,Arrah,West Bengal,Tier-3,Rural,8.988761,86.760114,True,East
+474314,Suryapet,Sonipat,Gujarat,Tier-3,Rural,31.27774,69.386317,True,West
+448048,Mehsana,Serampore,Telangana,Rural,Rural,15.376848,91.18093,True,South
+519453,Dibrugarh,Mangalore,Uttar Pradesh,Rural,Rural,28.069308,93.944487,True,North
+455505,Ratlam,Kalyan-Dombivli,Uttar Pradesh,Metro,Urban,34.290537,82.389894,True,North
+485191,Jaunpur,Thanjavur,West Bengal,Tier-3,Rural,32.956383,83.059,True,East
+186624,Lucknow,Bokaro,Kerala,Tier-3,Rural,27.631196,70.288883,True,South
+962287,Hajipur,Sirsa,Haryana,Tier-2,Urban,12.872325,76.519226,True,Central
+183958,Chittoor,Dewas,Karnataka,Metro,Urban,16.853837,76.573559,True,South
+731894,Dehradun,Korba,West Bengal,Tier-3,Rural,27.376899,72.832698,True,East
+468623,Nandyal,Ichalkaranji,West Bengal,Tier-2,Urban,20.072501,89.077617,True,East
+469685,Adoni,Tadipatri,Bihar,Tier-2,Urban,24.60099,80.613275,True,East
+929924,Surat,Nashik,Telangana,Tier-3,Rural,33.593418,70.176194,True,South
+525942,Tiruppur,Muzaffarpur,Telangana,Rural,Rural,17.809401,91.231783,True,South
+267758,Machilipatnam,Amritsar,Telangana,Tier-2,Urban,33.725314,72.140605,True,South
+811027,Khandwa,Sirsa,Haryana,Metro,Urban,29.095423,69.00917,True,Central
+347459,Pune,Gwalior,Karnataka,Rural,Rural,29.019915,78.623526,True,South
+694799,Ajmer,Dharmavaram,Uttar Pradesh,Metro,Urban,8.874404,72.449707,True,North
+488984,Vellore,Miryalaguda,West Bengal,Rural,Rural,18.044361,90.12945,True,East
+244383,Akola,Bongaigaon,Haryana,Tier-3,Rural,22.295417,79.542987,True,Central
+392227,Alwar,Pudukkottai,Telangana,Tier-2,Urban,14.739515,71.29001,True,South
+295085,Deoghar,Thanjavur,Madhya Pradesh,Tier-2,Urban,21.474187,79.222634,True,Central
+223481,Srikakulam,Bokaro,Punjab,Metro,Urban,15.06797,75.548403,True,North
+324993,Shimla,Kishanganj,West Bengal,Tier-2,Urban,34.901858,76.281729,True,East
+615060,Hapur,Bhilai,Bihar,Metro,Urban,13.404815,71.936124,True,East
+574001,Shimla,Mumbai,Karnataka,Tier-3,Rural,12.661722,88.687727,True,South
+949884,Mau,Arrah,Karnataka,Tier-2,Urban,26.41209,92.520115,True,South
+800280,Mysore,Karaikudi,Rajasthan,Tier-3,Rural,17.380483,69.883233,True,North
+404466,Morbi,Kollam,Punjab,Tier-3,Rural,32.065955,92.689499,True,North
+844031,Ichalkaranji,Dehradun,Madhya Pradesh,Tier-2,Urban,33.03776,86.493301,True,Central
+479052,Sambhal,Guntur,Kerala,Metro,Urban,21.736405,71.519511,True,South
+930541,Agartala,Jamnagar,Delhi,Metro,Urban,11.749676,90.920819,True,North
+478427,Bally,Panchkula,Maharashtra,Metro,Urban,22.958579,78.698424,True,West
+678443,Jamalpur,Raiganj,Kerala,Tier-3,Rural,11.503823,93.643147,True,South
+424314,Fatehpur,Berhampore,Karnataka,Tier-2,Urban,18.750319,88.791074,True,South
+651231,Giridih,Dewas,West Bengal,Rural,Rural,19.091468,79.873572,True,East
+177333,Sirsa,Mangalore,Haryana,Tier-3,Rural,11.383823,77.193802,True,Central
+571832,Loni,Bettiah,Karnataka,Tier-3,Rural,20.577496,83.00344,True,South
+969325,Gwalior,Ranchi,Tamil Nadu,Tier-3,Rural,29.067099,86.554024,True,South
+905077,Nangloi Jat,Satara,Tamil Nadu,Tier-3,Rural,34.089145,80.54593,True,South
+158104,Nanded,Bhiwani,Bihar,Tier-2,Urban,30.447552,83.024962,True,East
+272655,Kollam,Jamalpur,Gujarat,Metro,Urban,12.373108,95.107397,True,West
+462831,Karaikudi,Raurkela Industrial Township,Delhi,Tier-3,Rural,33.582045,83.048036,True,North
+987025,Gandhidham,Ranchi,Gujarat,Tier-2,Urban,10.129217,73.692756,True,West
+387782,Suryapet,Sasaram,Punjab,Tier-3,Rural,11.379598,76.781914,True,North
+197966,Bhilwara,Chapra,Punjab,Tier-3,Rural,21.569475,72.890441,True,North
+261684,Proddatur,Tiruvottiyur,Haryana,Tier-3,Rural,12.622417,86.109896,True,Central
+734534,Karaikudi,Siwan,Bihar,Tier-3,Rural,17.115729,94.793962,True,East
+965322,Tirupati,Karawal Nagar,Maharashtra,Tier-3,Rural,31.322092,70.355463,True,West
+908475,Kharagpur,Jaipur,Telangana,Tier-3,Rural,23.572823,86.882769,True,South
+699929,Gandhidham,Dindigul,Kerala,Tier-3,Rural,19.247843,86.530745,True,South
+757629,Adoni,Ajmer,West Bengal,Tier-3,Rural,22.730592,86.615311,True,East
+606404,Bhavnagar,Latur,Gujarat,Tier-3,Rural,14.611704,91.41313,True,West
+411882,Karnal,Siliguri,Uttar Pradesh,Rural,Rural,20.245692,87.969794,True,North
+560959,Kochi,Visakhapatnam,Tamil Nadu,Tier-3,Rural,19.221787,81.468823,True,South
+736129,Vijayanagaram,Ahmedabad,Rajasthan,Tier-3,Rural,11.879055,92.983067,True,North
+869864,Raiganj,Chandigarh,Rajasthan,Rural,Rural,34.676631,78.015746,True,North
+237118,Kottayam,Satara,Uttar Pradesh,Tier-3,Rural,28.537955,82.934424,True,North
+434617,Kochi,Visakhapatnam,Karnataka,Metro,Urban,14.526922,71.553135,True,South
+359961,Baranagar,Pali,West Bengal,Rural,Rural,11.803696,69.467553,True,East
+745270,Loni,Rewa,Uttar Pradesh,Metro,Urban,19.289638,95.91789,True,North
+267457,Tenali,Raipur,Bihar,Tier-3,Rural,29.963902,95.078795,True,East
+427905,Pallavaram,Nagpur,Madhya Pradesh,Rural,Rural,13.125521,72.62093,True,Central
+589491,Bidhannagar,Rajkot,Punjab,Rural,Rural,21.466512,76.947674,True,North
+194423,Bhatpara,Madanapalle,Maharashtra,Metro,Urban,33.521286,82.657889,True,West
+325595,Rajpur Sonarpur,Amaravati,Delhi,Tier-3,Rural,23.750291,69.411086,True,North
+618934,Amritsar,Kozhikode,Gujarat,Tier-3,Rural,24.133007,92.44264,True,West
+593446,Surendranagar Dudhrej,Raiganj,Telangana,Tier-2,Urban,15.715206,68.237145,True,South
+551860,Munger,Srinagar,Karnataka,Metro,Urban,11.616243,75.669714,True,South
+900961,Ahmedabad,Morbi,Rajasthan,Tier-3,Rural,18.88786,69.312029,True,North
+697983,Vijayawada,Sasaram,Maharashtra,Tier-3,Rural,23.169055,78.51319,True,West
+177103,Darbhanga,Vasai-Virar,Gujarat,Metro,Urban,18.431418,81.060277,True,West
+393308,Madhyamgram,Fatehpur,Punjab,Tier-3,Rural,30.283406,86.074006,True,North
+224582,Adoni,Kulti,Haryana,Tier-3,Rural,11.473912,70.803763,True,Central
+933510,Bally,Agra,Rajasthan,Rural,Rural,34.643267,84.177123,True,North
+891638,Ambattur,Jamshedpur,Rajasthan,Rural,Rural,11.895219,85.471426,True,North
+624369,Muzaffarnagar,Bareilly,Uttar Pradesh,Tier-3,Rural,9.086882,69.128505,True,North
+449218,Gwalior,Parbhani,Madhya Pradesh,Rural,Rural,29.707078,83.060649,True,Central
+735710,Yamunanagar,Panvel,Tamil Nadu,Rural,Rural,32.114556,72.053649,True,South
+742848,Tiruppur,Madanapalle,Bihar,Tier-2,Urban,16.600311,79.395683,True,East
+875232,Jalna,Tenali,Haryana,Tier-2,Urban,30.750252,85.218015,True,Central
+968524,Bongaigaon,Jhansi,Punjab,Tier-3,Rural,21.762281,82.205553,True,North
+414353,Jamshedpur,Jalgaon,Haryana,Tier-3,Rural,20.8221,68.482472,True,Central
+806537,Bokaro,Bihar Sharif,Rajasthan,Tier-3,Rural,10.959324,80.079668,True,North
+935457,Jorhat,Korba,Gujarat,Tier-3,Rural,32.266712,93.290874,True,West
+127941,Bhagalpur,Chennai,Telangana,Tier-3,Rural,24.11656,75.700383,True,South
+920934,Guwahati,Sri Ganganagar,Telangana,Tier-3,Rural,34.245535,84.775756,True,South
+856442,Nellore,Raiganj,Delhi,Metro,Urban,9.386589,81.933015,True,North
+759580,Thrissur,Chinsurah,Punjab,Rural,Rural,27.471937,90.463578,True,North
+254954,Kulti,Nanded,Uttar Pradesh,Tier-2,Urban,30.184855,75.0237,True,North
+834549,North Dumdum,Madhyamgram,Haryana,Rural,Rural,10.967179,68.549184,True,Central
+539122,Hospet,Gulbarga,Rajasthan,Metro,Urban,12.088644,88.024508,True,North
+626195,Dindigul,Khammam,Uttar Pradesh,Rural,Rural,28.924252,94.695108,True,North
+989587,Katni,Kollam,Assam,Metro,Urban,27.867606,69.806157,True,Northeast
+643878,Motihari,Bilaspur,Tamil Nadu,Tier-2,Urban,13.598226,77.426436,True,South
+601608,Kishanganj,Sangli-Miraj & Kupwad,Telangana,Metro,Urban,22.187883,77.098825,True,South
+581992,Aurangabad,Haldia,Tamil Nadu,Tier-3,Rural,32.627352,77.927484,True,South
+808699,Gandhidham,Bidar,Rajasthan,Rural,Rural,28.843724,88.906812,True,North
+942690,Rourkela,Akola,Telangana,Tier-3,Rural,26.719459,85.692221,True,South
+358494,Bhubaneswar,Imphal,Delhi,Rural,Rural,15.533173,76.656476,True,North
+908634,Haldia,Berhampore,Gujarat,Tier-3,Rural,15.803112,74.011056,True,West
+612756,Agartala,Kamarhati,Madhya Pradesh,Tier-3,Rural,16.5601,78.115292,True,Central
+934042,Shahjahanpur,Kavali,Bihar,Rural,Rural,27.484938,76.345892,True,East
+809489,Singrauli,Kamarhati,Haryana,Tier-2,Urban,22.666154,93.977053,True,Central
+958130,Tenali,Aurangabad,Uttar Pradesh,Tier-2,Urban,17.318636,90.418866,True,North
+404561,Kochi,Alappuzha,Tamil Nadu,Rural,Rural,9.135795,95.704098,True,South
+463188,Hazaribagh,Hyderabad,Karnataka,Rural,Rural,32.94826,87.023189,True,South
+602351,Medininagar,Satna,Madhya Pradesh,Rural,Rural,13.777644,92.010599,True,Central
+689318,Madurai,Hubli–Dharwad,Gujarat,Rural,Rural,26.796625,71.980916,True,West
+876880,Chinsurah,Navi Mumbai,Haryana,Metro,Urban,23.844423,75.031283,True,Central
+656837,New Delhi,Tadipatri,Telangana,Rural,Rural,14.093134,74.75226,True,South
+533377,Guwahati,Guntakal,Karnataka,Tier-3,Rural,16.917928,81.699713,True,South
+908206,Nagaon,Kochi,Telangana,Rural,Rural,11.71161,95.971044,True,South
+265613,Morena,Lucknow,Bihar,Tier-3,Rural,18.986501,95.115931,True,East
+598807,Khora ,Shimoga,Bihar,Tier-3,Rural,20.89111,73.784223,True,East
+436768,Panihati,Haridwar,Gujarat,Tier-3,Rural,15.706214,69.715715,True,West
+193806,Pudukkottai,Sultan Pur Majra,Kerala,Tier-2,Urban,25.612066,74.734386,True,South
+858243,Ludhiana,Sonipat,Madhya Pradesh,Metro,Urban,30.958994,69.081649,True,Central
+283568,Khandwa,Pali,Bihar,Rural,Rural,19.282895,92.290542,True,East
+138105,Haldia,Haridwar,Bihar,Rural,Rural,34.923639,79.512843,True,East
+295361,Tenali,Shimoga,West Bengal,Metro,Urban,33.288436,95.90181,True,East
+403528,Ujjain,Mehsana,Bihar,Rural,Rural,31.672066,68.268748,True,East
+732063,Bangalore,Gorakhpur,Haryana,Tier-3,Rural,10.897119,96.506823,True,Central
+576419,Karnal,Mehsana,Gujarat,Tier-3,Rural,34.705686,83.755714,True,West
+240718,Tiruvottiyur,Jamshedpur,West Bengal,Tier-2,Urban,30.978613,81.572602,True,East
+948102,Kota,Gopalpur,Delhi,Rural,Rural,11.041463,72.712334,True,North
+779776,Bettiah,Thane,West Bengal,Tier-3,Rural,14.946152,73.399773,True,East
+453487,Chinsurah,Junagadh,Madhya Pradesh,Tier-3,Rural,29.350727,84.465655,True,Central
+302544,Thrissur,Ongole,Kerala,Tier-3,Rural,12.738363,92.828249,True,South
+525187,Jehanabad,Bhilai,Bihar,Metro,Urban,30.328725,82.943139,True,East
+520304,Khandwa,Ludhiana,Karnataka,Tier-3,Rural,26.069908,73.358655,True,South
+600646,Kakinada,Nellore,Tamil Nadu,Tier-2,Urban,16.737245,75.193365,True,South
+502206,Siliguri,Jammu,Gujarat,Tier-2,Urban,14.359074,89.858943,True,West
+416613,Parbhani,Bhimavaram,Rajasthan,Tier-3,Rural,23.72644,84.613443,True,North
+785436,Agra,Munger,Gujarat,Rural,Rural,17.707906,74.852775,True,West
+223967,Indore,Patna,Telangana,Tier-3,Rural,20.565665,72.631788,True,South
+626930,Thane,Bhimavaram,Telangana,Tier-2,Urban,32.923862,93.746241,True,South
+426084,Burhanpur,Tenali,Kerala,Tier-3,Rural,26.63784,86.522628,True,South
+485397,Bettiah,Bikaner,Gujarat,Rural,Rural,24.594887,74.354729,True,West
+601410,Guntur,Tiruchirappalli,Tamil Nadu,Tier-3,Rural,12.13601,89.68431,True,South
+491774,Raipur,Naihati,Haryana,Rural,Rural,19.227832,83.927801,True,Central
+894139,Dewas,Amroha,West Bengal,Tier-3,Rural,22.512978,87.258739,True,East
+898867,Amaravati,Ichalkaranji,Delhi,Rural,Rural,14.681567,89.887447,True,North
+925618,Rampur,Hapur,Assam,Metro,Urban,10.210498,80.955691,True,Northeast
+479358,North Dumdum,Kalyan-Dombivli,Madhya Pradesh,Tier-2,Urban,10.108773,84.360893,True,Central
+969032,Uluberia,Sambhal,Maharashtra,Tier-2,Urban,22.78653,82.659125,True,West
+662728,Bihar Sharif,Jorhat,Haryana,Tier-3,Rural,12.046014,77.515411,True,Central
+563303,Maheshtala,Bathinda,Punjab,Rural,Rural,11.138481,73.956643,True,North
+612573,Kharagpur,Khammam,Haryana,Rural,Rural,10.455424,82.800885,True,Central
+158338,Fatehpur,Sambalpur,Kerala,Metro,Urban,20.242672,82.884187,True,South
+691303,Jamshedpur,Patiala,West Bengal,Tier-2,Urban,9.558893,81.408971,True,East
+423139,Ratlam,Amritsar,Kerala,Tier-2,Urban,27.528562,79.482513,True,South
+103161,Mira-Bhayandar,Katni,Assam,Tier-2,Urban,28.136721,84.771027,True,Northeast
+544278,Bokaro,Anand,Maharashtra,Tier-3,Rural,17.302279,69.849037,True,West
+172371,Hubli–Dharwad,Bally,Maharashtra,Rural,Rural,34.625706,81.690065,True,West
+528728,Hubli–Dharwad,Kozhikode,Gujarat,Rural,Rural,12.859496,71.927437,True,West
+864715,Ratlam,Bangalore,Telangana,Tier-3,Rural,25.438782,80.190496,True,South
+501058,Hospet,South Dumdum,Bihar,Rural,Rural,20.110503,94.596337,True,East
+493892,Bulandshahr,Ahmednagar,Uttar Pradesh,Tier-3,Rural,10.16675,95.960187,True,North
+665497,Mau,Gurgaon,Assam,Tier-2,Urban,11.590725,92.948311,True,Northeast
+287143,Imphal,Bokaro,Karnataka,Tier-3,Rural,34.806863,79.3987,True,South
+863214,Jabalpur,Warangal,Tamil Nadu,Tier-3,Rural,34.425558,92.209827,True,South
+123839,Silchar,Farrukhabad,Kerala,Tier-3,Rural,34.419248,81.427113,True,South
+670892,Patna,Bharatpur,Madhya Pradesh,Tier-2,Urban,19.451457,78.999018,True,Central
+359535,Ongole,Alwar,Delhi,Tier-2,Urban,20.436883,72.49852,True,North
+860242,Amroha,Nagercoil,Delhi,Tier-2,Urban,28.668228,68.934302,True,North
+539605,Saharanpur,Visakhapatnam,Telangana,Rural,Rural,24.602927,95.1509,True,South
+116405,Malda,Bettiah,Bihar,Tier-3,Rural,14.49799,69.951436,True,East
+135207,Belgaum,Alappuzha,Haryana,Rural,Rural,20.053909,87.488685,True,Central
+151040,Pimpri-Chinchwad,Bally,Assam,Rural,Rural,14.607822,69.282865,True,Northeast
+345722,Thoothukudi,Tiruchirappalli,West Bengal,Tier-2,Urban,22.573515,89.877186,True,East
+159185,Srinagar,Morena,Kerala,Tier-3,Rural,11.783661,96.81102,True,South
+955413,Kollam,Thiruvananthapuram,Delhi,Rural,Rural,32.74272,84.7072,True,North
+726962,Khora ,Raipur,Haryana,Tier-3,Rural,28.858532,91.733092,True,Central
+416422,Solapur,Rajahmundry,Delhi,Rural,Rural,31.658975,96.585171,True,North
+331780,Dibrugarh,Sri Ganganagar,Punjab,Tier-2,Urban,19.166126,75.979464,True,North
+720407,Jammu,Jaipur,Punjab,Metro,Urban,31.752275,94.435752,True,North
+811721,Ballia,Rewa,Telangana,Rural,Rural,19.534416,82.373003,True,South
+774565,Ambala,Malegaon,Rajasthan,Rural,Rural,26.126248,90.788333,True,North
+830132,Belgaum,Kakinada,Rajasthan,Rural,Rural,19.240765,72.327311,True,North
+292811,Pudukkottai,Ajmer,Uttar Pradesh,Tier-3,Rural,28.369235,81.732046,True,North
+336290,Solapur,Proddatur,Assam,Rural,Rural,16.119883,88.519727,True,Northeast
+585517,Gudivada,Siwan,Kerala,Rural,Rural,32.698012,84.309193,True,South
+684357,Dehri,Jalandhar,Uttar Pradesh,Rural,Rural,22.309779,79.264152,True,North
+313214,Bathinda,Moradabad,Gujarat,Tier-3,Rural,16.917101,70.293043,True,West
+988283,Pune,Mango,West Bengal,Tier-2,Urban,18.019092,83.533431,True,East
+299734,Udaipur,Buxar,Assam,Rural,Rural,9.391489,78.937871,True,Northeast
+732209,Jehanabad,Faridabad,Haryana,Tier-3,Rural,9.067784,70.110746,True,Central
+898696,Raichur,Delhi,Kerala,Tier-3,Rural,23.86476,87.472065,True,South
+602681,Nagercoil,Bhilai,Delhi,Tier-3,Rural,13.640005,94.303952,True,North
+116078,Bathinda,Shimoga,Gujarat,Tier-3,Rural,13.71881,73.510687,True,West
+223014,Etawah,Orai,Madhya Pradesh,Tier-3,Rural,28.165739,89.875592,True,Central
+354377,Gulbarga,Muzaffarpur,Bihar,Metro,Urban,26.78191,88.409289,True,East
+350956,Bhiwani,Anand,Uttar Pradesh,Rural,Rural,22.906141,90.489903,True,North
+588899,Lucknow,Firozabad,Uttar Pradesh,Tier-3,Rural,22.408553,78.418527,True,North
+477114,Phusro,Anantapur,Gujarat,Tier-3,Rural,21.846047,82.421041,True,West
+941814,Kottayam,Kharagpur,Karnataka,Metro,Urban,34.495598,81.615222,True,South
+435788,Proddatur,Ulhasnagar,Assam,Metro,Urban,32.686923,78.750443,True,Northeast
+147936,Siliguri,Sultan Pur Majra,Uttar Pradesh,Tier-2,Urban,23.188168,74.416949,True,North
+117007,Nagaon,Kamarhati,Tamil Nadu,Tier-3,Rural,15.040901,95.107989,True,South
+854987,Mango,Hajipur,Haryana,Metro,Urban,19.274608,72.419931,True,Central
+341192,Mau,Guna,Rajasthan,Rural,Rural,18.255674,92.167519,True,North
+677390,Barasat,Patna,West Bengal,Tier-2,Urban,25.674415,87.860552,True,East
+900441,Unnao,Silchar,Gujarat,Tier-2,Urban,30.182982,96.02874,True,West
+875520,Buxar,Sambalpur,Telangana,Tier-2,Urban,21.246081,72.878776,True,South
+469283,Nanded,Bellary,Kerala,Metro,Urban,12.570174,88.889092,True,South
+292988,Jodhpur,Agartala,West Bengal,Rural,Rural,32.756284,83.721969,True,East
+161585,Panchkula,Bhavnagar,Telangana,Rural,Rural,22.146499,92.332986,True,South
+957730,Kulti,Adoni,Karnataka,Tier-3,Rural,26.04182,90.165826,True,South
+244170,Tiruvottiyur,Udaipur,Uttar Pradesh,Tier-2,Urban,30.748707,74.711568,True,North
+258366,Jorhat,Arrah,Madhya Pradesh,Tier-2,Urban,8.246819,82.666255,True,Central
+163386,Moradabad,Katihar,Rajasthan,Tier-3,Rural,24.681551,87.335887,True,North
+606676,Bihar Sharif,Jalna,Haryana,Rural,Rural,25.800677,68.456221,True,Central
+678440,Bathinda,Tirupati,Punjab,Tier-2,Urban,19.10614,68.485058,True,North
+388086,Guntur,Kalyan-Dombivli,Madhya Pradesh,Tier-3,Rural,22.464929,76.313968,True,Central
+952657,Panvel,Ongole,Punjab,Tier-3,Rural,26.842195,80.486623,True,North
+287974,Rohtak,Patiala,Bihar,Tier-2,Urban,10.889444,70.793103,True,East
+352674,Varanasi,Rewa,Tamil Nadu,Tier-3,Rural,13.182166,83.267224,True,South
+471658,Varanasi,Gulbarga,Assam,Metro,Urban,15.217768,79.509996,True,Northeast
+525750,Nanded,Delhi,Rajasthan,Rural,Rural,20.392939,75.053029,True,North
+336828,Bulandshahr,Vijayanagaram,Madhya Pradesh,Tier-2,Urban,16.099315,92.0138,True,Central
+785491,Bhilai,Raiganj,Karnataka,Tier-3,Rural,34.775217,86.846939,True,South
+198042,Shahjahanpur,Etawah,Maharashtra,Metro,Urban,18.942514,78.937917,True,West
+158840,Kharagpur,Srikakulam,West Bengal,Rural,Rural,25.192198,88.382509,True,East
+624139,Bhopal,Dharmavaram,Karnataka,Tier-2,Urban,30.823904,86.70231,True,South
+693343,Miryalaguda,Berhampore,Rajasthan,Rural,Rural,34.387889,96.241353,True,North
+653815,Bhopal,Baranagar,Bihar,Rural,Rural,32.81711,74.663228,True,East
+825916,Dewas,Vellore,Bihar,Rural,Rural,31.963966,81.789508,True,East
+177959,Ajmer,Kamarhati,Maharashtra,Tier-3,Rural,26.479576,76.130817,True,West
+690882,Ballia,Cuttack,Punjab,Tier-3,Rural,25.768949,73.201281,True,North
+429761,Varanasi,Bidhannagar,Assam,Tier-2,Urban,8.422769,74.007585,True,Northeast
+888795,Ambarnath,Pudukkottai,Tamil Nadu,Tier-2,Urban,30.15865,91.806169,True,South
+180674,Hubli–Dharwad,Anantapuram,Bihar,Tier-3,Rural,16.080476,84.354788,True,East
+975194,Latur,Bulandshahr,Haryana,Tier-2,Urban,30.934945,87.634014,True,Central
+447843,Gulbarga,Chandrapur,Punjab,Rural,Rural,18.363848,89.45261,True,North
+822794,Barasat,Thiruvananthapuram,Kerala,Metro,Urban,27.552416,82.522993,True,South
+156304,Begusarai,Aurangabad,Rajasthan,Tier-3,Rural,10.637516,74.732176,True,North
+457137,Bahraich,Aligarh,Karnataka,Tier-3,Rural,24.339556,85.802092,True,South
+515973,Ghaziabad,Kolhapur,Haryana,Tier-3,Rural,34.160854,77.464923,True,Central
+386604,New Delhi,Pallavaram,Telangana,Tier-3,Rural,29.1558,81.065956,True,South
+473095,Bulandshahr,Bijapur,Delhi,Metro,Urban,22.932019,78.887383,True,North
+812711,Navi Mumbai,Panvel,Tamil Nadu,Tier-3,Rural,23.818628,79.022109,True,South
+748665,Dehradun,Ratlam,Kerala,Tier-2,Urban,15.975246,75.147044,True,South
+186023,Vasai-Virar,Dewas,Karnataka,Rural,Rural,15.235245,79.02,True,South
+764693,Kolkata,Gangtok,Kerala,Rural,Rural,12.165476,79.299037,True,South
+211726,Alappuzha,Tadepalligudem,Rajasthan,Rural,Rural,10.471052,95.345847,True,North
+477400,Srinagar,Chandrapur,West Bengal,Metro,Urban,28.556355,70.964711,True,East
+296494,Nanded,Asansol,Karnataka,Tier-2,Urban,19.636447,84.152566,True,South
+527865,Durg,Panipat,Punjab,Tier-2,Urban,10.788909,70.598946,True,North
+197584,Warangal,Indore,Punjab,Metro,Urban,24.116963,90.748723,True,North
+503951,Ramagundam,Aurangabad,Assam,Tier-2,Urban,8.333197,80.000492,True,Northeast
+188813,Nagercoil,Varanasi,Kerala,Tier-3,Rural,27.570784,84.22656,True,South
+699743,Nellore,Miryalaguda,Delhi,Tier-2,Urban,22.069822,87.874164,True,North
+245584,Haldia,Faridabad,Tamil Nadu,Tier-3,Rural,15.260812,75.783797,True,South
+166340,Ghaziabad,Bahraich,Tamil Nadu,Rural,Rural,12.5146,76.002894,True,South
+607753,Moradabad,Bhavnagar,Gujarat,Tier-3,Rural,29.131999,78.472622,True,West
+855917,Srikakulam,Nagpur,Delhi,Tier-2,Urban,24.87591,85.220386,True,North
+580102,Satna,Mango,Delhi,Tier-2,Urban,10.888254,76.835082,True,North
+448354,Khora ,Coimbatore,Uttar Pradesh,Tier-3,Rural,30.723561,79.016809,True,North
+445549,Durgapur,Secunderabad,Assam,Tier-2,Urban,19.886019,80.48787,True,Northeast
+782661,Gulbarga,Sultan Pur Majra,Assam,Tier-3,Rural,34.304085,71.94761,True,Northeast
+732512,Unnao,Bhagalpur,Rajasthan,Tier-2,Urban,33.576531,73.824693,True,North
+286266,Amaravati,Nangloi Jat,Rajasthan,Rural,Rural,34.043515,96.093031,True,North
+870571,Kochi,Mathura,Gujarat,Rural,Rural,26.76386,82.239212,True,West
+919959,Bhilwara,Raichur,Haryana,Tier-3,Rural,14.545456,78.905604,True,Central
+924040,Pune,Shivpuri,Assam,Tier-2,Urban,18.609249,71.302747,True,Northeast
+309505,Karawal Nagar,Kharagpur,Haryana,Tier-2,Urban,23.99013,83.823243,True,Central
+904905,Ahmednagar,Chinsurah,Telangana,Rural,Rural,22.852677,95.637134,True,South
+842776,Nadiad,Vellore,West Bengal,Tier-3,Rural,13.660507,91.13288,True,East
+826490,Erode,Amravati,Assam,Tier-2,Urban,9.867284,92.58585,True,Northeast
+529016,Machilipatnam,Saharanpur,Kerala,Tier-2,Urban,26.170397,72.036195,True,South
+353777,Rajahmundry,Secunderabad,Gujarat,Tier-2,Urban,14.822405,72.470154,True,West
+927406,Bathinda,Latur,Uttar Pradesh,Rural,Rural,18.178752,81.022935,True,North
+602514,Muzaffarpur,Raiganj,Haryana,Tier-2,Urban,23.720589,83.496655,True,Central
+825309,Darbhanga,Aurangabad,Bihar,Tier-3,Rural,19.294119,69.06619,True,East
+835716,Kurnool,Rewa,Rajasthan,Tier-3,Rural,32.178541,83.570274,True,North
+189110,Bharatpur,Sikar,Telangana,Tier-3,Rural,10.952974,75.198698,True,South
+472253,Vijayanagaram,Durg,Telangana,Rural,Rural,12.491139,85.767659,True,South
+776364,Thanjavur,Secunderabad,Haryana,Rural,Rural,26.291741,79.588915,True,Central
+447704,Gwalior,Vellore,Kerala,Tier-3,Rural,34.074353,80.483211,True,South
+203396,Khandwa,Avadi,Maharashtra,Metro,Urban,14.985936,82.809611,True,West
+685098,Gangtok,Singrauli,Punjab,Tier-3,Rural,23.673994,84.681827,True,North
+492292,Pune,Agartala,West Bengal,Tier-3,Rural,18.560623,90.397925,True,East
+823975,Hosur,Avadi,Haryana,Tier-3,Rural,21.512576,78.004054,True,Central
+606222,Dewas,Kamarhati,Maharashtra,Tier-3,Rural,10.822833,80.063287,True,West
+221707,Barasat,Kirari Suleman Nagar,Karnataka,Tier-2,Urban,30.445579,89.174371,True,South
+427040,Satara,Bhagalpur,Rajasthan,Tier-3,Rural,17.2628,90.74383,True,North
+606384,Bharatpur,Erode,Punjab,Tier-2,Urban,17.404108,70.831068,True,North
+830609,Warangal,Firozabad,Madhya Pradesh,Rural,Rural,20.216074,69.948056,True,Central
+949541,Suryapet,Ambarnath,Maharashtra,Tier-2,Urban,27.191033,68.654968,True,West
+779445,Ambattur,Gandhidham,Rajasthan,Tier-3,Rural,10.952792,91.201454,True,North
+876459,Nanded,Udupi,Bihar,Metro,Urban,14.58565,73.059144,True,East
+447067,Fatehpur,Warangal,Tamil Nadu,Tier-3,Rural,23.115922,95.795416,True,South
+936507,Shimla,Maheshtala,Delhi,Tier-3,Rural,18.936281,73.349101,True,North
+789237,Nadiad,Muzaffarnagar,Telangana,Tier-2,Urban,19.66763,68.846576,True,South
+306909,Bokaro,Mau,Haryana,Rural,Rural,20.138525,80.457032,True,Central
+838968,Fatehpur,Vijayawada,Maharashtra,Tier-3,Rural,13.799495,76.072,True,West
+948014,Khora ,Ambala,Madhya Pradesh,Tier-3,Rural,29.492217,84.743089,True,Central
+662968,Udaipur,Jaipur,Kerala,Tier-2,Urban,13.047916,77.453562,True,South
+219490,Belgaum,Ajmer,West Bengal,Tier-3,Rural,15.083542,93.01646,True,East
+770153,Suryapet,Serampore,Punjab,Tier-3,Rural,16.461911,79.270539,True,North
+715519,Adoni,Etawah,Uttar Pradesh,Tier-3,Rural,11.084266,78.207563,True,North
+747351,Bhavnagar,Cuttack,West Bengal,Tier-3,Rural,12.658243,87.534077,True,East
+411893,Maheshtala,Ghaziabad,Kerala,Tier-3,Rural,32.80443,85.114883,True,South
+240454,Bhimavaram,Mathura,Telangana,Tier-2,Urban,16.456015,74.918609,True,South
+291936,Secunderabad,Durgapur,Karnataka,Tier-2,Urban,18.079264,72.099398,True,South
+538555,Serampore,Rajpur Sonarpur,Uttar Pradesh,Metro,Urban,24.103497,84.669375,True,North
+294776,Udupi,Nadiad,Uttar Pradesh,Tier-2,Urban,21.140096,83.583999,True,North
+776604,Kirari Suleman Nagar,Mahbubnagar,Bihar,Tier-3,Rural,33.128763,73.023809,True,East
+613426,Mysore,Khora ,Tamil Nadu,Rural,Rural,15.798539,73.425859,True,South
+572908,Panihati,Panipat,Assam,Tier-2,Urban,24.724069,93.100145,True,Northeast
+608149,Gangtok,Siwan,Maharashtra,Rural,Rural,11.686437,91.641262,True,West
+629990,Eluru,Buxar,Punjab,Tier-3,Rural,25.632884,79.864896,True,North
+535820,Howrah,Miryalaguda,West Bengal,Rural,Rural,27.173844,80.871701,True,East
+186686,Kadapa,Varanasi,Tamil Nadu,Tier-3,Rural,23.265741,91.080546,True,South
+406278,Proddatur,Gurgaon,Delhi,Tier-3,Rural,8.882767,74.520459,True,North
+276379,Shivpuri,Thane,Gujarat,Metro,Urban,29.079985,84.403863,True,West
+903124,Karaikudi,Srikakulam,Kerala,Tier-2,Urban,21.37346,82.813373,True,South
+219754,Howrah,Jalna,Haryana,Metro,Urban,15.233001,83.750079,True,Central
+668373,Chapra,Tiruppur,Rajasthan,Tier-3,Rural,30.210495,69.206705,True,North
+562806,Mango,Ludhiana,Madhya Pradesh,Tier-2,Urban,22.751538,96.703496,True,Central
+871740,Bongaigaon,Gorakhpur,Karnataka,Rural,Rural,30.411909,89.789019,True,South
+133796,Davanagere,Kochi,Gujarat,Tier-2,Urban,20.142773,78.108732,True,West
+191208,Hospet,Gulbarga,Assam,Rural,Rural,19.854887,96.824773,True,Northeast
+951327,Sagar,Rohtak,Kerala,Metro,Urban,14.397543,91.510379,True,South
+822608,Bally,Eluru,Haryana,Tier-2,Urban,17.467033,88.611865,True,Central
+548965,Nellore,Salem,Telangana,Tier-2,Urban,12.481504,72.037814,True,South
+953047,Jammu,Jamalpur,Delhi,Tier-3,Rural,13.587453,69.721377,True,North
+658136,Raebareli,Tadipatri,Rajasthan,Tier-2,Urban,15.589296,83.624288,True,North
+838253,Hindupur,Malda,Rajasthan,Rural,Rural,15.901137,84.609332,True,North
+639403,Ranchi,Ozhukarai,Assam,Metro,Urban,34.608184,87.69968,True,Northeast
+242175,Rewa,Sangli-Miraj & Kupwad,Karnataka,Tier-2,Urban,33.994844,90.78504,True,South
+162165,Bally,Jabalpur,Bihar,Rural,Rural,34.797128,93.14438,True,East
+835499,Guntur,Vijayawada,Tamil Nadu,Metro,Urban,31.384127,75.24064,True,South
+437742,Tumkur,Chandigarh,Madhya Pradesh,Rural,Rural,30.369009,90.082734,True,Central
+511776,Jaipur,Rewa,Telangana,Rural,Rural,21.215386,84.74534,True,South
+758309,Jamshedpur,Amritsar,Gujarat,Metro,Urban,19.184077,81.10776,True,West
+933197,Nellore,Darbhanga,Telangana,Tier-2,Urban,31.763377,70.699749,True,South
+886224,Durg,Nadiad,Punjab,Tier-2,Urban,15.512094,95.153747,True,North
+576782,Pimpri-Chinchwad,Gopalpur,Rajasthan,Rural,Rural,33.65686,77.491389,True,North
+911739,Dhule,Nadiad,Maharashtra,Tier-3,Rural,30.873518,70.701108,True,West
+765678,Jorhat,Varanasi,West Bengal,Tier-3,Rural,25.931883,78.388459,True,East
+934328,Ichalkaranji,Serampore,Karnataka,Rural,Rural,22.429461,74.317068,True,South
+964915,Maheshtala,Ramagundam,Uttar Pradesh,Metro,Urban,13.71999,75.787568,True,North
+397368,Dhanbad,Bihar Sharif,Assam,Rural,Rural,17.119389,84.760076,True,Northeast
+993829,Uluberia,Ramgarh,Haryana,Tier-3,Rural,21.104123,77.968449,True,Central
+899281,Surendranagar Dudhrej,Anantapur,Telangana,Tier-3,Rural,9.30705,70.887668,True,South
+977345,Sri Ganganagar,Aurangabad,Kerala,Rural,Rural,20.408708,71.602878,True,South
+265657,Bokaro,Ahmedabad,Assam,Tier-3,Rural,19.914721,68.019602,True,Northeast
+312146,Sambhal,Jodhpur,Uttar Pradesh,Tier-2,Urban,34.88374,94.372809,True,North
+781571,Rourkela,Bhilai,Bihar,Tier-3,Rural,16.150369,93.358278,True,East
+387330,Jhansi,South Dumdum,Bihar,Tier-3,Rural,10.52018,78.452626,True,East
+489906,Katni,Haldia,Karnataka,Metro,Urban,25.941738,86.818425,True,South
+515594,Unnao,Raipur,Maharashtra,Rural,Rural,24.891315,89.053663,True,West
+345517,Tenali,Cuttack,Kerala,Metro,Urban,19.589235,70.644776,True,South
+101139,Kadapa,Gudivada,Karnataka,Tier-3,Rural,13.762372,70.260223,True,South
+337178,Imphal,Nagercoil,Haryana,Tier-3,Rural,22.024995,80.906939,True,Central
+829386,Bareilly,Udupi,Maharashtra,Metro,Urban,17.276502,71.49722,True,West
+542828,Berhampur,Kulti,Assam,Rural,Rural,26.738837,81.853307,True,Northeast
+501677,Nagaon,Agartala,Delhi,Rural,Rural,10.411939,91.372748,True,North
+428572,Dehradun,Khandwa,Karnataka,Tier-3,Rural,17.924166,76.678404,True,South
+911032,Udupi,Bhubaneswar,Uttar Pradesh,Tier-2,Urban,29.960934,93.360422,True,North
+810029,Silchar,Meerut,Telangana,Metro,Urban,11.857033,83.38474,True,South
+739966,Shahjahanpur,Surat,Maharashtra,Tier-2,Urban,25.550546,80.762883,True,West
+323404,Baranagar,Mango,Madhya Pradesh,Tier-2,Urban,24.958161,72.38985,True,Central
+746002,Patna,Shimoga,Uttar Pradesh,Tier-3,Rural,26.537287,92.938913,True,North
+205345,Sangli-Miraj & Kupwad,Gangtok,Karnataka,Rural,Rural,11.780355,71.571559,True,South
+502686,Ramgarh,Guntakal,Madhya Pradesh,Tier-3,Rural,17.491462,80.452274,True,Central
+246622,Gorakhpur,Kharagpur,Kerala,Rural,Rural,14.690232,86.693996,True,South
+680278,Katihar,Kolhapur,Delhi,Tier-3,Rural,24.226975,88.91421,True,North
+916808,Karnal,Latur,Gujarat,Tier-3,Rural,33.41454,68.777908,True,West
+790388,Proddatur,Sambalpur,Assam,Rural,Rural,31.647334,73.957926,True,Northeast
+634273,Anantapur,Bareilly,Haryana,Tier-3,Rural,13.093456,79.360779,True,Central
+157219,Ghaziabad,Baranagar,Telangana,Rural,Rural,29.162643,91.019563,True,South
+618927,Raichur,Karawal Nagar,Delhi,Tier-2,Urban,18.418911,74.991371,True,North
+722780,Raurkela Industrial Township,Hubli–Dharwad,Telangana,Metro,Urban,9.917324,93.773011,True,South
+478638,Ambattur,Bardhaman,Maharashtra,Rural,Rural,33.215959,71.827504,True,West
+979727,Gopalpur,Nellore,Assam,Tier-3,Rural,23.34627,78.596961,True,Northeast
+281162,Bhilai,Secunderabad,Telangana,Rural,Rural,28.5936,95.679137,True,South
+176537,Bhiwani,Asansol,Kerala,Rural,Rural,8.450614,69.958445,True,South
+326222,Kirari Suleman Nagar,Ajmer,Gujarat,Metro,Urban,9.075325,69.753597,True,West
+517307,Kollam,Kozhikode,Kerala,Tier-3,Rural,21.678486,86.22855,True,South
+904373,Panchkula,Hajipur,Punjab,Tier-2,Urban,19.216664,88.352509,True,North
+771652,Vellore,Thoothukudi,Karnataka,Tier-3,Rural,22.48725,85.865365,True,South
+187657,Gurgaon,Srikakulam,Gujarat,Rural,Rural,16.367486,82.827836,True,West
+947312,Baranagar,Jalgaon,Delhi,Tier-2,Urban,12.195183,77.475759,True,North
+765105,Bahraich,Kavali,Haryana,Tier-3,Rural,28.607052,86.845346,True,Central
+169326,Sirsa,Jaipur,Telangana,Tier-3,Rural,16.374576,80.687095,True,South
+350229,Tenali,Aizawl,Assam,Metro,Urban,9.56346,70.500171,True,Northeast
+221620,Kanpur,Dhanbad,Uttar Pradesh,Rural,Rural,20.24104,85.65614,True,North
+798435,Darbhanga,Phagwara,Gujarat,Tier-3,Rural,28.025725,89.479087,True,West
+113280,Alappuzha,Sangli-Miraj & Kupwad,Karnataka,Rural,Rural,27.113316,88.343489,True,South
+620526,Thanjavur,Kozhikode,Tamil Nadu,Tier-2,Urban,33.731437,83.167156,True,South
+962460,Bhusawal,Uluberia,Kerala,Metro,Urban,27.460669,72.841926,True,South
+886197,Ambattur,Vasai-Virar,Tamil Nadu,Tier-3,Rural,29.090347,75.79417,True,South
+223791,Narasaraopet,Ghaziabad,Bihar,Metro,Urban,28.828618,68.851331,True,East
+550179,Faridabad,Hubli–Dharwad,Kerala,Rural,Rural,15.343476,69.852288,True,South
+704663,Navi Mumbai,South Dumdum,Madhya Pradesh,Metro,Urban,24.943386,82.388279,True,Central
+477617,Agartala,Gandhidham,Punjab,Rural,Rural,9.496856,92.921434,True,North
+485548,Warangal,Sambhal,Tamil Nadu,Tier-3,Rural,12.247369,90.42654,True,South
+701790,Panchkula,Faridabad,Bihar,Tier-2,Urban,26.201252,71.344675,True,East
+633541,Dharmavaram,Mau,Madhya Pradesh,Metro,Urban,8.06935,92.901981,True,Central
+356430,Rajpur Sonarpur,Cuttack,Maharashtra,Tier-3,Rural,9.241501,78.555318,True,West
+257375,Mysore,Guntur,Bihar,Tier-3,Rural,12.831945,95.849922,True,East
+679720,Haldia,Nandyal,Maharashtra,Tier-2,Urban,29.684118,88.706603,True,West
+539740,Adoni,Chinsurah,Telangana,Rural,Rural,14.061913,75.199632,True,South
+855276,Kirari Suleman Nagar,Jammu,Bihar,Tier-2,Urban,16.638249,91.953913,True,East
+490917,Jammu,Moradabad,Haryana,Tier-3,Rural,11.223825,87.526446,True,Central
+288056,Akola,Udupi,Maharashtra,Tier-3,Rural,14.025997,82.95745,True,West
+520400,Jamnagar,Durgapur,Maharashtra,Metro,Urban,9.861014,81.487731,True,West
+911102,Mathura,Bhilwara,Gujarat,Rural,Rural,30.810856,77.491727,True,West
+578933,Dehradun,Karnal,Punjab,Tier-2,Urban,8.215168,73.819463,True,North
+922615,Hapur,Amaravati,Haryana,Metro,Urban,16.205551,86.058808,True,Central
+486162,Pondicherry,Yamunanagar,West Bengal,Tier-2,Urban,23.975655,82.30746,True,East
+913575,Rourkela,North Dumdum,Kerala,Tier-3,Rural,13.276405,94.112856,True,South
+934638,Bharatpur,Panihati,Kerala,Tier-3,Rural,14.618426,68.184959,True,South
+125071,Ballia,Rourkela,Uttar Pradesh,Tier-3,Rural,14.290939,78.046287,True,North
+827146,Jammu,Bhimavaram,Assam,Metro,Urban,31.684363,95.578718,True,Northeast
+895794,Hapur,Allahabad,Maharashtra,Tier-2,Urban,25.747204,92.621174,True,West
+422448,Panihati,Jamalpur,Madhya Pradesh,Rural,Rural,10.806624,83.36462,True,Central
+540208,Varanasi,Mehsana,Delhi,Metro,Urban,21.28478,69.736957,True,North
+846221,Jaipur,Kumbakonam,Tamil Nadu,Rural,Rural,15.555282,69.273108,True,South
+986575,Solapur,Sri Ganganagar,Delhi,Metro,Urban,22.033499,88.32456,True,North
+580728,Aligarh,Bhalswa Jahangir Pur,Rajasthan,Rural,Rural,34.312979,70.46217,True,North
+629979,Fatehpur,Ulhasnagar,Karnataka,Tier-2,Urban,11.604874,91.778924,True,South
+720647,Secunderabad,Madanapalle,Karnataka,Tier-3,Rural,23.33116,80.614503,True,South
+348273,Ghaziabad,Ghaziabad,Tamil Nadu,Tier-2,Urban,15.875253,92.676497,True,South
+939717,Aizawl,Visakhapatnam,Bihar,Metro,Urban,18.609722,92.125095,True,East
+433507,Patiala,Siliguri,Rajasthan,Tier-2,Urban,20.224462,74.774726,True,North
+242723,Durgapur,Vasai-Virar,Delhi,Metro,Urban,29.058299,84.956533,True,North
+210790,Burhanpur,Ongole,Tamil Nadu,Tier-2,Urban,12.438124,81.515598,True,South
+226601,Unnao,Aizawl,Uttar Pradesh,Tier-3,Rural,22.469963,95.974407,True,North
+573869,Secunderabad,Jammu,Delhi,Tier-3,Rural,16.324308,75.68523,True,North
+194813,Thane,Khora ,Karnataka,Rural,Rural,12.255615,87.89559,True,South
+838936,Bidhannagar,Bongaigaon,Assam,Tier-3,Rural,26.815706,69.169564,True,Northeast
+998182,Patna,Bhind,Assam,Tier-3,Rural,16.850429,70.645174,True,Northeast
+473023,South Dumdum,Ratlam,Delhi,Tier-3,Rural,18.6986,69.419568,True,North
+372804,Dindigul,Guntakal,Gujarat,Tier-3,Rural,30.14242,73.042164,True,West
+996114,Panchkula,Malegaon,Uttar Pradesh,Tier-3,Rural,20.209432,89.694275,True,North
+199326,Dewas,Orai,Delhi,Rural,Rural,20.475168,91.313006,True,North
+227352,Ratlam,Panchkula,Tamil Nadu,Tier-2,Urban,8.322837,92.080798,True,South
+237064,Buxar,Bareilly,Delhi,Metro,Urban,13.349592,79.616872,True,North
+760914,Nizamabad,Bathinda,Telangana,Tier-3,Rural,33.314522,70.437143,True,South
+371393,Kavali,Durgapur,Haryana,Tier-2,Urban,32.770572,70.174628,True,Central
+307356,Kumbakonam,Bangalore,Karnataka,Rural,Rural,32.367394,80.859508,True,South
+196446,Aizawl,Mango,Tamil Nadu,Rural,Rural,32.437105,92.051329,True,South
+228479,Nadiad,Bhatpara,Rajasthan,Metro,Urban,9.152801,81.368853,True,North
+701761,Bettiah,Naihati,Tamil Nadu,Metro,Urban,19.695222,89.008495,True,South
+130914,Thoothukudi,Buxar,West Bengal,Tier-3,Rural,18.333695,80.373257,True,East
+325146,Motihari,Agartala,Rajasthan,Tier-3,Rural,32.524214,75.974471,True,North
+255851,Hyderabad,Bangalore,West Bengal,Tier-2,Urban,8.935535,85.95612,True,East
+778720,Agra,Bokaro,Delhi,Tier-3,Rural,15.967839,79.947774,True,North
+602300,Ramgarh,Shivpuri,Punjab,Tier-3,Rural,9.646435,76.113504,True,North
+539599,Thane,Visakhapatnam,Tamil Nadu,Tier-2,Urban,13.385361,93.654923,True,South
+361250,Phusro,North Dumdum,Punjab,Metro,Urban,25.030368,91.262874,True,North
+120478,Giridih,Mau,Kerala,Rural,Rural,34.713898,90.675557,True,South
+602985,Bhiwani,Munger,Rajasthan,Tier-2,Urban,22.701981,82.055705,True,North
+693128,Kanpur,Ahmedabad,Bihar,Rural,Rural,21.564618,79.263057,True,East
+127329,Coimbatore,Pallavaram,Tamil Nadu,Tier-3,Rural,16.609694,74.351585,True,South
+950069,Hajipur,Machilipatnam,Bihar,Tier-3,Rural,29.020534,69.699146,True,East
+655149,Tezpur,Burhanpur,West Bengal,Rural,Rural,17.650688,84.935679,True,East
+267378,Ambattur,North Dumdum,Delhi,Rural,Rural,10.703627,87.049068,True,North
+659614,Bokaro,Jaipur,Gujarat,Tier-2,Urban,30.039699,94.600525,True,West
+901164,Chapra,Suryapet,Maharashtra,Tier-2,Urban,34.902585,74.362936,True,West
+936124,Pune,Karawal Nagar,Assam,Rural,Rural,18.487408,95.120975,True,Northeast
+282150,Hospet,Kalyan-Dombivli,Assam,Tier-3,Rural,12.75471,85.183066,True,Northeast
+873959,Bilaspur,Raiganj,Kerala,Tier-2,Urban,26.835917,94.50542,True,South
+837623,Pune,Rajkot,Maharashtra,Rural,Rural,26.915142,95.479203,True,West
+249005,Akola,Munger,Haryana,Tier-2,Urban,23.20394,73.458776,True,Central
+616137,Udaipur,Amravati,Kerala,Metro,Urban,22.637364,73.091146,True,South
+194641,Asansol,Morbi,Maharashtra,Metro,Urban,9.516535,85.448221,True,West
+652021,Ramagundam,Gorakhpur,Maharashtra,Tier-3,Rural,20.905703,77.620286,True,West
+311250,Kakinada,Tirunelveli,Haryana,Tier-3,Rural,29.774026,77.882012,True,Central
+941403,Dharmavaram,Gopalpur,Tamil Nadu,Tier-2,Urban,30.79567,77.384076,True,South
+254887,Jorhat,Karawal Nagar,Maharashtra,Tier-2,Urban,23.838448,94.5995,True,West
+216308,Khora ,Durgapur,Kerala,Tier-2,Urban,30.854984,92.959415,True,South
+491738,Faridabad,Guntakal,Karnataka,Tier-3,Rural,27.022526,87.202047,True,South
+205939,Hosur,Solapur,Haryana,Metro,Urban,17.087149,77.355493,True,Central
+867926,Tiruvottiyur,Kolkata,Tamil Nadu,Rural,Rural,33.614725,90.963433,True,South
+780714,Ballia,Rewa,West Bengal,Tier-2,Urban,16.566652,88.508305,True,East
+827250,Thane,Latur,Punjab,Rural,Rural,32.019206,85.797561,True,North
+334081,Pudukkottai,Panvel,Rajasthan,Tier-2,Urban,25.969355,91.619173,True,North
+421727,Jamshedpur,Agartala,Uttar Pradesh,Rural,Rural,27.817864,76.541001,True,North
+864234,Thiruvananthapuram,Ramagundam,Tamil Nadu,Tier-2,Urban,8.048543,88.358245,True,South
+510623,Barasat,Katihar,Haryana,Metro,Urban,30.970438,90.354081,True,Central
+133955,Dhule,Mango,Haryana,Rural,Rural,12.916207,77.22829,True,Central
+741079,Jammu,Jamalpur,Kerala,Rural,Rural,13.964172,84.400957,True,South
+620287,Hosur,Aligarh,Bihar,Tier-3,Rural,11.797371,89.614957,True,East
+463656,Pudukkottai,Tiruchirappalli,Delhi,Tier-3,Rural,34.524251,72.868735,True,North
+193035,Nizamabad,Thanjavur,Bihar,Tier-3,Rural,30.184869,87.430713,True,East
+452058,Aurangabad,Ahmednagar,Madhya Pradesh,Rural,Rural,20.059008,75.691161,True,Central
+826847,Saharsa,Orai,Delhi,Tier-2,Urban,9.830459,75.44308,True,North
+855408,Ichalkaranji,Mira-Bhayandar,Karnataka,Tier-3,Rural,8.034591,79.192176,True,South
+540038,Bareilly,Amroha,Madhya Pradesh,Tier-3,Rural,34.165749,93.652008,True,Central
+497108,Sri Ganganagar,Gopalpur,West Bengal,Tier-2,Urban,17.483242,78.88508,True,East
+602780,Arrah,Rajpur Sonarpur,Assam,Rural,Rural,29.29571,84.763609,True,Northeast
+820539,Jalgaon,Serampore,Kerala,Tier-2,Urban,14.090734,81.087335,True,South
+986846,Mysore,Amaravati,Kerala,Metro,Urban,8.902145,68.582262,True,South
+209812,Arrah,Avadi,Gujarat,Tier-3,Rural,10.003411,72.933051,True,West
+268720,Bhiwani,Pallavaram,Uttar Pradesh,Tier-3,Rural,27.763597,83.864341,True,North
+197627,Mumbai,Jorhat,Bihar,Tier-2,Urban,17.124666,96.573007,True,East
+606186,Erode,Raipur,Bihar,Tier-2,Urban,27.021625,80.508377,True,East
+273012,Jammu,Begusarai,Telangana,Rural,Rural,24.397576,80.591811,True,South
+206176,Etawah,Tadipatri,Maharashtra,Tier-2,Urban,16.939554,96.257554,True,West
+831063,Salem,Jalgaon,Uttar Pradesh,Tier-3,Rural,22.961036,94.841634,True,North
+378150,Darbhanga,Sultan Pur Majra,Punjab,Tier-3,Rural,25.836143,76.624619,True,North
+152046,Hyderabad,Shimla,Karnataka,Tier-3,Rural,18.60836,83.940216,True,South
+261050,Siliguri,Gaya,West Bengal,Rural,Rural,9.471631,68.110652,True,East
+408857,Malda,Sonipat,Karnataka,Tier-3,Rural,30.245227,86.127638,True,South
+309374,Mahbubnagar,Saharsa,West Bengal,Tier-3,Rural,10.618646,74.001637,True,East
+405986,Tezpur,Pune,Telangana,Tier-3,Rural,34.380558,81.733549,True,South
+423331,Bhavnagar,Jalgaon,Karnataka,Tier-3,Rural,29.191667,81.657389,True,South
+793150,Belgaum,Anand,Bihar,Tier-3,Rural,15.155119,86.614125,True,East
+293862,Bhind,Guntakal,Uttar Pradesh,Rural,Rural,18.017554,79.06191,True,North
+567429,Shivpuri,Anantapur,Tamil Nadu,Tier-2,Urban,9.204657,80.752472,True,South
+337232,Alwar,Nizamabad,Gujarat,Tier-2,Urban,30.601126,84.363151,True,West
+888775,Tinsukia,Proddatur,Tamil Nadu,Tier-2,Urban,26.804716,70.804376,True,South
+460491,Alappuzha,Bhiwandi,Telangana,Metro,Urban,29.820864,80.005613,True,South
+718372,Kirari Suleman Nagar,New Delhi,Kerala,Metro,Urban,14.142844,69.768529,True,South
+958160,Satna,Meerut,Uttar Pradesh,Rural,Rural,22.109721,96.003203,True,North
+597889,Gandhinagar,Dehradun,Telangana,Tier-3,Rural,23.463286,74.833619,True,South
+182790,Erode,Bettiah,Gujarat,Tier-3,Rural,18.659718,92.764255,True,West
+626491,Jodhpur,Nizamabad,Maharashtra,Tier-3,Rural,23.422938,82.987705,True,West
+810446,Buxar,Chittoor,Haryana,Rural,Rural,34.534379,72.275982,True,Central
+570852,Tiruvottiyur,Medininagar,Kerala,Tier-3,Rural,12.667732,96.546672,True,South
+947732,Shimoga,Udupi,Delhi,Rural,Rural,13.203604,69.237601,True,North
+816308,Meerut,Chandigarh,Karnataka,Tier-2,Urban,19.755618,96.920808,True,South
+255061,Bhilwara,Bhavnagar,Telangana,Rural,Rural,30.520919,75.478704,True,South
+862422,Mango,Aligarh,Bihar,Tier-3,Rural,32.682696,69.943347,True,East
+683390,Baranagar,Durgapur,Uttar Pradesh,Tier-2,Urban,18.728585,77.457677,True,North
+644932,Mumbai,Phagwara,Gujarat,Tier-3,Rural,20.370244,93.330521,True,West
+834435,Yamunanagar,Rajkot,Kerala,Tier-3,Rural,24.822564,83.154298,True,South
+217984,Moradabad,Mathura,Uttar Pradesh,Metro,Urban,19.189945,72.297792,True,North
+710981,Malda,Tiruppur,Haryana,Tier-3,Rural,28.476189,95.24985,True,Central
+210766,Ramagundam,Jodhpur,Bihar,Tier-2,Urban,23.192462,70.928723,True,East
+661652,Salem,Pallavaram,Gujarat,Metro,Urban,31.763666,93.458913,True,West
+501650,Gangtok,Serampore,Gujarat,Rural,Rural,25.679267,84.588674,True,West
+139285,Raiganj,Bikaner,West Bengal,Tier-3,Rural,12.649393,79.686245,True,East
+738221,Hyderabad,Korba,Haryana,Rural,Rural,26.381947,79.649877,True,Central
+447596,Firozabad,Ranchi,Uttar Pradesh,Tier-3,Rural,26.643871,69.429438,True,North
+381631,Anantapuram,Mathura,West Bengal,Tier-2,Urban,32.219847,68.586754,True,East
+932204,Nangloi Jat,Mango,Assam,Tier-3,Rural,16.182484,76.130053,True,Northeast
+999924,Adoni,Nangloi Jat,West Bengal,Tier-3,Rural,26.796937,70.848304,True,East
+339030,Guntur,Anantapuram,Assam,Rural,Rural,11.628409,96.252363,True,Northeast
+911630,Ambala,Raiganj,West Bengal,Tier-2,Urban,30.29723,75.813179,True,East
+734366,Gandhinagar,Tezpur,Uttar Pradesh,Rural,Rural,25.42998,73.450135,True,North
+963994,Dewas,Satara,Delhi,Rural,Rural,18.9936,82.04935,True,North
+492073,Surat,Dhule,Punjab,Tier-3,Rural,30.16747,82.942821,True,North
+168804,Darbhanga,Solapur,Tamil Nadu,Rural,Rural,16.400324,82.697063,True,South
+918430,Bihar Sharif,Jamnagar,Tamil Nadu,Tier-2,Urban,30.984974,93.500645,True,South
+282176,Jodhpur,Proddatur,Maharashtra,Rural,Rural,13.204613,92.154968,True,West
+160426,Pallavaram,Ranchi,Assam,Tier-3,Rural,14.736237,81.237011,True,Northeast
+477880,Jalgaon,Gurgaon,Bihar,Metro,Urban,27.025117,75.945347,True,East
+586768,Patna,Jhansi,Assam,Rural,Rural,21.638412,86.426884,True,Northeast
+814263,Jamalpur,Tinsukia,Karnataka,Tier-3,Rural,8.825206,78.801536,True,South
+567773,Mira-Bhayandar,Srinagar,Haryana,Tier-3,Rural,12.79476,93.243942,True,Central
+678115,Gandhidham,Howrah,Haryana,Tier-3,Rural,17.443517,72.741895,True,Central
+371224,Panvel,Ambarnath,Bihar,Metro,Urban,28.221951,87.976666,True,East
+128783,Bettiah,Gandhidham,Gujarat,Tier-3,Rural,18.437273,72.724315,True,West
+917711,Shahjahanpur,Thoothukudi,Haryana,Rural,Rural,34.052775,92.856224,True,Central
+336047,Korba,Ludhiana,Telangana,Metro,Urban,26.297772,75.803424,True,South
+638214,Amaravati,Miryalaguda,Uttar Pradesh,Tier-2,Urban,8.541414,90.628806,True,North
+815338,Saharanpur,Thanjavur,Kerala,Metro,Urban,8.240246,94.433948,True,South
+281614,Hazaribagh,Yamunanagar,Telangana,Tier-3,Rural,24.230833,68.245448,True,South
+737894,Bijapur,Danapur,Gujarat,Tier-3,Rural,29.73731,76.858331,True,West
+773962,Morbi,Amroha,Madhya Pradesh,Rural,Rural,15.435221,93.969006,True,Central
+465648,Varanasi,Haldia,Assam,Rural,Rural,20.392947,74.328063,True,Northeast
+810091,Nagercoil,Varanasi,Gujarat,Tier-3,Rural,22.057223,86.084577,True,West
+207282,Nadiad,Nagercoil,Haryana,Tier-2,Urban,8.198384,96.983452,True,Central
+980152,Surendranagar Dudhrej,Raiganj,Assam,Rural,Rural,18.104204,86.772921,True,Northeast
+396408,Machilipatnam,Korba,Haryana,Rural,Rural,16.05885,71.135031,True,Central
+452618,Bhilwara,Nagpur,Karnataka,Tier-3,Rural,34.685746,86.577248,True,South
+390334,Kottayam,Etawah,Assam,Tier-3,Rural,15.050967,88.621719,True,Northeast
+783112,Nagpur,Jorhat,Bihar,Rural,Rural,16.06736,72.34795,True,East
+351974,Orai,Ulhasnagar,Kerala,Tier-3,Rural,32.29155,91.357465,True,South
+949376,Solapur,Chittoor,Kerala,Tier-2,Urban,24.200899,87.155379,True,South
+246726,Sangli-Miraj & Kupwad,Malda,Telangana,Tier-3,Rural,27.474646,87.006617,True,South
+372028,Thane,Secunderabad,Gujarat,Metro,Urban,32.486612,79.733368,True,West
+137034,Farrukhabad,Agartala,Madhya Pradesh,Tier-2,Urban,23.74164,96.847858,True,Central
+299140,Katni,Salem,Assam,Tier-3,Rural,17.26551,88.687709,True,Northeast
+660605,Amravati,Mysore,Telangana,Tier-2,Urban,25.234467,81.796321,True,South
+475911,Jammu,Jorhat,Telangana,Metro,Urban,21.697501,92.517158,True,South
+789558,Sri Ganganagar,Amaravati,Assam,Metro,Urban,31.665359,73.25294,True,Northeast
+593649,Bikaner,Surat,Karnataka,Tier-3,Rural,11.454492,75.500904,True,South
+686187,Muzaffarnagar,Nagaon,Kerala,Rural,Rural,28.598792,73.308982,True,South
+451936,Sagar,Jammu,Telangana,Rural,Rural,25.669735,74.445352,True,South
+880360,Rourkela,Kottayam,Delhi,Tier-2,Urban,31.52867,80.193704,True,North
+447411,Bhubaneswar,Kalyan-Dombivli,Bihar,Tier-3,Rural,18.035426,84.98155,True,East
+992562,Malegaon,Purnia,West Bengal,Rural,Rural,11.1801,69.556632,True,East
+711922,Bhiwandi,Nizamabad,Telangana,Tier-2,Urban,23.668454,85.998986,True,South
+303993,Erode,Nangloi Jat,West Bengal,Tier-3,Rural,21.512889,93.157435,True,East
+655575,Bhavnagar,Patna,Uttar Pradesh,Rural,Rural,16.055605,69.567797,True,North
+258102,Shahjahanpur,Nangloi Jat,Assam,Metro,Urban,11.708862,73.808601,True,Northeast
+697062,Mango,Singrauli,Uttar Pradesh,Rural,Rural,32.106818,96.612828,True,North
+431752,Pimpri-Chinchwad,Arrah,Tamil Nadu,Rural,Rural,31.284636,73.230346,True,South
+611265,Rajpur Sonarpur,Bijapur,Karnataka,Metro,Urban,16.980995,96.612571,True,South
+765320,Dibrugarh,Warangal,Rajasthan,Metro,Urban,9.566367,81.109544,True,North
+898169,Meerut,Kakinada,Delhi,Metro,Urban,28.885641,84.712089,True,North
+613358,Kulti,Tirupati,Tamil Nadu,Tier-2,Urban,29.200694,90.612821,True,South
+744328,Sagar,Panipat,Tamil Nadu,Tier-3,Rural,19.710208,80.452882,True,South
+600590,Jabalpur,Gangtok,Uttar Pradesh,Tier-3,Rural,18.349543,69.094034,True,North
+866151,Karaikudi,Aurangabad,Delhi,Tier-2,Urban,18.073738,68.408236,True,North
+893612,Noida,Kochi,Rajasthan,Rural,Rural,30.497174,73.526725,True,North
+104324,Fatehpur,Jhansi,Telangana,Tier-2,Urban,24.920547,75.215871,True,South
+461076,Bihar Sharif,Nashik,Madhya Pradesh,Metro,Urban,16.426491,70.978538,True,Central
+717265,Udupi,Thrissur,Punjab,Tier-2,Urban,16.265107,69.893324,True,North
+412687,Dindigul,Madurai,Maharashtra,Tier-3,Rural,33.608511,81.221863,True,West
+725339,Kumbakonam,Amravati,Punjab,Tier-3,Rural,22.151176,80.576292,True,North
+240288,Udaipur,Bathinda,Telangana,Tier-2,Urban,17.253787,94.14013,True,South
+886553,Sikar,Tiruppur,Rajasthan,Metro,Urban,13.087503,95.494446,True,North
+951452,Rampur,Anantapur,Bihar,Rural,Rural,18.891574,74.62413,True,East
+237579,Belgaum,Bahraich,Madhya Pradesh,Rural,Rural,13.702136,68.635485,True,Central
+277193,Bhimavaram,Saharsa,Punjab,Tier-2,Urban,11.325374,88.622193,True,North
+139178,Rajpur Sonarpur,Mau,Kerala,Tier-2,Urban,18.130196,86.569311,True,South
+660708,Raichur,Alwar,Kerala,Tier-3,Rural,24.824639,85.223798,True,South
+794125,Raurkela Industrial Township,Vasai-Virar,Maharashtra,Tier-3,Rural,10.919063,92.24748,True,West
+823255,Kishanganj,Dhanbad,Maharashtra,Tier-2,Urban,11.126325,80.885114,True,West
+673867,Bhagalpur,Ambarnath,Karnataka,Rural,Rural,14.823934,88.354178,True,South
+828961,Surat,Hapur,Delhi,Tier-3,Rural,26.514981,68.269832,True,North
+793805,Chandigarh,Nanded,Uttar Pradesh,Tier-3,Rural,10.726456,83.088968,True,North
+735053,Bharatpur,Hosur,Haryana,Tier-3,Rural,26.919611,80.145947,True,Central
+210010,Bettiah,Yamunanagar,Bihar,Rural,Rural,21.812789,85.913241,True,East
+219550,Bathinda,Junagadh,Gujarat,Rural,Rural,29.188522,82.434433,True,West
+309452,Gulbarga,Sangli-Miraj & Kupwad,Haryana,Metro,Urban,29.004891,92.113466,True,Central
+475308,Gulbarga,Loni,Delhi,Tier-2,Urban,26.992792,76.565185,True,North
+674765,Pali,Chennai,Maharashtra,Tier-3,Rural,21.401577,74.023126,True,West
+604012,Agra,Davanagere,Bihar,Tier-2,Urban,16.926298,68.079402,True,East
+193326,Visakhapatnam,Malegaon,Telangana,Tier-3,Rural,32.485761,92.221733,True,South
+618105,Miryalaguda,Faridabad,Telangana,Rural,Rural,12.026901,70.612398,True,South
+178693,Firozabad,Ongole,Punjab,Tier-3,Rural,27.536218,70.937424,True,North
+775636,Chennai,Ajmer,Gujarat,Rural,Rural,14.241328,96.671312,True,West
+376955,Korba,Korba,Gujarat,Tier-2,Urban,20.535489,70.894459,True,West
+141360,Davanagere,Jorhat,Tamil Nadu,Rural,Rural,31.010715,78.446225,True,South
+427897,Darbhanga,Kumbakonam,Telangana,Rural,Rural,19.501871,71.361131,True,South
+895034,Shivpuri,Alwar,Assam,Tier-2,Urban,32.037884,68.280498,True,Northeast
+795578,Patna,Anand,Tamil Nadu,Tier-3,Rural,25.474363,77.531164,True,South
+558976,Hazaribagh,Akola,Bihar,Metro,Urban,33.787407,75.780973,True,East
+197466,Khora ,Coimbatore,Madhya Pradesh,Rural,Rural,18.060798,77.938959,True,Central
+520245,Mirzapur,Bulandshahr,Karnataka,Tier-3,Rural,18.806756,81.239622,True,South
+504452,Tenali,Bhagalpur,Assam,Tier-2,Urban,26.627366,81.869105,True,Northeast
+780364,Chandrapur,Dhule,Uttar Pradesh,Tier-3,Rural,31.925345,72.836583,True,North
+829987,Durgapur,Kottayam,Tamil Nadu,Tier-3,Rural,27.6131,96.465506,True,South
+267138,Aurangabad,Miryalaguda,Assam,Tier-2,Urban,10.800254,94.425576,True,Northeast
+941235,Nagpur,Junagadh,West Bengal,Metro,Urban,23.361473,80.706721,True,East
+498197,Unnao,Hajipur,Haryana,Tier-3,Rural,29.037436,85.729394,True,Central
+817712,Bilaspur,Jalna,Assam,Tier-3,Rural,31.758657,89.09108,True,Northeast
+237002,Dewas,Purnia,Bihar,Rural,Rural,21.043151,82.155561,True,East
+531262,Nagercoil,Malda,Bihar,Rural,Rural,19.898573,69.836745,True,East
+429502,Tadepalligudem,Tenali,Telangana,Tier-3,Rural,8.333726,93.181636,True,South
+904812,Ujjain,Berhampore,Punjab,Rural,Rural,28.077843,88.989433,True,North
+802382,Guwahati,Gwalior,Delhi,Tier-3,Rural,31.574876,83.053891,True,North
+834611,Bikaner,Chittoor,Madhya Pradesh,Tier-3,Rural,24.692453,80.552589,True,Central
+360651,Ambattur,Chapra,Madhya Pradesh,Tier-2,Urban,21.012101,87.247609,True,Central
+503572,Navi Mumbai,Proddatur,Telangana,Tier-2,Urban,12.01367,91.966697,True,South
+742686,Mumbai,Aurangabad,Bihar,Tier-3,Rural,9.473285,86.658563,True,East
+630126,Kolhapur,Satara,Tamil Nadu,Metro,Urban,30.918831,92.704263,True,South
+273438,Mehsana,Rampur,Assam,Tier-3,Rural,10.021362,82.257791,True,Northeast
+446968,Alappuzha,Aizawl,Delhi,Rural,Rural,34.193916,69.460171,True,North
+677236,Kalyan-Dombivli,Motihari,Delhi,Tier-2,Urban,25.369568,79.695033,True,North
+182659,Sambhal,Haridwar,Delhi,Tier-3,Rural,20.395554,91.236577,True,North
+192295,Dharmavaram,Udaipur,West Bengal,Rural,Rural,31.127909,80.964975,True,East
+621533,Visakhapatnam,Varanasi,Karnataka,Rural,Rural,28.121452,68.515305,True,South
+532368,Pudukkottai,Rajpur Sonarpur,Uttar Pradesh,Tier-2,Urban,8.967462,83.923865,True,North
+195310,Katni,Anantapur,Assam,Tier-2,Urban,29.378149,95.931966,True,Northeast
+419394,Bhind,Ozhukarai,Telangana,Tier-3,Rural,32.032994,84.307645,True,South
+804091,Hubli–Dharwad,Berhampur,Telangana,Tier-3,Rural,20.317614,77.884772,True,South
+156911,Bathinda,Tiruchirappalli,Assam,Tier-2,Urban,30.047895,92.485206,True,Northeast
+687360,Lucknow,Faridabad,Rajasthan,Tier-2,Urban,28.720243,85.398583,True,North
+789089,Kanpur,Danapur,Madhya Pradesh,Rural,Rural,17.808953,81.123441,True,Central
+896204,Bareilly,Chandigarh,Karnataka,Tier-3,Rural,25.790577,68.063711,True,South
+970196,Kota,Nagaon,Rajasthan,Rural,Rural,25.108852,91.197469,True,North
+647341,Bokaro,Bhilai,Punjab,Rural,Rural,18.09504,71.083345,True,North
+272129,Sirsa,Kakinada,Bihar,Rural,Rural,21.295398,91.833321,True,East
+856609,Medininagar,Kumbakonam,Madhya Pradesh,Tier-2,Urban,19.04869,75.37439,True,Central
+296653,Surendranagar Dudhrej,Tinsukia,Delhi,Rural,Rural,11.260137,92.713637,True,North
+579247,Gwalior,Korba,Delhi,Metro,Urban,30.262962,73.526784,True,North
+213000,Sri Ganganagar,Tirupati,Rajasthan,Tier-3,Rural,28.443032,69.34851,True,North
+978146,Bahraich,Durg,Telangana,Tier-3,Rural,26.147828,71.573357,True,South
+572388,Madanapalle,Patna,Bihar,Tier-2,Urban,20.349473,85.090169,True,East
+241176,South Dumdum,Hazaribagh,Punjab,Rural,Rural,34.024078,68.125791,True,North
+150931,Bellary,Chapra,Madhya Pradesh,Rural,Rural,22.937111,80.551501,True,Central
+606390,Alappuzha,Katihar,Haryana,Metro,Urban,32.958014,90.651363,True,Central
+285810,Thanjavur,Jorhat,Bihar,Tier-3,Rural,26.679078,73.035858,True,East
+234618,Munger,Buxar,Assam,Tier-2,Urban,10.795957,87.068133,True,Northeast
+437477,Tadepalligudem,Raurkela Industrial Township,Haryana,Tier-3,Rural,21.610973,79.155217,True,Central
+826155,Mangalore,Haldia,Haryana,Rural,Rural,28.584116,75.934281,True,Central
+408463,Madhyamgram,Bidar,Rajasthan,Tier-2,Urban,20.226834,71.867783,True,North
+731792,Ghaziabad,Ballia,Uttar Pradesh,Rural,Rural,26.900386,89.704379,True,North
+984027,Kishanganj,Bongaigaon,Gujarat,Tier-2,Urban,26.940346,92.960519,True,West
+872610,Ambattur,Lucknow,Madhya Pradesh,Tier-3,Rural,33.258826,86.344915,True,Central
+319899,Eluru,Gopalpur,Delhi,Tier-3,Rural,24.852525,76.426805,True,North
+805034,Bangalore,Khammam,Rajasthan,Tier-2,Urban,11.582137,88.601497,True,North
+628370,Loni,Bally,Tamil Nadu,Tier-2,Urban,22.64727,86.469446,True,South
+221011,Dindigul,Sambalpur,Madhya Pradesh,Rural,Rural,28.540926,84.306126,True,Central
+698357,Baranagar,Navi Mumbai,Haryana,Rural,Rural,33.452189,88.593585,True,Central
+884197,Vasai-Virar,Arrah,Telangana,Tier-2,Urban,32.134382,83.483181,True,South
+988459,Rourkela,Arrah,Bihar,Tier-3,Rural,19.404432,68.370345,True,East
+126499,Indore,Sasaram,Karnataka,Metro,Urban,18.283498,69.538885,True,South
+309612,Madanapalle,Asansol,Maharashtra,Tier-2,Urban,15.208413,90.780434,True,West
+816586,Vasai-Virar,Unnao,Gujarat,Tier-3,Rural,14.765147,92.342073,True,West
+922458,Purnia,Satara,Madhya Pradesh,Metro,Urban,15.968795,89.854224,True,Central
+476105,Guntakal,Akola,Maharashtra,Rural,Rural,29.978708,70.97192,True,West
+808340,Arrah,Avadi,Assam,Tier-3,Rural,27.966297,93.080403,True,Northeast
+778553,Gandhinagar,Kavali,Madhya Pradesh,Rural,Rural,23.154305,74.890269,True,Central
+935540,Raichur,Nizamabad,Kerala,Tier-3,Rural,29.568187,76.341521,True,South
+149261,Ozhukarai,Hajipur,Telangana,Rural,Rural,33.01509,79.239085,True,South
+818430,Cuttack,Ahmedabad,Kerala,Tier-3,Rural,16.441657,84.011613,True,South
+879794,Kota,Salem,Maharashtra,Tier-3,Rural,14.78621,85.996289,True,West
+564586,Davanagere,Hubli–Dharwad,Kerala,Rural,Rural,30.409554,94.433105,True,South
+844012,Kharagpur,Bhopal,Madhya Pradesh,Tier-3,Rural,25.486074,89.898123,True,Central
+874320,Avadi,Mahbubnagar,Punjab,Metro,Urban,24.291448,90.508256,True,North
+408467,Raebareli,Faridabad,Delhi,Tier-3,Rural,20.118003,96.520146,True,North
+296059,Erode,Anantapur,Karnataka,Rural,Rural,33.986832,89.317305,True,South
+495521,Rajpur Sonarpur,Hubli–Dharwad,Karnataka,Rural,Rural,9.097124,76.094255,True,South
+236384,Aizawl,Adoni,Gujarat,Tier-3,Rural,12.345079,92.534412,True,West
+446620,Coimbatore,Thoothukudi,Maharashtra,Tier-3,Rural,20.590946,95.187339,True,West
+261169,Davanagere,Kota,Maharashtra,Rural,Rural,33.072962,85.30953,True,West
+755744,Jaipur,Berhampur,Kerala,Metro,Urban,24.621434,87.194816,True,South
+928278,Karawal Nagar,Kochi,West Bengal,Tier-3,Rural,23.462279,78.384482,True,East
+842057,Madurai,Khandwa,Kerala,Tier-2,Urban,16.582193,74.378898,True,South
+645895,Kulti,Khora ,Tamil Nadu,Tier-3,Rural,9.840765,82.64907,True,South
+669460,Kochi,Jorhat,Uttar Pradesh,Tier-3,Rural,22.499971,70.666421,True,North
+323717,Kishanganj,Salem,Delhi,Tier-2,Urban,25.910031,77.60093,True,North
+329056,Katihar,Jaipur,Gujarat,Tier-2,Urban,33.658323,85.930137,True,West
+688602,Warangal,Jamalpur,West Bengal,Tier-3,Rural,30.239587,96.452863,True,East
+220294,Gandhidham,Bidar,Maharashtra,Metro,Urban,26.061339,80.92435,True,West
+773462,Kakinada,Rourkela,Bihar,Tier-2,Urban,24.56993,86.012819,True,East
+815706,Ahmedabad,Fatehpur,Maharashtra,Rural,Rural,31.912824,79.059806,True,West
+218881,Anantapur,Junagadh,Kerala,Tier-2,Urban,18.41865,83.666882,True,South
+125905,Burhanpur,Orai,Gujarat,Tier-3,Rural,32.60607,91.841163,True,West
+639292,Imphal,Chapra,Rajasthan,Rural,Rural,29.676052,80.92115,True,North
+410833,Surat,Bhavnagar,Maharashtra,Tier-2,Urban,32.253603,73.582859,True,West
+186345,Imphal,Guwahati,Punjab,Tier-2,Urban,33.601719,72.854449,True,North
+664107,Panchkula,Chittoor,Kerala,Tier-3,Rural,22.396557,86.181059,True,South
+802897,Coimbatore,Jehanabad,Delhi,Rural,Rural,24.996891,74.182079,True,North
+544815,Thiruvananthapuram,Alwar,Telangana,Rural,Rural,30.562957,73.961807,True,South
+836879,Hubli–Dharwad,Alappuzha,Assam,Rural,Rural,31.723205,89.499876,True,Northeast
+777968,Latur,Jamnagar,Uttar Pradesh,Rural,Rural,30.052367,70.091494,True,North
+261223,Nandyal,Danapur,Telangana,Tier-2,Urban,8.64133,88.78918,True,South
+191772,Kakinada,Jammu,Maharashtra,Metro,Urban,9.977697,73.161773,True,West
+685193,Hindupur,Bokaro,Gujarat,Tier-2,Urban,9.901936,91.82696,True,West
+371212,Nadiad,Unnao,Bihar,Metro,Urban,19.006085,81.082644,True,East
+554059,Bangalore,Maheshtala,Uttar Pradesh,Tier-3,Rural,16.542915,79.295554,True,North
+660814,Bokaro,Nanded,Karnataka,Tier-3,Rural,8.159271,88.888285,True,South
+892682,Sonipat,Agra,Karnataka,Metro,Urban,28.140678,69.319989,True,South
+176115,Baranagar,Arrah,Assam,Rural,Rural,17.657904,82.582272,True,Northeast
+925115,Delhi,Sultan Pur Majra,Gujarat,Tier-2,Urban,26.518724,85.590409,True,West
+902448,Gangtok,Ujjain,Gujarat,Tier-3,Rural,33.020654,79.060994,True,West
+792818,Amaravati,Noida,Assam,Tier-3,Rural,8.832117,72.533381,True,Northeast
+243006,Latur,Warangal,Delhi,Tier-3,Rural,28.162356,91.106343,True,North
+672233,Karaikudi,Ratlam,Assam,Tier-3,Rural,15.964419,86.387324,True,Northeast
+810189,Jalna,Purnia,Gujarat,Metro,Urban,31.948409,95.995596,True,West
+864752,Alappuzha,Tumkur,Assam,Tier-3,Rural,25.494396,95.764358,True,Northeast
+680412,Alwar,Kamarhati,Maharashtra,Rural,Rural,31.618707,72.099842,True,West
+105274,Loni,Rajpur Sonarpur,Maharashtra,Rural,Rural,23.463402,79.428369,True,West
+189261,Begusarai,Pudukkottai,Punjab,Tier-3,Rural,16.226661,89.700601,True,North
+861200,Chandigarh,Berhampur,Bihar,Tier-3,Rural,17.283995,79.96698,True,East
+992819,Ballia,Bally,Telangana,Tier-3,Rural,21.838923,72.667676,True,South
+746850,Nagaon,Pondicherry,Delhi,Rural,Rural,30.538206,73.63546,True,North
+803571,Kanpur,Durg,Tamil Nadu,Tier-2,Urban,29.590821,92.715283,True,South
+887524,Sri Ganganagar,Naihati,Assam,Tier-3,Rural,33.173986,96.835078,True,Northeast
+775990,Hospet,Amaravati,West Bengal,Rural,Rural,22.840944,76.428927,True,East
+362865,Tiruvottiyur,Farrukhabad,Karnataka,Tier-3,Rural,10.651465,89.042088,True,South
+446922,Muzaffarnagar,Bellary,West Bengal,Metro,Urban,17.642736,87.467571,True,East
+204904,Raebareli,Bhavnagar,Delhi,Tier-3,Rural,15.698703,70.024458,True,North
+433222,Ichalkaranji,Jammu,Delhi,Tier-2,Urban,21.118253,77.522036,True,North
+420523,Solapur,Gandhidham,Telangana,Tier-3,Rural,26.723369,72.419454,True,South
+482199,Anand,Karimnagar,Haryana,Tier-3,Rural,29.807894,95.801109,True,Central
+105066,Ichalkaranji,Salem,Tamil Nadu,Rural,Rural,16.456799,90.784143,True,South
+875753,Mirzapur,Panihati,Madhya Pradesh,Tier-3,Rural,25.302641,76.023715,True,Central
+240829,Bhiwandi,Kota,Rajasthan,Tier-2,Urban,26.348665,77.615326,True,North
+585331,Pudukkottai,Vijayanagaram,West Bengal,Tier-2,Urban,20.024665,90.468242,True,East
+678469,Kavali,Muzaffarnagar,West Bengal,Rural,Rural,10.938481,86.720997,True,East
+982683,Sri Ganganagar,Karaikudi,Karnataka,Tier-2,Urban,15.57663,91.966867,True,South
+664781,Aurangabad,Bhagalpur,Bihar,Tier-3,Rural,13.303662,89.272794,True,East
+180176,Anand,Panipat,Telangana,Tier-2,Urban,27.640485,93.87105,True,South
+631815,Allahabad,Tezpur,Assam,Rural,Rural,25.053915,91.56663,True,Northeast
+524814,Chinsurah,Dehradun,Haryana,Tier-3,Rural,28.768407,74.17006,True,Central
+678388,Ozhukarai,Ranchi,Maharashtra,Tier-2,Urban,15.036641,93.925592,True,West
+595036,Nizamabad,Kochi,Punjab,Tier-2,Urban,25.65552,72.310357,True,North
+334153,Berhampur,Hubli–Dharwad,Uttar Pradesh,Rural,Rural,32.068814,85.098422,True,North
+405134,Fatehpur,Loni,Assam,Tier-3,Rural,11.614794,82.532572,True,Northeast
+516059,Amaravati,Khandwa,Karnataka,Tier-3,Rural,17.82437,68.307159,True,South
+989173,Jamnagar,Bhilai,Delhi,Rural,Rural,34.028007,96.473743,True,North
+273899,Vellore,Surendranagar Dudhrej,Telangana,Rural,Rural,28.444564,72.07075,True,South
+287847,Madhyamgram,Guntur,Tamil Nadu,Tier-2,Urban,23.291646,84.408563,True,South
+253300,Allahabad,Solapur,Assam,Rural,Rural,27.869835,82.021599,True,Northeast
+142383,Jalgaon,Chapra,Rajasthan,Metro,Urban,13.908116,82.141622,True,North
+377198,Bulandshahr,Hajipur,Karnataka,Tier-2,Urban,17.97475,69.241445,True,South
+643042,Jalandhar,Anantapur,Delhi,Rural,Rural,32.508604,78.47629,True,North
+576728,Buxar,Sagar,West Bengal,Tier-2,Urban,31.801903,69.157236,True,East
+439813,Proddatur,Katni,Telangana,Tier-2,Urban,10.787075,96.084801,True,South
+969948,Ghaziabad,Secunderabad,Telangana,Tier-2,Urban,15.384374,89.515382,True,South
+670792,Bhilai,Bikaner,Haryana,Tier-3,Rural,23.394324,78.923128,True,Central
+483041,Kanpur,Maheshtala,Uttar Pradesh,Tier-3,Rural,23.867328,94.048572,True,North
+641760,Akola,Rampur,Karnataka,Tier-3,Rural,14.792833,96.207549,True,South
+641455,Parbhani,Avadi,Delhi,Rural,Rural,18.957739,91.699866,True,North
+610511,Bally,Pali,Rajasthan,Tier-3,Rural,29.401751,93.727986,True,North
+626214,Gulbarga,Panihati,Maharashtra,Tier-2,Urban,31.814925,80.757062,True,West
+180832,Anantapuram,Ambala,Delhi,Rural,Rural,21.892614,76.143476,True,North
+295984,Rajkot,Kirari Suleman Nagar,Tamil Nadu,Tier-2,Urban,12.248649,85.458588,True,South
+224078,Vasai-Virar,Nandyal,Assam,Metro,Urban,25.84996,80.023797,True,Northeast
+855242,Naihati,Rohtak,Rajasthan,Metro,Urban,11.060145,87.581653,True,North
+320939,Malegaon,Asansol,West Bengal,Tier-3,Rural,23.951354,86.770518,True,East
+123536,Lucknow,Dehri,Uttar Pradesh,Metro,Urban,14.579098,71.708668,True,North
+268956,Sagar,Begusarai,Haryana,Metro,Urban,11.637549,82.866642,True,Central
+700067,Mysore,Ghaziabad,Bihar,Tier-2,Urban,11.965358,72.8239,True,East
+288783,Tiruvottiyur,Karimnagar,Bihar,Tier-2,Urban,21.949299,79.758233,True,East
+768595,Kottayam,Berhampore,Haryana,Tier-3,Rural,8.502741,88.866872,True,Central
+961198,Vijayawada,Avadi,Telangana,Rural,Rural,15.653275,70.486707,True,South
+735988,Bhind,Hindupur,West Bengal,Rural,Rural,34.804947,93.15177,True,East
+330019,Mango,Raichur,Tamil Nadu,Tier-2,Urban,30.419817,85.424323,True,South
+710948,Howrah,Muzaffarpur,Kerala,Tier-2,Urban,30.152236,73.27464,True,South
+635617,Ulhasnagar,Jammu,Telangana,Rural,Rural,15.142059,89.001417,True,South
+575497,Panvel,Suryapet,Rajasthan,Metro,Urban,24.106401,69.996444,True,North
+504186,Secunderabad,Orai,Uttar Pradesh,Rural,Rural,11.569756,68.480316,True,North
+628859,Machilipatnam,Nashik,Punjab,Tier-2,Urban,26.477931,91.968911,True,North
+200976,Anantapuram,Thiruvananthapuram,Haryana,Rural,Rural,12.790399,94.146638,True,Central
+140932,Kottayam,Barasat,Haryana,Tier-2,Urban,31.699321,83.411469,True,Central
+223224,Tadepalligudem,Moradabad,Kerala,Tier-3,Rural,10.516129,87.122386,True,South
+732789,Gandhinagar,Akola,Bihar,Tier-3,Rural,22.560722,68.034806,True,East
+811521,Raipur,Sambhal,Kerala,Tier-3,Rural,25.529257,83.139283,True,South
+145548,Hospet,Tiruchirappalli,Rajasthan,Tier-2,Urban,26.836356,80.439732,True,North
+605543,Kurnool,Dehri,Kerala,Tier-3,Rural,29.318001,79.055858,True,South
+943706,Kalyan-Dombivli,Vijayawada,Haryana,Tier-3,Rural,28.017639,90.084638,True,Central
+704106,Dehri,Pimpri-Chinchwad,Madhya Pradesh,Metro,Urban,10.638357,71.88261,True,Central
+903061,Aurangabad,Begusarai,West Bengal,Metro,Urban,14.277848,92.912544,True,East
+727354,Pondicherry,Kurnool,Gujarat,Tier-3,Rural,31.67269,79.850754,True,West
+105735,Kumbakonam,Noida,Delhi,Metro,Urban,27.147019,90.893252,True,North
+647923,Pudukkottai,Srikakulam,Haryana,Tier-3,Rural,11.181372,68.208628,True,Central
+315397,Jamalpur,Thiruvananthapuram,Telangana,Tier-2,Urban,26.569702,77.16115,True,South
+211760,Bidhannagar,Raichur,Rajasthan,Tier-3,Rural,12.179022,86.895702,True,North
+373995,North Dumdum,Guntakal,Gujarat,Tier-2,Urban,31.084377,80.283285,True,West
+741603,Uluberia,Bharatpur,Rajasthan,Tier-3,Rural,15.440135,87.737565,True,North
+313588,Siwan,Gurgaon,Kerala,Metro,Urban,19.15716,90.729864,True,South
+287401,Agartala,Srikakulam,West Bengal,Metro,Urban,17.99575,84.092429,True,East
+421549,Ratlam,Purnia,Gujarat,Metro,Urban,23.596581,90.45164,True,West
+871523,Jabalpur,Satna,Uttar Pradesh,Rural,Rural,11.72785,93.051085,True,North
+884140,Srikakulam,Kollam,Karnataka,Metro,Urban,14.203825,90.710169,True,South
+205149,Hajipur,Srikakulam,Tamil Nadu,Tier-3,Rural,13.79037,79.616266,True,South
+939756,Nagpur,Akola,Rajasthan,Metro,Urban,22.865558,88.214665,True,North
+154581,Raurkela Industrial Township,Muzaffarnagar,Madhya Pradesh,Metro,Urban,12.339926,95.972537,True,Central
+943442,Surat,Rajkot,Maharashtra,Tier-3,Rural,10.459392,72.214525,True,West
+729402,Sirsa,Adoni,Bihar,Tier-3,Rural,19.755191,69.858333,True,East
+488848,Pondicherry,Yamunanagar,Delhi,Rural,Rural,10.161073,69.094905,True,North
+520106,Guntakal,Vijayanagaram,Uttar Pradesh,Rural,Rural,24.577071,83.109161,True,North
+726495,Ambala,Mumbai,Madhya Pradesh,Rural,Rural,9.551502,90.434645,True,Central
+771394,Siwan,Thrissur,Tamil Nadu,Tier-3,Rural,21.347946,68.310602,True,South
+788793,Gorakhpur,Mysore,Assam,Tier-3,Rural,33.130479,83.026445,True,Northeast
+135241,Purnia,Bettiah,Delhi,Tier-2,Urban,29.166905,82.805888,True,North
+342924,Udupi,Ahmedabad,Madhya Pradesh,Rural,Rural,24.61013,87.546707,True,Central
+350878,Silchar,Rampur,Rajasthan,Tier-3,Rural,25.685516,96.293731,True,North
+389340,Jehanabad,Firozabad,Karnataka,Tier-3,Rural,29.051168,78.240702,True,South
+525146,Hyderabad,Bhind,Uttar Pradesh,Tier-2,Urban,23.824164,83.014538,True,North
+837801,Machilipatnam,Madurai,Madhya Pradesh,Metro,Urban,9.852664,70.61481,True,Central
+861411,Dehradun,Kurnool,Gujarat,Rural,Rural,30.40365,94.53526,True,West
+464354,Durgapur,Berhampore,Rajasthan,Tier-2,Urban,34.008767,76.018728,True,North
+303974,Ramgarh,Ratlam,Haryana,Tier-3,Rural,20.278493,79.714738,True,Central
+373791,Jalna,Bilaspur,Maharashtra,Metro,Urban,12.725939,82.680905,True,West
+175902,Berhampore,Rohtak,Punjab,Rural,Rural,21.585567,77.859011,True,North
+941945,Dhule,Agra,Karnataka,Metro,Urban,21.858741,75.473108,True,South
+952646,Mau,Kishanganj,Punjab,Rural,Rural,29.42151,75.254103,True,North
+495397,Muzaffarnagar,Gurgaon,West Bengal,Metro,Urban,23.205552,90.329049,True,East
+456160,Kharagpur,Hosur,Kerala,Rural,Rural,33.953446,81.306604,True,South
+715332,Dehri,Mysore,West Bengal,Tier-3,Rural,31.274629,81.977135,True,East
+170835,Agra,Bhopal,Gujarat,Tier-2,Urban,18.332178,90.871025,True,West
+809794,Jaipur,Singrauli,Delhi,Tier-3,Rural,26.931755,91.20468,True,North
+470248,Darbhanga,Anand,Uttar Pradesh,Tier-2,Urban,21.945614,68.281973,True,North
+376142,Ambarnath,Hosur,Assam,Tier-2,Urban,14.702955,70.697273,True,Northeast
+885161,Pondicherry,Hazaribagh,Telangana,Rural,Rural,30.169017,70.204836,True,South
+287155,Tiruvottiyur,Narasaraopet,Bihar,Tier-3,Rural,20.866997,78.2526,True,East
+701581,Howrah,Bhiwani,Bihar,Tier-2,Urban,15.265046,95.466425,True,East
+299405,Satara,Kozhikode,Telangana,Tier-2,Urban,21.472982,73.79033,True,South
+353814,Tiruppur,Dhule,Madhya Pradesh,Tier-2,Urban,31.564047,73.99658,True,Central
+975498,Raiganj,New Delhi,Delhi,Rural,Rural,14.741777,85.93931,True,North
+916776,Chandrapur,Kota,Tamil Nadu,Tier-2,Urban,10.880611,94.685456,True,South
+795650,Purnia,Begusarai,Telangana,Rural,Rural,21.301951,68.192087,True,South
+667776,Ongole,Agartala,Assam,Rural,Rural,33.865813,92.592307,True,Northeast
+750817,Pali,Noida,Rajasthan,Metro,Urban,16.516256,94.045515,True,North
+702427,Tadipatri,Patiala,Bihar,Tier-2,Urban,31.456759,82.233355,True,East
+635962,Rourkela,Karaikudi,Kerala,Rural,Rural,15.567199,74.440691,True,South
+234475,Thiruvananthapuram,Latur,Haryana,Tier-2,Urban,9.462001,91.178828,True,Central
+667036,Amaravati,Hazaribagh,West Bengal,Metro,Urban,8.879191,78.07138,True,East
+819678,Chinsurah,Chennai,Assam,Tier-2,Urban,28.949407,81.258685,True,Northeast
+832162,Rajpur Sonarpur,Karawal Nagar,Karnataka,Tier-3,Rural,21.991539,77.153887,True,South
+112394,Baranagar,Hapur,Maharashtra,Rural,Rural,26.200783,79.003412,True,West
+441244,Belgaum,Pudukkottai,Karnataka,Metro,Urban,17.763263,92.993419,True,South
+675210,Ranchi,Mango,Tamil Nadu,Metro,Urban,15.096924,75.812839,True,South
+459762,Mau,Agartala,Haryana,Rural,Rural,17.879952,82.46433,True,Central
+539450,Karimnagar,Tirunelveli,Delhi,Rural,Rural,26.919241,78.796979,True,North
+520051,Nashik,Purnia,Assam,Tier-3,Rural,15.549997,73.216788,True,Northeast
+703867,Latur,Bellary,Tamil Nadu,Rural,Rural,26.522322,91.611529,True,South
+383062,Faridabad,Raebareli,Madhya Pradesh,Tier-3,Rural,29.710365,84.104861,True,Central
+499385,Bilaspur,Varanasi,Assam,Rural,Rural,13.293707,91.201086,True,Northeast
+256812,Bidar,Coimbatore,Madhya Pradesh,Tier-2,Urban,20.77065,68.282526,True,Central
+623866,Hubli–Dharwad,Raiganj,Uttar Pradesh,Tier-2,Urban,11.630735,93.904842,True,North
+642121,Yamunanagar,Dewas,Telangana,Tier-3,Rural,22.41753,77.15609,True,South
+414608,Dewas,Imphal,West Bengal,Tier-3,Rural,14.776299,92.896557,True,East
+517754,Hazaribagh,Sikar,Maharashtra,Rural,Rural,10.67232,72.736915,True,West
+953350,Haridwar,Tinsukia,Delhi,Tier-2,Urban,14.865821,92.33018,True,North
+571706,Guna,Mango,Karnataka,Rural,Rural,28.104017,75.533305,True,South
+687569,Aizawl,Akola,Rajasthan,Rural,Rural,23.05227,91.490461,True,North
+120798,Shivpuri,Sri Ganganagar,Rajasthan,Tier-2,Urban,19.117544,78.181624,True,North
+734992,Avadi,Thane,Telangana,Rural,Rural,13.371869,84.700939,True,South
+664593,Kolhapur,Bhalswa Jahangir Pur,Telangana,Tier-3,Rural,12.712549,90.628964,True,South
+440881,Nagpur,Sangli-Miraj & Kupwad,Rajasthan,Rural,Rural,26.176207,82.137319,True,North
+568640,Medininagar,Guntakal,Madhya Pradesh,Tier-3,Rural,32.020076,79.051059,True,Central
+586279,Berhampur,Amravati,Gujarat,Tier-3,Rural,25.056229,72.200602,True,West
+771697,Dehri,Munger,Tamil Nadu,Tier-3,Rural,29.808363,77.784261,True,South
+742053,Ramgarh,Ichalkaranji,Telangana,Tier-2,Urban,23.434214,92.618122,True,South
+182954,Hindupur,Bikaner,Karnataka,Tier-2,Urban,12.373986,74.61832,True,South
+784733,Sangli-Miraj & Kupwad,Dhule,Rajasthan,Tier-3,Rural,15.866622,75.756699,True,North
+514664,Medininagar,Ambala,Telangana,Rural,Rural,15.323699,80.902053,True,South
+480805,Hapur,Shimla,Assam,Tier-3,Rural,28.193178,83.107135,True,Northeast
+534098,Gopalpur,Arrah,West Bengal,Tier-3,Rural,12.517589,92.772143,True,East
+863124,Anantapur,Raebareli,Tamil Nadu,Tier-2,Urban,14.334934,75.297763,True,South
+834733,Saharsa,Karawal Nagar,Madhya Pradesh,Tier-3,Rural,28.242973,74.106573,True,Central
+208013,Hyderabad,Srinagar,Uttar Pradesh,Metro,Urban,10.57995,95.167016,True,North
+675074,Mangalore,Vijayanagaram,West Bengal,Rural,Rural,9.453287,90.357077,True,East
+902156,Kalyan-Dombivli,Amravati,Punjab,Rural,Rural,34.892371,71.013924,True,North
+262816,Dehradun,Guna,Haryana,Tier-3,Rural,10.276404,95.016098,True,Central
+424398,Mango,Shimla,Uttar Pradesh,Metro,Urban,14.192611,89.390204,True,North
+756912,Kanpur,Latur,West Bengal,Tier-2,Urban,11.413116,83.275528,True,East
+129959,Ajmer,Ulhasnagar,Tamil Nadu,Tier-3,Rural,8.949184,78.348396,True,South
+440998,Bhilwara,Gurgaon,Bihar,Tier-3,Rural,31.334511,81.548611,True,East
+666843,Bahraich,Salem,Assam,Rural,Rural,33.241154,83.907813,True,Northeast
+831510,Uluberia,Ghaziabad,Tamil Nadu,Tier-2,Urban,22.560764,85.134097,True,South
+761701,Khandwa,Serampore,West Bengal,Rural,Rural,28.220613,93.441518,True,East
+648887,Chandrapur,Nashik,Uttar Pradesh,Tier-3,Rural,25.274236,83.47974,True,North
+464032,Vijayawada,Hosur,Bihar,Tier-2,Urban,21.004595,74.586725,True,East
+563324,Agra,Bhusawal,Karnataka,Tier-3,Rural,16.312441,79.95391,True,South
+418319,Bidar,Kanpur,Tamil Nadu,Metro,Urban,8.285007,83.176171,True,South
+989136,Pondicherry,Rajkot,Kerala,Tier-3,Rural,11.680112,76.316105,True,South
+108721,Sagar,Guwahati,Punjab,Rural,Rural,26.569789,82.266018,True,North
+600241,Kharagpur,Katihar,Kerala,Tier-3,Rural,16.089484,90.210207,True,South
+407151,Jalna,Katni,Kerala,Rural,Rural,24.119101,91.106254,True,South
+491794,Salem,Anand,Punjab,Tier-3,Rural,13.091416,93.5827,True,North
+513927,Karimnagar,Rajkot,Uttar Pradesh,Tier-2,Urban,14.747195,88.733202,True,North
+508654,Bettiah,Asansol,Telangana,Tier-3,Rural,30.367525,74.39718,True,South
+542750,Sagar,Mehsana,Karnataka,Tier-3,Rural,24.883721,82.981692,True,South
+743003,Moradabad,Durgapur,Kerala,Tier-2,Urban,29.804523,87.854568,True,South
+779956,Ahmedabad,Panihati,Gujarat,Metro,Urban,28.059026,91.455451,True,West
+297132,Jalandhar,Gorakhpur,Uttar Pradesh,Tier-3,Rural,31.044015,73.289808,True,North
+215717,Hazaribagh,Guwahati,Gujarat,Metro,Urban,25.196103,85.914153,True,West
+834498,Kirari Suleman Nagar,Alappuzha,Gujarat,Metro,Urban,24.814352,73.445894,True,West
+259540,Berhampore,Singrauli,Maharashtra,Tier-3,Rural,9.340066,83.514152,True,West
+207241,Narasaraopet,Hazaribagh,Tamil Nadu,Tier-2,Urban,15.617093,71.626137,True,South
+862427,Katihar,Mangalore,West Bengal,Rural,Rural,8.22151,70.615713,True,East
+617555,Jalna,Korba,Maharashtra,Tier-2,Urban,13.864078,80.187048,True,West
+938297,Ratlam,Jammu,Kerala,Rural,Rural,21.456685,78.770515,True,South
+929868,Malda,Alappuzha,Madhya Pradesh,Tier-3,Rural,8.856902,70.32647,True,Central
+253184,Narasaraopet,Muzaffarnagar,Kerala,Tier-3,Rural,9.513035,90.493934,True,South
+669578,Jamalpur,Vijayanagaram,Karnataka,Tier-2,Urban,20.693963,73.573576,True,South
+362227,Karaikudi,Kavali,Assam,Rural,Rural,30.06577,92.019309,True,Northeast
+905459,Gandhinagar,Tenali,Karnataka,Tier-3,Rural,27.296428,79.159139,True,South
+359168,Bally,North Dumdum,West Bengal,Rural,Rural,27.915713,68.971798,True,East
+871041,Thrissur,Bhalswa Jahangir Pur,West Bengal,Tier-2,Urban,28.816891,83.113034,True,East
+595793,Junagadh,Sultan Pur Majra,Delhi,Metro,Urban,18.50632,95.875203,True,North
+438756,Gulbarga,Khora ,Bihar,Tier-3,Rural,12.282509,89.118875,True,East
+676276,Jamnagar,Tirunelveli,Madhya Pradesh,Metro,Urban,22.065009,75.346069,True,Central
+413328,Bhalswa Jahangir Pur,Siwan,Telangana,Tier-3,Rural,13.365538,93.738068,True,South
+799080,Latur,Moradabad,Assam,Tier-2,Urban,13.880283,71.274925,True,Northeast
+555251,Nashik,Jaunpur,Telangana,Tier-3,Rural,16.761864,72.85345,True,South
+713099,Berhampur,Siliguri,Gujarat,Rural,Rural,11.230539,90.88517,True,West
+144033,Satna,Pimpri-Chinchwad,Maharashtra,Tier-3,Rural,23.68908,88.031791,True,West
+725173,Dharmavaram,Medininagar,Madhya Pradesh,Rural,Rural,12.184782,90.353113,True,Central
+265358,Deoghar,Aligarh,Delhi,Tier-3,Rural,21.497819,87.892395,True,North
+896456,Navi Mumbai,Rourkela,Rajasthan,Tier-3,Rural,24.878573,69.733479,True,North
+261395,Chapra,Coimbatore,Telangana,Rural,Rural,26.93586,90.952521,True,South
+611540,Karimnagar,Hindupur,Tamil Nadu,Rural,Rural,14.282215,96.468596,True,South
+775960,Bellary,Kolhapur,Kerala,Rural,Rural,28.430833,91.360236,True,South
+868804,Howrah,Junagadh,West Bengal,Tier-2,Urban,13.210063,87.988249,True,East
+859587,Bhiwani,Shimoga,Rajasthan,Tier-3,Rural,11.637769,94.061228,True,North
+840951,Dehri,Buxar,West Bengal,Tier-2,Urban,19.8125,76.546723,True,East
+613898,Eluru,Jamalpur,Madhya Pradesh,Tier-3,Rural,13.123948,73.412175,True,Central
+439403,Moradabad,Gangtok,Rajasthan,Tier-3,Rural,27.774865,75.984409,True,North
+727761,Madanapalle,Rajpur Sonarpur,Assam,Rural,Rural,32.690798,84.081089,True,Northeast
+656937,Kishanganj,Tirupati,Karnataka,Rural,Rural,12.185688,76.574507,True,South
+667915,Nizamabad,Bilaspur,Gujarat,Tier-3,Rural,17.912043,68.020875,True,West
+630535,Anantapuram,Hosur,Telangana,Metro,Urban,18.234176,73.380494,True,South
+749838,Warangal,Katni,Maharashtra,Rural,Rural,31.134391,90.50448,True,West
+436272,Bidhannagar,Allahabad,Delhi,Tier-2,Urban,27.467096,87.090393,True,North
+958835,Tinsukia,Ratlam,Punjab,Tier-3,Rural,18.462253,83.198023,True,North
+902930,Phusro,Rajkot,West Bengal,Metro,Urban,22.889631,85.778138,True,East
+529711,Rajpur Sonarpur,Maheshtala,Rajasthan,Tier-2,Urban,25.304406,71.20346,True,North
+790897,Thane,Sambalpur,Punjab,Rural,Rural,9.800356,92.220607,True,North
+287316,Ballia,Korba,Tamil Nadu,Metro,Urban,31.584305,73.860292,True,South
+300924,Noida,Tadepalligudem,West Bengal,Tier-3,Rural,10.666347,84.559353,True,East
+507475,Rampur,Shimoga,Assam,Tier-2,Urban,25.763874,83.24882,True,Northeast
+718975,Muzaffarpur,Solapur,Madhya Pradesh,Rural,Rural,14.91034,78.624267,True,Central
+852715,Anand,Kharagpur,Haryana,Rural,Rural,9.913597,94.97612,True,Central
+787603,Bokaro,Munger,Delhi,Tier-2,Urban,21.267949,93.803252,True,North
+590795,Phagwara,Meerut,Karnataka,Metro,Urban,29.627539,69.760305,True,South
+879592,Nanded,Naihati,Punjab,Tier-3,Rural,33.332584,80.062643,True,North
+932831,Dharmavaram,Asansol,Rajasthan,Tier-2,Urban,27.127712,91.885646,True,North
+654718,Guwahati,Unnao,Gujarat,Tier-3,Rural,9.097635,70.041256,True,West
+181721,Avadi,Raurkela Industrial Township,Gujarat,Metro,Urban,33.504294,95.857016,True,West
+206142,Malegaon,Raebareli,Karnataka,Metro,Urban,27.579642,83.41817,True,South
+302500,Allahabad,Aizawl,Delhi,Tier-3,Rural,22.207185,75.214128,True,North
+287588,Tirunelveli,Malda,Telangana,Tier-2,Urban,23.077434,84.186107,True,South
+210639,Orai,Sangli-Miraj & Kupwad,Madhya Pradesh,Rural,Rural,28.689652,84.720346,True,Central
+581003,Surat,Katihar,Telangana,Metro,Urban,26.968861,80.385175,True,South
+274912,Sri Ganganagar,Jalandhar,Karnataka,Tier-2,Urban,29.396463,83.948999,True,South
+453907,Bulandshahr,Danapur,Punjab,Rural,Rural,25.753361,83.483114,True,North
+564531,Bhimavaram,Avadi,Haryana,Tier-3,Rural,33.205039,94.172064,True,Central
+440424,South Dumdum,Kadapa,Punjab,Tier-3,Rural,30.811058,79.957955,True,North
+551504,Allahabad,Sultan Pur Majra,Telangana,Tier-2,Urban,30.306184,77.380077,True,South
+690500,Tirupati,Khandwa,Delhi,Tier-3,Rural,22.731908,78.876829,True,North
+880746,Tiruchirappalli,Panipat,Punjab,Tier-3,Rural,14.860406,95.887901,True,North
+516379,Rajkot,Latur,West Bengal,Tier-2,Urban,8.005282,69.005224,True,East
+724702,Rampur,Panchkula,Gujarat,Rural,Rural,8.440166,71.917486,True,West
+416503,Bhimavaram,Ujjain,Bihar,Tier-3,Rural,8.177358,96.547438,True,East
+997287,Nandyal,Akola,Delhi,Tier-2,Urban,16.502426,90.374169,True,North
+962283,Guntur,Orai,Madhya Pradesh,Tier-3,Rural,15.450843,84.056231,True,Central
+698388,Kishanganj,Eluru,Punjab,Tier-3,Rural,32.999906,72.486729,True,North
+582732,Jaunpur,Bhilai,Maharashtra,Tier-2,Urban,17.602705,72.013838,True,West
+710434,Ballia,Unnao,Rajasthan,Tier-3,Rural,14.746136,75.431071,True,North
+196369,Bhubaneswar,Jaunpur,Gujarat,Tier-2,Urban,23.403153,84.502883,True,West
+869933,Thanjavur,Ambarnath,Delhi,Tier-3,Rural,10.084442,77.41607,True,North
+281301,Farrukhabad,Berhampur,West Bengal,Rural,Rural,21.183463,94.071699,True,East
+704223,Nagaon,Korba,Madhya Pradesh,Tier-3,Rural,30.126912,70.765558,True,Central
+414985,Avadi,Chittoor,Telangana,Rural,Rural,9.009033,91.441894,True,South
+182289,Bokaro,Nizamabad,Uttar Pradesh,Tier-2,Urban,29.063292,94.734273,True,North
+464831,Malda,Mathura,Rajasthan,Tier-3,Rural,31.754398,80.594828,True,North
+226395,Sikar,Ramgarh,Bihar,Rural,Rural,31.484236,74.574812,True,East
+990742,Ballia,Bardhaman,Telangana,Tier-3,Rural,24.262144,68.331597,True,South
+762903,Jodhpur,Raiganj,Kerala,Tier-3,Rural,18.327148,76.838718,True,South
+434827,Khandwa,Bardhaman,Maharashtra,Metro,Urban,22.578103,72.337821,True,West
+831663,Shahjahanpur,Bihar Sharif,Punjab,Tier-2,Urban,13.961524,69.465075,True,North
+511967,Guwahati,Khora ,Madhya Pradesh,Tier-2,Urban,34.218087,89.832366,True,Central
+629247,Hapur,Gangtok,Haryana,Rural,Rural,10.43224,80.526134,True,Central
+513477,Jalna,Guntakal,Kerala,Tier-2,Urban,11.996335,77.748877,True,South
+699198,Kolhapur,Hyderabad,West Bengal,Rural,Rural,28.123506,83.89642,True,East
+189211,Agra,South Dumdum,Gujarat,Tier-3,Rural,18.76023,80.600242,True,West
+236708,Akola,Udaipur,Madhya Pradesh,Tier-2,Urban,28.574889,81.946753,True,Central
+611559,Aligarh,Pimpri-Chinchwad,Delhi,Tier-3,Rural,18.673608,84.56859,True,North
+745919,Rajahmundry,Phagwara,Punjab,Rural,Rural,34.921127,83.203186,True,North
+175124,Chinsurah,Mehsana,Delhi,Rural,Rural,15.188941,80.471906,True,North
+703998,Jhansi,Patna,Telangana,Tier-2,Urban,10.419055,87.480679,True,South
+483010,Bhagalpur,Gwalior,Uttar Pradesh,Tier-2,Urban,17.404312,77.301413,True,North
+787247,Kakinada,Udupi,Haryana,Tier-2,Urban,8.653584,76.839747,True,Central
+746154,Etawah,Jalna,Rajasthan,Metro,Urban,30.182769,91.281085,True,North
+252901,Jabalpur,Karawal Nagar,Haryana,Tier-3,Rural,19.892512,94.802183,True,Central
+309385,Bhatpara,Arrah,Delhi,Rural,Rural,26.504699,72.523745,True,North
+994188,Nagaon,Malda,Madhya Pradesh,Tier-2,Urban,10.31699,89.447867,True,Central
+751168,Kottayam,Ambattur,Delhi,Tier-3,Rural,33.021702,93.193818,True,North
+401659,Gorakhpur,Mira-Bhayandar,Assam,Tier-3,Rural,8.370799,88.120062,True,Northeast
+419939,Amravati,Dharmavaram,Karnataka,Tier-2,Urban,20.151662,68.659695,True,South
+875959,Kota,Yamunanagar,Delhi,Metro,Urban,22.526147,73.910239,True,North
+886804,Coimbatore,Chapra,Punjab,Tier-3,Rural,14.983766,82.007764,True,North
+248213,Bulandshahr,Sikar,Madhya Pradesh,Rural,Rural,26.766921,87.379557,True,Central
+711324,Guwahati,Pimpri-Chinchwad,Uttar Pradesh,Tier-3,Rural,32.463088,83.277174,True,North
+278593,Amaravati,Bongaigaon,Gujarat,Metro,Urban,9.622971,73.820186,True,West
+747983,Naihati,Vellore,Madhya Pradesh,Tier-2,Urban,15.324599,81.483864,True,Central
+169832,Ambala,Davanagere,Maharashtra,Metro,Urban,18.493419,75.868001,True,West
+792165,Hyderabad,Suryapet,Assam,Tier-3,Rural,17.725917,71.128852,True,Northeast
+780956,Lucknow,Firozabad,Gujarat,Rural,Rural,18.436127,96.413993,True,West
+844162,Sri Ganganagar,Gwalior,Punjab,Metro,Urban,10.6893,77.148223,True,North
+726111,Dibrugarh,Khammam,Assam,Rural,Rural,22.352137,73.406104,True,Northeast
+580233,Sasaram,Vasai-Virar,Punjab,Tier-3,Rural,23.138564,88.661607,True,North
+359409,Kadapa,Kadapa,Maharashtra,Tier-3,Rural,32.901293,76.842898,True,West
+512509,Warangal,Agra,West Bengal,Rural,Rural,28.098549,68.532795,True,East
+469007,Bokaro,Jamshedpur,Telangana,Metro,Urban,17.59521,76.76746,True,South
+389279,Barasat,Ulhasnagar,Punjab,Rural,Rural,29.921107,86.147979,True,North
+505977,Junagadh,Kakinada,Bihar,Metro,Urban,32.040856,91.6309,True,East
+681896,Thrissur,Parbhani,Maharashtra,Tier-2,Urban,33.626143,74.541898,True,West
+511929,Anantapur,Davanagere,Rajasthan,Rural,Rural,25.737157,70.546055,True,North
+646012,Ahmedabad,Anantapur,Uttar Pradesh,Rural,Rural,33.936354,85.761003,True,North
+819871,Ghaziabad,Maheshtala,Telangana,Tier-3,Rural,14.140555,74.970463,True,South
+547180,Phusro,Howrah,Tamil Nadu,Tier-3,Rural,34.204504,94.382326,True,South
+570988,Hospet,Parbhani,Rajasthan,Tier-3,Rural,22.640311,73.995961,True,North
+709254,Sagar,Jabalpur,Tamil Nadu,Rural,Rural,22.616553,91.203047,True,South
+244818,Giridih,Thanjavur,Assam,Metro,Urban,16.342957,88.448955,True,Northeast
+241822,Satna,Purnia,Punjab,Rural,Rural,19.611736,94.361061,True,North
+252203,Faridabad,Bikaner,Kerala,Tier-3,Rural,25.718257,84.380484,True,South
+432918,Amroha,Chapra,Tamil Nadu,Tier-3,Rural,9.830979,83.455885,True,South
+224138,Bongaigaon,Bikaner,Madhya Pradesh,Tier-3,Rural,12.971651,92.346153,True,Central
+862398,Kolhapur,Meerut,Tamil Nadu,Tier-3,Rural,8.79605,77.241936,True,South
+531228,Karnal,Jamshedpur,Uttar Pradesh,Rural,Rural,16.190399,89.622682,True,North
+767782,Ghaziabad,Rourkela,Assam,Tier-3,Rural,33.197751,75.940089,True,Northeast
+297062,Shahjahanpur,Thoothukudi,Kerala,Rural,Rural,10.882829,73.357648,True,South
+741709,Srikakulam,Saharsa,Kerala,Tier-2,Urban,24.657556,85.562531,True,South
+342128,Machilipatnam,Bareilly,Haryana,Tier-3,Rural,24.101739,74.696459,True,Central
+476712,Shimoga,Aizawl,Maharashtra,Rural,Rural,10.145837,90.614961,True,West
+626725,North Dumdum,Ramagundam,Tamil Nadu,Tier-3,Rural,30.845732,81.594141,True,South
+492124,Jalgaon,Alwar,Telangana,Tier-3,Rural,12.967365,79.236348,True,South
+244192,Vellore,Bhopal,West Bengal,Tier-3,Rural,12.422232,74.561919,True,East
+901677,Haridwar,Chandigarh,Uttar Pradesh,Rural,Rural,34.158007,94.837617,True,North
+333365,Kumbakonam,Gaya,Uttar Pradesh,Rural,Rural,28.0439,96.659059,True,North
+314498,Etawah,Surat,Kerala,Metro,Urban,9.785681,94.885993,True,South
+747033,Farrukhabad,Tezpur,West Bengal,Rural,Rural,21.228458,77.421973,True,East
+358771,Srinagar,Mahbubnagar,West Bengal,Tier-3,Rural,19.544003,90.510227,True,East
+871051,Ramagundam,Patiala,Haryana,Tier-2,Urban,30.25687,88.885826,True,Central
+741209,Mehsana,Ghaziabad,Uttar Pradesh,Rural,Rural,33.356757,84.586099,True,North
+650744,Dindigul,Hindupur,Punjab,Tier-3,Rural,25.317633,88.419264,True,North
+645940,North Dumdum,Morbi,Maharashtra,Rural,Rural,10.95154,81.250112,True,West
+144476,Kozhikode,Sultan Pur Majra,Bihar,Tier-2,Urban,31.700058,75.125928,True,East
+514828,Bhind,Munger,Punjab,Metro,Urban,34.563427,69.138297,True,North
+641198,Amravati,Bahraich,Uttar Pradesh,Tier-3,Rural,28.659317,95.915177,True,North
+405323,Moradabad,Kishanganj,Delhi,Metro,Urban,19.867955,93.64753,True,North
+967823,Kollam,Morena,Kerala,Rural,Rural,15.719694,72.828111,True,South
+742917,Ambarnath,Rajahmundry,Gujarat,Tier-2,Urban,32.813886,88.008636,True,West
+249149,Chittoor,Varanasi,Bihar,Tier-3,Rural,20.516632,86.736944,True,East
+857750,Secunderabad,Ajmer,Karnataka,Metro,Urban,21.51776,73.21337,True,South
+829928,Gulbarga,Aurangabad,Haryana,Tier-2,Urban,22.752992,79.398935,True,Central
+572788,Srikakulam,Panihati,Rajasthan,Rural,Rural,8.672627,81.156741,True,North
+847251,Siwan,Jodhpur,Bihar,Tier-2,Urban,32.186462,93.593905,True,East
+362230,Agartala,Nellore,Karnataka,Tier-3,Rural,16.750019,86.808716,True,South
+935176,Jalna,Bhimavaram,Madhya Pradesh,Rural,Rural,12.427839,89.264608,True,Central
+219710,Sagar,Jammu,Karnataka,Tier-3,Rural,27.068121,86.3881,True,South
+649262,Khandwa,Ahmedabad,Karnataka,Rural,Rural,27.096536,89.079341,True,South
+741804,Ajmer,Gudivada,Punjab,Metro,Urban,33.643355,78.98168,True,North
+146038,Kalyan-Dombivli,Dehradun,Uttar Pradesh,Tier-2,Urban,28.743029,94.455331,True,North
+791567,Naihati,Karaikudi,Haryana,Rural,Rural,31.292157,72.701599,True,Central
+287555,Ranchi,Patna,Tamil Nadu,Tier-3,Rural,28.767234,69.488004,True,South
+424553,Bathinda,Singrauli,Gujarat,Tier-3,Rural,27.714367,95.868017,True,West
+756883,Bikaner,Panihati,Gujarat,Tier-3,Rural,12.878793,94.057715,True,West
+103704,Guwahati,Nizamabad,Delhi,Tier-3,Rural,24.809129,75.340218,True,North
+621800,Mau,Salem,West Bengal,Metro,Urban,31.096099,83.761534,True,East
+737517,Madanapalle,Gangtok,Maharashtra,Rural,Rural,31.832979,74.898472,True,West
+791505,Gaya,Kollam,Haryana,Tier-3,Rural,20.844224,79.89439,True,Central
+730421,Phusro,Yamunanagar,Karnataka,Tier-3,Rural,24.202757,75.096682,True,South
+391622,Gulbarga,Gorakhpur,Punjab,Rural,Rural,24.733683,84.168911,True,North
+317723,Jabalpur,Ramagundam,Assam,Tier-2,Urban,9.320808,72.299429,True,Northeast
+465973,Bhagalpur,Vasai-Virar,Telangana,Tier-2,Urban,8.991468,92.761049,True,South
+706174,Chennai,Jodhpur,Telangana,Rural,Rural,30.62639,76.654805,True,South
+191962,Latur,Dindigul,Bihar,Rural,Rural,9.323847,80.091751,True,East
+269172,Bhusawal,Loni,Tamil Nadu,Tier-3,Rural,26.146443,85.721603,True,South
+833842,Raurkela Industrial Township,Hazaribagh,Madhya Pradesh,Metro,Urban,24.064163,90.83192,True,Central
+577456,Gandhinagar,Ulhasnagar,Tamil Nadu,Tier-2,Urban,28.23204,78.445471,True,South
+197649,Howrah,Muzaffarnagar,Maharashtra,Tier-3,Rural,28.749824,77.361834,True,West
+497346,Fatehpur,Jhansi,Bihar,Tier-2,Urban,30.147148,89.994818,True,East
+677210,Jabalpur,Bihar Sharif,Assam,Rural,Rural,9.752998,81.653688,True,Northeast
+828361,Bhimavaram,Durgapur,Karnataka,Rural,Rural,31.204014,77.547047,True,South
+650131,Bharatpur,Gangtok,Uttar Pradesh,Rural,Rural,13.665825,74.062478,True,North
+214611,Chandrapur,Kolhapur,Maharashtra,Tier-2,Urban,23.426911,96.401148,True,West
+191928,Alappuzha,Panvel,Punjab,Rural,Rural,21.058901,87.970974,True,North
+926471,Barasat,Agartala,Bihar,Tier-2,Urban,34.629518,76.328432,True,East
+988980,Bhusawal,Serampore,Haryana,Tier-2,Urban,16.545191,83.236346,True,Central
+471042,Silchar,Kishanganj,Haryana,Metro,Urban,33.031845,85.814409,True,Central
+644951,Muzaffarnagar,Hyderabad,West Bengal,Tier-2,Urban,27.687988,82.434492,True,East
+288646,Sangli-Miraj & Kupwad,Muzaffarpur,Kerala,Rural,Rural,31.858919,74.748928,True,South
+302957,Dhule,Asansol,Gujarat,Tier-2,Urban,8.042685,68.695617,True,West
+935434,Gaya,Ballia,Telangana,Tier-2,Urban,11.183995,92.594024,True,South
+745197,Morbi,Warangal,Kerala,Rural,Rural,34.972649,80.007193,True,South
+466634,Ghaziabad,Bidar,Rajasthan,Metro,Urban,23.131219,86.487603,True,North
+771736,Nanded,Nandyal,Maharashtra,Rural,Rural,13.432053,76.167174,True,West
+171131,Bathinda,Fatehpur,Kerala,Tier-2,Urban,16.309859,82.693999,True,South
+904291,Amaravati,South Dumdum,Rajasthan,Metro,Urban,8.165544,87.889238,True,North
+515287,Durg,Ajmer,Rajasthan,Rural,Rural,27.558709,85.863807,True,North
+972460,Maheshtala,Purnia,Maharashtra,Metro,Urban,12.741985,77.58493,True,West
+805139,Singrauli,Phusro,Rajasthan,Tier-3,Rural,20.935923,81.760513,True,North
+777015,Salem,Belgaum,Maharashtra,Tier-2,Urban,11.665355,72.506202,True,West
+663051,Giridih,Nanded,West Bengal,Metro,Urban,32.190072,81.411632,True,East
+534061,Hazaribagh,Noida,Assam,Metro,Urban,33.050329,69.624646,True,Northeast
+413884,Darbhanga,Madurai,Punjab,Metro,Urban,23.253451,87.667731,True,North
+661916,Ghaziabad,Saharanpur,Punjab,Metro,Urban,8.505398,84.744532,True,North
+938373,Medininagar,Gwalior,Rajasthan,Rural,Rural,32.737034,91.077701,True,North
+256557,Raiganj,Ramagundam,Karnataka,Tier-3,Rural,15.572421,68.904022,True,South
+756944,Raurkela Industrial Township,Sambalpur,Uttar Pradesh,Tier-2,Urban,22.425376,72.813115,True,North
+508489,Danapur,Kochi,Haryana,Tier-3,Rural,13.059231,71.388495,True,Central
+888047,Bhiwandi,Bhilwara,Kerala,Rural,Rural,16.323598,92.876765,True,South
+133164,Srikakulam,Gorakhpur,Madhya Pradesh,Rural,Rural,15.33043,70.517136,True,Central
+349185,Nanded,Hajipur,Bihar,Tier-3,Rural,18.032757,92.054267,True,East
+326639,Pimpri-Chinchwad,Kozhikode,Gujarat,Rural,Rural,22.177711,73.07537,True,West
+923073,Pimpri-Chinchwad,Proddatur,Rajasthan,Tier-2,Urban,9.009666,73.860854,True,North
+565330,Rampur,Berhampur,Karnataka,Tier-2,Urban,21.661857,91.171733,True,South
+624344,Amravati,Gudivada,Bihar,Tier-3,Rural,12.1601,77.863361,True,East
+868020,Kottayam,Vellore,West Bengal,Tier-3,Rural,31.594736,77.000403,True,East
+250255,Orai,Bhiwandi,Rajasthan,Tier-3,Rural,28.775998,70.849295,True,North
+809589,Mangalore,Mahbubnagar,Punjab,Tier-3,Rural,34.803449,73.950426,True,North
+581682,Barasat,Jaipur,Maharashtra,Rural,Rural,18.464882,93.079496,True,West
+104309,Allahabad,Chapra,Karnataka,Rural,Rural,16.396496,69.276869,True,South
+723155,Chapra,Coimbatore,Assam,Tier-3,Rural,31.540628,77.665403,True,Northeast
+148381,Gulbarga,Gaya,Bihar,Tier-3,Rural,10.783776,90.219225,True,East
+427659,Bellary,Nandyal,Madhya Pradesh,Tier-2,Urban,8.606967,89.996321,True,Central
+320039,Gangtok,Hajipur,Telangana,Metro,Urban,16.66377,73.583824,True,South
+658131,Aizawl,Gandhinagar,Gujarat,Tier-2,Urban,16.617044,80.792353,True,West
+385898,Karaikudi,Sagar,Karnataka,Tier-3,Rural,12.03166,75.93547,True,South
+753205,Raichur,Ongole,Maharashtra,Metro,Urban,23.109896,70.968883,True,West
+467335,Serampore,Sangli-Miraj & Kupwad,Punjab,Rural,Rural,22.832873,75.860511,True,North
+943058,Bokaro,Ramagundam,Madhya Pradesh,Tier-2,Urban,15.648228,75.099927,True,Central
+426503,Suryapet,Parbhani,Karnataka,Tier-3,Rural,24.558098,77.823428,True,South
+153190,Adoni,Anantapuram,West Bengal,Metro,Urban,11.511998,81.651332,True,East
+152906,Meerut,Sirsa,Telangana,Tier-2,Urban,10.860027,69.560196,True,South
+510954,Satna,Karnal,Uttar Pradesh,Rural,Rural,12.832541,85.28752,True,North
+760047,Rajahmundry,Bhalswa Jahangir Pur,Haryana,Tier-3,Rural,30.576709,88.281599,True,Central
+472899,Kottayam,Moradabad,Haryana,Rural,Rural,16.435898,91.705817,True,Central
+895242,Bhimavaram,Tiruppur,Madhya Pradesh,Rural,Rural,26.113497,83.471063,True,Central
+892453,Kurnool,Danapur,Bihar,Tier-2,Urban,28.639564,84.46589,True,East
+952336,Miryalaguda,Serampore,Karnataka,Tier-2,Urban,29.663463,88.259383,True,South
+577714,Varanasi,Muzaffarnagar,Karnataka,Rural,Rural,16.380575,86.68814,True,South
+588003,Durgapur,South Dumdum,Kerala,Rural,Rural,20.704739,95.476,True,South
+746910,Navi Mumbai,Katihar,Tamil Nadu,Tier-3,Rural,14.967425,78.540031,True,South
+833599,Aurangabad,Siliguri,Tamil Nadu,Rural,Rural,32.766139,77.579511,True,South
+440536,Tezpur,Bhavnagar,Assam,Rural,Rural,20.238643,68.87766,True,Northeast
+218370,Phusro,New Delhi,West Bengal,Tier-2,Urban,17.488902,81.376009,True,East
+395968,Dehri,Vellore,Tamil Nadu,Tier-3,Rural,28.734421,85.528767,True,South
+632623,Firozabad,Akola,Tamil Nadu,Rural,Rural,10.77917,91.709034,True,South
+212178,Bongaigaon,Jabalpur,Kerala,Tier-3,Rural,16.798483,86.834091,True,South
+416793,Jammu,Amravati,Kerala,Metro,Urban,22.38413,79.623678,True,South
+350164,Kavali,Meerut,Uttar Pradesh,Tier-2,Urban,24.763621,83.890522,True,North
+502460,Naihati,Dibrugarh,West Bengal,Metro,Urban,9.783618,74.038906,True,East
+719677,Etawah,Dehri,Madhya Pradesh,Tier-2,Urban,19.641009,96.425952,True,Central
+925571,Kanpur,Sangli-Miraj & Kupwad,Haryana,Rural,Rural,17.239423,88.129862,True,Central
+794799,Vasai-Virar,Bhagalpur,Tamil Nadu,Metro,Urban,26.07934,89.441644,True,South
+702080,Tiruppur,Karimnagar,Madhya Pradesh,Tier-2,Urban,30.592201,71.315363,True,Central
+585394,Jaunpur,Tiruvottiyur,Haryana,Tier-2,Urban,16.785209,70.831963,True,Central
+284731,Muzaffarpur,Haldia,West Bengal,Tier-3,Rural,16.316965,79.768017,True,East
+214027,Maheshtala,Kozhikode,Haryana,Tier-3,Rural,26.508734,85.295757,True,Central
+497316,Tadepalligudem,Mangalore,Assam,Tier-2,Urban,16.840023,86.704684,True,Northeast
+194930,Nadiad,Phagwara,Maharashtra,Tier-2,Urban,13.875518,72.028585,True,West
+891662,Motihari,Nangloi Jat,Haryana,Tier-2,Urban,25.175586,68.005346,True,Central
+792984,Bhubaneswar,Burhanpur,Tamil Nadu,Tier-3,Rural,12.028844,83.406419,True,South
+745474,Bhind,Pimpri-Chinchwad,Uttar Pradesh,Tier-2,Urban,23.604148,73.674332,True,North
+431976,Aligarh,Jammu,Telangana,Rural,Rural,16.092854,91.036053,True,South
+419343,Tirupati,Srikakulam,Telangana,Tier-3,Rural,32.799544,95.163618,True,South
+460987,Karnal,Kirari Suleman Nagar,Madhya Pradesh,Metro,Urban,34.73781,84.899082,True,Central
+635218,Rewa,Munger,Haryana,Tier-3,Rural,18.91333,71.699115,True,Central
+165442,Phagwara,Dibrugarh,Gujarat,Tier-2,Urban,17.969018,83.917669,True,West
+100884,Gorakhpur,Davanagere,Maharashtra,Tier-3,Rural,26.990561,91.801845,True,West
+215027,Tiruppur,Bulandshahr,Rajasthan,Tier-2,Urban,31.253692,93.104709,True,North
+552686,Tirunelveli,Miryalaguda,Delhi,Tier-3,Rural,26.959991,79.433781,True,North
+846348,Howrah,Ahmedabad,Rajasthan,Rural,Rural,18.33532,79.065386,True,North
+321476,Uluberia,Shimla,Punjab,Rural,Rural,25.887164,81.771271,True,North
+682401,Ujjain,Howrah,Delhi,Tier-2,Urban,18.384067,94.809979,True,North
+537503,Farrukhabad,Pondicherry,Assam,Tier-2,Urban,12.165217,96.926225,True,Northeast
+231647,Nashik,Miryalaguda,Telangana,Tier-3,Rural,11.625491,70.080634,True,South
+250990,Guwahati,Chittoor,Maharashtra,Rural,Rural,27.476159,82.114339,True,West
+242371,Pune,Bulandshahr,Uttar Pradesh,Rural,Rural,10.285913,86.625044,True,North
+578180,Ramagundam,Hindupur,Uttar Pradesh,Metro,Urban,32.126727,88.166325,True,North
+546383,Bidhannagar,Kamarhati,Bihar,Metro,Urban,24.827709,81.177436,True,East
+678866,Moradabad,Bhimavaram,Uttar Pradesh,Tier-3,Rural,30.141928,79.156727,True,North
+294816,Tadipatri,Mango,Delhi,Metro,Urban,19.46884,68.21547,True,North
+987938,Tiruvottiyur,Bhilwara,West Bengal,Tier-2,Urban,27.734661,88.65177,True,East
+530794,Pimpri-Chinchwad,Rajahmundry,Gujarat,Metro,Urban,33.01724,84.714218,True,West
+139704,Karimnagar,Hajipur,Maharashtra,Tier-3,Rural,23.340039,88.441594,True,West
+708455,Serampore,Nagpur,Karnataka,Rural,Rural,21.001389,88.024421,True,South
+865654,Bihar Sharif,Udupi,Tamil Nadu,Rural,Rural,27.744916,96.523794,True,South
+916704,Gopalpur,Sri Ganganagar,Kerala,Tier-2,Urban,15.54435,82.991537,True,South
+739705,Vijayanagaram,Malegaon,Punjab,Tier-3,Rural,10.388051,81.701096,True,North
+795978,Bidar,Mathura,Madhya Pradesh,Rural,Rural,33.931098,70.264376,True,Central
+665389,Hyderabad,Secunderabad,Telangana,Metro,Urban,29.548652,77.062492,True,South
+460234,Bhiwani,Mumbai,Maharashtra,Tier-3,Rural,22.445898,68.312719,True,West
+637566,Gangtok,Tiruvottiyur,West Bengal,Tier-3,Rural,32.463487,84.644994,True,East
+541467,Farrukhabad,Secunderabad,Rajasthan,Tier-2,Urban,17.528693,96.355055,True,North
+403257,Udupi,Anantapuram,Gujarat,Tier-3,Rural,12.52272,88.156484,True,West
+885829,Ulhasnagar,Amroha,Haryana,Metro,Urban,16.209913,90.765625,True,Central
+164401,Adoni,Chittoor,Gujarat,Tier-3,Rural,24.991101,84.766092,True,West
+154127,Mirzapur,Tadipatri,Haryana,Tier-2,Urban,25.720637,76.460843,True,Central
+754643,Kota,Nagercoil,Madhya Pradesh,Tier-2,Urban,8.737048,82.058045,True,Central
+630155,Ichalkaranji,Durgapur,Tamil Nadu,Metro,Urban,10.075281,90.729122,True,South
+238976,Panvel,Deoghar,Gujarat,Rural,Rural,24.62654,75.981296,True,West
+114892,Patiala,Serampore,Gujarat,Tier-3,Rural,28.018587,85.510825,True,West
+720515,Gurgaon,Sambhal,Bihar,Tier-3,Rural,27.952115,87.115514,True,East
+947082,Nashik,Kollam,Rajasthan,Tier-3,Rural,12.735783,90.693303,True,North
+608473,Gurgaon,Ghaziabad,Delhi,Tier-3,Rural,12.881848,83.294277,True,North
+459502,Bangalore,Amroha,Maharashtra,Tier-2,Urban,34.569935,96.053023,True,West
+961639,Dindigul,Akola,Haryana,Tier-3,Rural,12.162058,82.3825,True,Central
+907789,Korba,Malda,Uttar Pradesh,Metro,Urban,18.345509,87.159351,True,North
+768545,Sikar,Bellary,Madhya Pradesh,Metro,Urban,12.516648,84.754964,True,Central
+461838,Mysore,Guwahati,Assam,Tier-3,Rural,9.466796,75.667469,True,Northeast
+221628,Mumbai,Karnal,Assam,Tier-2,Urban,9.418126,81.456433,True,Northeast
+416006,Karawal Nagar,Jammu,West Bengal,Tier-2,Urban,20.859188,95.499301,True,East
+658388,Ramagundam,Cuttack,Bihar,Tier-3,Rural,14.308855,87.821789,True,East
+597643,Proddatur,Davanagere,Uttar Pradesh,Tier-3,Rural,15.090879,83.382822,True,North
+112439,Muzaffarnagar,Chennai,Uttar Pradesh,Tier-3,Rural,15.79739,91.121962,True,North
+811451,Pali,Jalgaon,Uttar Pradesh,Tier-3,Rural,16.523593,83.377349,True,North
+202093,Gwalior,Salem,Maharashtra,Tier-3,Rural,32.778228,86.4853,True,West
+552760,Jodhpur,Kharagpur,Assam,Tier-3,Rural,24.48311,86.909912,True,Northeast
+451238,Ambattur,Agartala,Gujarat,Tier-2,Urban,15.298805,91.267174,True,West
+786128,Gorakhpur,Durg,Gujarat,Tier-2,Urban,23.772775,81.372149,True,West
+885478,Surendranagar Dudhrej,Bokaro,Telangana,Tier-3,Rural,14.528518,87.484806,True,South
+304394,Thrissur,Bihar Sharif,Kerala,Tier-2,Urban,22.038713,87.653827,True,South
+428487,Nagaon,Hindupur,Tamil Nadu,Rural,Rural,22.785539,87.511254,True,South
+171252,Kottayam,Kharagpur,Assam,Rural,Rural,8.322958,70.833264,True,Northeast
+818798,Dehradun,Shimoga,Karnataka,Tier-2,Urban,20.040439,74.363073,True,South
+364132,Kharagpur,Uluberia,Gujarat,Metro,Urban,13.213147,68.687314,True,West
+159645,Avadi,Varanasi,Karnataka,Metro,Urban,33.339648,87.04156,True,South
+327357,Maheshtala,Raiganj,Assam,Tier-2,Urban,33.663202,86.504404,True,Northeast
+225805,South Dumdum,Hosur,Madhya Pradesh,Metro,Urban,10.332432,85.535888,True,Central
+788279,Gwalior,Berhampur,Uttar Pradesh,Tier-3,Rural,28.62416,86.789269,True,North
+293743,Jammu,Dehradun,Kerala,Rural,Rural,32.192044,88.173955,True,South
+408877,Ambarnath,Pallavaram,Gujarat,Tier-3,Rural,20.607801,95.14928,True,West
+575470,Agra,Amravati,Telangana,Tier-2,Urban,32.912776,76.015123,True,South
+825846,Sirsa,Darbhanga,Uttar Pradesh,Tier-2,Urban,32.39157,90.326535,True,North
+369836,Berhampore,Anand,Rajasthan,Tier-3,Rural,12.373083,70.145915,True,North
+165417,Deoghar,Bhubaneswar,Kerala,Rural,Rural,18.335573,77.646987,True,South
+370782,Erode,Pali,Maharashtra,Rural,Rural,33.801354,75.675281,True,West
+172769,New Delhi,Firozabad,West Bengal,Rural,Rural,21.276488,94.929003,True,East
+511707,Tirunelveli,Bidhannagar,Haryana,Tier-3,Rural,12.817939,82.269662,True,Central
+666893,Sultan Pur Majra,Tinsukia,Tamil Nadu,Tier-3,Rural,28.755098,74.333208,True,South
+211410,Bikaner,Thane,Telangana,Metro,Urban,32.640449,88.746609,True,South
+136554,Kollam,Korba,Karnataka,Tier-3,Rural,9.968827,84.568992,True,South
+914992,Bihar Sharif,Avadi,Gujarat,Tier-2,Urban,20.038815,93.998859,True,West
+784578,Kanpur,Mangalore,Tamil Nadu,Tier-3,Rural,25.289052,95.053918,True,South
+509451,Salem,Guntur,Telangana,Tier-3,Rural,15.193785,88.301601,True,South
+510339,Fatehpur,Madurai,Bihar,Tier-2,Urban,23.515287,82.946107,True,East
+614514,Bhind,New Delhi,Kerala,Metro,Urban,20.909765,79.71347,True,South
+918871,Chandigarh,Jodhpur,Madhya Pradesh,Metro,Urban,29.931443,70.032891,True,Central
+103468,Bangalore,Bally,Delhi,Metro,Urban,18.379445,87.988578,True,North
+605483,Ghaziabad,Shahjahanpur,Kerala,Metro,Urban,11.272499,83.523818,True,South
+449636,Ludhiana,Yamunanagar,Rajasthan,Metro,Urban,26.409565,79.617829,True,North
+778506,Phusro,Davanagere,Telangana,Tier-2,Urban,10.448008,83.504163,True,South
+184365,Guntur,Hindupur,Rajasthan,Tier-2,Urban,30.711903,90.053139,True,North
+779259,Phusro,Srikakulam,Gujarat,Rural,Rural,13.484253,84.079789,True,West
+792829,Arrah,Sultan Pur Majra,Uttar Pradesh,Tier-2,Urban,13.157085,88.180586,True,North
+211954,Ramagundam,Sambalpur,Bihar,Metro,Urban,25.026661,78.418573,True,East
+763529,Durgapur,Hajipur,Karnataka,Tier-3,Rural,19.825561,73.49447,True,South
+302472,Mira-Bhayandar,Ahmedabad,Maharashtra,Rural,Rural,8.684844,96.895123,True,West
+612997,Madurai,Davanagere,Delhi,Tier-3,Rural,18.496723,90.989436,True,North
+422679,Kalyan-Dombivli,Bangalore,Telangana,Tier-2,Urban,21.491472,95.983662,True,South
+571132,Thiruvananthapuram,Amaravati,Kerala,Tier-3,Rural,34.097502,68.47613,True,South
+158777,South Dumdum,Chapra,Rajasthan,Tier-3,Rural,17.118402,88.909348,True,North
+223928,Bijapur,Morena,Uttar Pradesh,Tier-3,Rural,13.715311,86.961648,True,North
+580636,Satna,Chapra,Punjab,Tier-3,Rural,33.382424,93.235801,True,North
+256189,Kalyan-Dombivli,Karimnagar,Punjab,Rural,Rural,28.00839,74.756584,True,North
+138669,Jaipur,Gaya,Karnataka,Rural,Rural,27.857413,82.177947,True,South
+594109,Lucknow,Burhanpur,Maharashtra,Tier-3,Rural,32.49383,85.93279,True,West
+835363,Farrukhabad,Jhansi,Delhi,Tier-3,Rural,25.517233,68.416591,True,North
+152384,Bidhannagar,Solapur,Telangana,Tier-3,Rural,32.425883,91.801437,True,South
+578344,Unnao,Kulti,Karnataka,Rural,Rural,24.503099,92.225213,True,South
+957525,North Dumdum,Madanapalle,Karnataka,Metro,Urban,30.071701,71.311211,True,South
+937995,Orai,Gurgaon,Haryana,Rural,Rural,24.62197,69.830193,True,Central
+546915,Salem,Thane,Delhi,Tier-2,Urban,17.108264,92.240982,True,North
+811351,Jhansi,Varanasi,Madhya Pradesh,Tier-3,Rural,18.854232,71.503271,True,Central
+703945,Siwan,Haridwar,Telangana,Rural,Rural,22.73889,77.326107,True,South
+323589,Tadipatri,Motihari,Kerala,Tier-2,Urban,28.634153,85.199472,True,South
+166292,Miryalaguda,Jehanabad,Rajasthan,Tier-3,Rural,11.260128,72.095867,True,North
+276214,Haldia,Pune,Uttar Pradesh,Metro,Urban,26.799986,84.048824,True,North
+355479,Ghaziabad,Nanded,West Bengal,Tier-2,Urban,32.993239,69.180268,True,East
+929478,Giridih,Kota,Karnataka,Tier-2,Urban,30.878901,85.760804,True,South
+265416,Alappuzha,Ichalkaranji,Kerala,Tier-2,Urban,8.422019,82.122057,True,South
+107574,Madurai,Jabalpur,Maharashtra,Tier-2,Urban,12.844147,70.585096,True,West
+722571,Vijayanagaram,Bellary,Telangana,Rural,Rural,31.946709,80.070445,True,South
+930724,Bangalore,Bangalore,Kerala,Rural,Rural,28.859193,88.078392,True,South
+250038,Jabalpur,Bhiwandi,Delhi,Metro,Urban,25.275294,83.169519,True,North
+350875,Coimbatore,Mumbai,Uttar Pradesh,Tier-3,Rural,33.328419,85.705602,True,North
+725236,Machilipatnam,Salem,Maharashtra,Metro,Urban,12.860013,82.496741,True,West
+757658,Parbhani,Khandwa,Karnataka,Metro,Urban,30.315057,76.734793,True,South
+104792,Thiruvananthapuram,Katni,Uttar Pradesh,Metro,Urban,23.058181,73.565183,True,North
+200331,Bongaigaon,Jalandhar,Punjab,Rural,Rural,24.710865,93.019201,True,North
+632195,Kishanganj,Sultan Pur Majra,Punjab,Rural,Rural,13.920456,90.339607,True,North
+318217,Proddatur,Muzaffarnagar,Telangana,Tier-2,Urban,15.463518,73.617851,True,South
+256465,Ludhiana,Mehsana,Kerala,Tier-2,Urban,26.501581,96.088641,True,South
+621682,Mangalore,Kanpur,West Bengal,Tier-2,Urban,12.760743,87.434136,True,East
+156652,Srinagar,Kakinada,Maharashtra,Tier-3,Rural,25.411243,76.266871,True,West
+363592,Alwar,Hospet,Uttar Pradesh,Tier-3,Rural,17.025955,91.349457,True,North
+575159,Nagercoil,Nizamabad,Kerala,Tier-2,Urban,9.169572,89.47209,True,South
+663463,Sultan Pur Majra,Kirari Suleman Nagar,Bihar,Rural,Rural,12.748965,90.779269,True,East
+639915,Mumbai,Sultan Pur Majra,West Bengal,Tier-2,Urban,11.133757,93.957296,True,East
+566428,Mango,Hospet,Madhya Pradesh,Rural,Rural,24.00308,77.453197,True,Central
+883377,Kurnool,Bongaigaon,Delhi,Tier-3,Rural,26.275019,77.444864,True,North
+215482,Eluru,Latur,Kerala,Tier-3,Rural,16.80557,70.84386,True,South
+532637,Mahbubnagar,Bhimavaram,Madhya Pradesh,Rural,Rural,31.48693,78.890439,True,Central
+177101,Ghaziabad,Chinsurah,Delhi,Rural,Rural,20.716737,82.047824,True,North
+557037,Aurangabad,Tiruchirappalli,Bihar,Tier-2,Urban,11.913414,94.908726,True,East
+286710,Fatehpur,Dehradun,West Bengal,Tier-2,Urban,18.457918,71.955734,True,East
+303586,Kurnool,Korba,Madhya Pradesh,Rural,Rural,25.06457,96.291121,True,Central
+452207,Vijayanagaram,Gangtok,Delhi,Tier-2,Urban,11.434718,88.074105,True,North
+394234,Kavali,Rewa,Maharashtra,Metro,Urban,11.68554,92.69789,True,West
+538539,Nashik,Korba,West Bengal,Tier-3,Rural,12.622436,77.963704,True,East
+409499,Chinsurah,Mumbai,Bihar,Rural,Rural,24.298172,90.896862,True,East
+741233,Chandigarh,Pune,Telangana,Rural,Rural,32.450609,84.765522,True,South
+996536,Tiruppur,Amroha,Punjab,Rural,Rural,14.201962,79.939188,True,North
+612977,Surat,Hosur,Punjab,Tier-3,Rural,31.279374,74.276836,True,North
+977646,Sonipat,Malegaon,West Bengal,Metro,Urban,20.494599,68.420612,True,East
+871939,Kozhikode,Amravati,Uttar Pradesh,Tier-3,Rural,31.560159,75.187112,True,North
+707615,Nizamabad,Munger,Uttar Pradesh,Rural,Rural,14.004978,94.896911,True,North
+701568,Gudivada,Aurangabad,Tamil Nadu,Metro,Urban,32.252798,80.115384,True,South
+142004,Thiruvananthapuram,Danapur,Maharashtra,Tier-2,Urban,34.764385,89.270813,True,West
+135253,Sikar,Shahjahanpur,Punjab,Metro,Urban,19.493836,79.435285,True,North
+936782,Durg,Haldia,Kerala,Tier-3,Rural,26.809645,70.841977,True,South
+352194,Berhampur,Begusarai,West Bengal,Rural,Rural,10.243471,89.839282,True,East
+867333,Dhule,Amravati,Madhya Pradesh,Tier-3,Rural,18.978688,74.322188,True,Central
+410158,Madurai,Bhubaneswar,Rajasthan,Rural,Rural,14.454685,96.969598,True,North
+603088,Rourkela,Ghaziabad,Maharashtra,Metro,Urban,26.063961,72.692282,True,West
+999596,Varanasi,Kolhapur,West Bengal,Rural,Rural,23.400282,84.926143,True,East
+586288,Bardhaman,Bikaner,West Bengal,Rural,Rural,28.839545,93.351772,True,East
+293929,Ballia,New Delhi,Uttar Pradesh,Tier-2,Urban,29.326185,78.742193,True,North
+838094,Serampore,Bareilly,West Bengal,Rural,Rural,25.101862,92.951097,True,East
+503575,Bhilai,Giridih,Karnataka,Tier-2,Urban,32.12273,77.654278,True,South
+410997,Nandyal,Bulandshahr,Maharashtra,Rural,Rural,19.499361,75.823892,True,West
+668784,Erode,Bangalore,Haryana,Rural,Rural,23.531193,74.007246,True,Central
+184891,Unnao,Gulbarga,Telangana,Rural,Rural,24.752291,77.735146,True,South
+157474,Berhampur,Karnal,Bihar,Tier-3,Rural,21.897885,94.390119,True,East
+154067,Rewa,Kurnool,Rajasthan,Metro,Urban,10.996097,78.602135,True,North
+142859,Bellary,Anantapur,Haryana,Tier-3,Rural,17.870421,73.082755,True,Central
+839113,Srinagar,Suryapet,Punjab,Tier-2,Urban,9.80916,88.570777,True,North
+245129,Barasat,Katihar,Delhi,Rural,Rural,34.493794,74.920348,True,North
+780566,Srikakulam,Hindupur,Karnataka,Rural,Rural,20.919324,95.23529,True,South
+836984,Meerut,Burhanpur,Haryana,Rural,Rural,13.664437,89.605485,True,Central
+436030,Jhansi,Ozhukarai,Delhi,Metro,Urban,17.523215,75.753378,True,North
+543473,Khandwa,Bhiwani,Telangana,Rural,Rural,15.482924,69.837706,True,South
+574386,Erode,Malegaon,Rajasthan,Rural,Rural,21.128126,83.273795,True,North
+593002,Raiganj,Tinsukia,Karnataka,Rural,Rural,27.165283,87.67094,True,South
+406461,Aurangabad,Raebareli,Punjab,Metro,Urban,20.203416,78.67623,True,North
+826897,Durgapur,Buxar,Telangana,Metro,Urban,29.837489,95.285401,True,South
+297503,Orai,Vijayanagaram,Karnataka,Metro,Urban,32.081387,81.278349,True,South
+509660,Mangalore,Hosur,Karnataka,Tier-3,Rural,32.244538,76.362808,True,South
+214677,Haridwar,Madurai,Karnataka,Tier-3,Rural,12.448688,71.248713,True,South
+620438,Hapur,Bardhaman,Tamil Nadu,Rural,Rural,12.063448,73.923429,True,South
+123792,Guwahati,Bhalswa Jahangir Pur,Telangana,Tier-2,Urban,15.915575,96.117664,True,South
+238440,Vellore,Hospet,Punjab,Tier-2,Urban,20.795433,80.183769,True,North
+776000,Jamnagar,Thanjavur,Madhya Pradesh,Tier-3,Rural,8.580022,73.482759,True,Central
+940946,Pondicherry,Ahmedabad,Maharashtra,Rural,Rural,14.272858,95.476013,True,West
+452192,Junagadh,Ulhasnagar,Telangana,Rural,Rural,19.115677,77.940982,True,South
+925045,Sambhal,Jorhat,Telangana,Rural,Rural,16.810273,85.20736,True,South
+655919,Adoni,Davanagere,Madhya Pradesh,Tier-3,Rural,30.731513,80.912433,True,Central
+694806,Ulhasnagar,Nashik,Gujarat,Tier-3,Rural,11.562765,90.8911,True,West
+927607,Jalna,Raipur,Tamil Nadu,Rural,Rural,15.020201,82.04305,True,South
+907141,Rohtak,Mehsana,Gujarat,Tier-3,Rural,30.82887,72.301812,True,West
+578073,Bangalore,Bhusawal,Gujarat,Tier-2,Urban,33.817774,85.940277,True,West
+846389,Pallavaram,South Dumdum,Tamil Nadu,Tier-2,Urban,22.453551,73.286135,True,South
+980103,Delhi,Ghaziabad,Tamil Nadu,Metro,Urban,27.119001,94.236623,True,South
+260940,Kolhapur,Solapur,Kerala,Tier-3,Rural,12.353877,71.390603,True,South
+702433,Kamarhati,Rampur,Rajasthan,Metro,Urban,11.414785,75.551809,True,North
+315120,Patiala,Asansol,Tamil Nadu,Tier-2,Urban,23.187156,69.005984,True,South
+460549,Panchkula,Bhilwara,Rajasthan,Tier-2,Urban,11.994494,81.004444,True,North
+659565,Ambarnath,Gwalior,Tamil Nadu,Tier-3,Rural,16.142114,94.692585,True,South
+623676,Sambhal,Meerut,Uttar Pradesh,Tier-2,Urban,28.74999,95.485883,True,North
+435772,Surendranagar Dudhrej,Suryapet,Bihar,Tier-3,Rural,12.213438,96.134355,True,East
+632056,Ambattur,Amroha,Punjab,Metro,Urban,16.944577,88.458089,True,North
+403905,Jaunpur,Mira-Bhayandar,West Bengal,Metro,Urban,34.17935,89.870688,True,East
+799282,Kamarhati,Sirsa,Haryana,Tier-3,Rural,11.971254,84.391714,True,Central
+563581,Chandigarh,Bathinda,Bihar,Tier-2,Urban,17.14448,71.257153,True,East
+142027,Sultan Pur Majra,Bhiwani,West Bengal,Tier-2,Urban,11.764429,83.97784,True,East
+126000,Jehanabad,Ranchi,Gujarat,Metro,Urban,18.844008,92.385431,True,West
+474754,Tinsukia,Kalyan-Dombivli,West Bengal,Rural,Rural,10.496991,69.595975,True,East
+304629,Rajahmundry,Silchar,Telangana,Tier-3,Rural,23.752649,74.442172,True,South
+904357,Bongaigaon,Erode,Bihar,Metro,Urban,15.504034,68.653911,True,East
+990714,Hazaribagh,Sangli-Miraj & Kupwad,Punjab,Metro,Urban,20.027368,87.475176,True,North
+636648,Bhusawal,Bardhaman,Karnataka,Rural,Rural,18.649438,82.223495,True,South
+734470,Bilaspur,Raipur,Haryana,Tier-3,Rural,21.812008,69.625381,True,Central
+478603,Sultan Pur Majra,Darbhanga,Telangana,Tier-3,Rural,18.734066,88.762949,True,South
+487585,Darbhanga,Jehanabad,Uttar Pradesh,Tier-3,Rural,18.425041,68.353533,True,North
+468422,Udaipur,Chandrapur,Rajasthan,Rural,Rural,16.318304,80.921705,True,North
+191853,Dharmavaram,Durg,Punjab,Rural,Rural,13.823769,93.746341,True,North
+535798,Hyderabad,Thiruvananthapuram,Madhya Pradesh,Tier-3,Rural,29.699509,76.370387,True,Central
+863364,Malda,Satara,Kerala,Tier-3,Rural,34.199738,80.291134,True,South
+534313,Ghaziabad,Bardhaman,Bihar,Metro,Urban,11.768328,85.028222,True,East
+250616,Satna,Tiruchirappalli,Karnataka,Rural,Rural,13.610162,81.763781,True,South
+650818,Thanjavur,Uluberia,Assam,Tier-3,Rural,34.639235,69.917358,True,Northeast
+892843,Kurnool,Hospet,Haryana,Tier-2,Urban,18.145855,68.191947,True,Central
+386606,Patna,Jalandhar,Telangana,Rural,Rural,19.191878,84.118602,True,South
+695503,Karnal,Chandrapur,Madhya Pradesh,Rural,Rural,28.391581,71.970884,True,Central
+972712,Bangalore,Tirunelveli,Tamil Nadu,Rural,Rural,18.307777,84.062141,True,South
+962767,Nashik,Narasaraopet,Maharashtra,Rural,Rural,30.308704,92.202971,True,West
+618101,Navi Mumbai,Panchkula,Gujarat,Rural,Rural,23.100589,81.440103,True,West
+929653,Jabalpur,Raipur,Maharashtra,Tier-2,Urban,8.06606,75.617634,True,West
+974767,Gandhinagar,Rajpur Sonarpur,Telangana,Rural,Rural,25.187142,71.601131,True,South
+401663,Ludhiana,Pudukkottai,Telangana,Rural,Rural,19.263233,82.264709,True,South
+776106,Kurnool,Kishanganj,Madhya Pradesh,Tier-2,Urban,14.608257,71.461285,True,Central
+617000,Tinsukia,Shimla,Gujarat,Metro,Urban,34.84699,69.93502,True,West
+479332,Buxar,Bareilly,Madhya Pradesh,Rural,Rural,23.688776,84.401663,True,Central
+370439,Bokaro,Serampore,Assam,Tier-2,Urban,24.955893,81.805181,True,Northeast
+958029,Singrauli,Jodhpur,Madhya Pradesh,Rural,Rural,11.228759,82.86325,True,Central
+118397,Bally,Barasat,Haryana,Metro,Urban,30.822562,72.72257,True,Central
+253235,Kozhikode,Begusarai,Maharashtra,Metro,Urban,16.63139,93.471201,True,West
+474745,Phusro,Salem,Tamil Nadu,Tier-3,Rural,12.409339,75.90744,True,South
+767153,Shimoga,Bokaro,Uttar Pradesh,Tier-2,Urban,32.626825,78.323545,True,North
+405831,Srinagar,Delhi,Gujarat,Tier-3,Rural,22.299533,95.153194,True,West
+303229,Tinsukia,Bhalswa Jahangir Pur,Punjab,Tier-3,Rural,28.693946,73.314177,True,North
+727847,Begusarai,Ramagundam,Karnataka,Metro,Urban,28.32097,83.767658,True,South
+431570,Rajkot,Bhubaneswar,Assam,Tier-2,Urban,30.324194,87.864047,True,Northeast
+384645,Mangalore,Anantapuram,Gujarat,Tier-2,Urban,26.50698,87.962053,True,West
+660380,Bally,Naihati,Karnataka,Tier-2,Urban,23.661259,91.87613,True,South
+243601,Ghaziabad,Meerut,Maharashtra,Rural,Rural,21.99061,78.817412,True,West
+532007,Nagpur,Sonipat,West Bengal,Tier-3,Rural,17.188453,94.412851,True,East
+328459,Agra,Eluru,Karnataka,Metro,Urban,12.172983,74.412292,True,South
+933729,Kulti,Jamnagar,Delhi,Tier-3,Rural,32.220532,85.789422,True,North
+651186,Gurgaon,Junagadh,Assam,Metro,Urban,30.843883,88.663867,True,Northeast
+893045,Bhagalpur,Ujjain,Madhya Pradesh,Metro,Urban,29.669668,80.103041,True,Central
+180111,Jodhpur,Dhule,Bihar,Tier-2,Urban,11.147273,71.805733,True,East
+602811,Mumbai,Barasat,Maharashtra,Rural,Rural,17.401668,88.04047,True,West
+956727,Ludhiana,Avadi,Tamil Nadu,Rural,Rural,19.932324,96.63987,True,South
+900681,Narasaraopet,Srinagar,Punjab,Rural,Rural,34.193009,72.994008,True,North
+130156,Chapra,Bhiwani,Gujarat,Tier-2,Urban,28.100426,71.43931,True,West
+998435,Kharagpur,Sri Ganganagar,Tamil Nadu,Tier-2,Urban,26.744594,87.953368,True,South
+231432,Navi Mumbai,Burhanpur,Gujarat,Tier-3,Rural,13.665707,96.452177,True,West
+824375,Bhiwandi,Aurangabad,Uttar Pradesh,Tier-3,Rural,28.60164,71.239944,True,North
+912323,Bareilly,Srinagar,Maharashtra,Rural,Rural,21.074882,80.506177,True,West
+213054,Jamnagar,Proddatur,Delhi,Metro,Urban,8.885403,87.133876,True,North
+162144,Ahmednagar,Dibrugarh,Haryana,Metro,Urban,20.665223,94.34735,True,Central
+169465,Kamarhati,Ozhukarai,Maharashtra,Tier-3,Rural,16.144437,68.2979,True,West
+920375,Solapur,Muzaffarnagar,Karnataka,Rural,Rural,11.342426,85.451967,True,South
+309740,Belgaum,Kulti,Haryana,Rural,Rural,12.989109,78.194476,True,Central
+252627,Jaunpur,Tadipatri,Karnataka,Tier-3,Rural,30.838261,95.313504,True,South
+464733,Parbhani,Aurangabad,Haryana,Rural,Rural,17.509488,92.799004,True,Central
+863944,Motihari,Gurgaon,Kerala,Tier-3,Rural,24.549824,82.642368,True,South
+203919,Rampur,Rourkela,Karnataka,Rural,Rural,30.128836,90.134077,True,South
+327538,Yamunanagar,Muzaffarnagar,Punjab,Rural,Rural,27.326914,95.96365,True,North
+890645,Darbhanga,Ambattur,Tamil Nadu,Rural,Rural,22.502415,96.233817,True,South
+324411,Gandhidham,Firozabad,Karnataka,Tier-2,Urban,32.852884,92.687607,True,South
+484264,Adoni,Morena,West Bengal,Tier-2,Urban,26.849588,73.368648,True,East
+212537,Rajahmundry,Ranchi,Telangana,Tier-3,Rural,12.882911,78.289848,True,South
+544692,Amravati,Raebareli,Uttar Pradesh,Tier-3,Rural,13.785398,74.599072,True,North
+898395,Howrah,Patna,Karnataka,Rural,Rural,34.584544,71.584847,True,South
+644973,Kulti,Khora ,Karnataka,Metro,Urban,11.669634,90.105937,True,South
+402274,Dindigul,Ambarnath,Madhya Pradesh,Tier-2,Urban,23.042567,69.177648,True,Central
+617695,Maheshtala,Madanapalle,Rajasthan,Rural,Rural,11.12451,76.224732,True,North
+871934,Dhanbad,Ratlam,Haryana,Metro,Urban,16.424187,96.309192,True,Central
+336845,Pimpri-Chinchwad,Ambattur,West Bengal,Tier-2,Urban,22.955729,76.42709,True,East
+548750,Durg,Secunderabad,Assam,Tier-2,Urban,13.097195,70.018666,True,Northeast
+941415,Navi Mumbai,Firozabad,Assam,Tier-3,Rural,20.843274,87.694802,True,Northeast
+113406,Ulhasnagar,Amritsar,Tamil Nadu,Tier-2,Urban,34.96553,82.257803,True,South
+515623,Ichalkaranji,Satara,Karnataka,Rural,Rural,19.827575,87.0979,True,South
+225008,Tirupati,Thanjavur,Karnataka,Tier-3,Rural,11.870924,79.618104,True,South
+206663,Nadiad,Kottayam,Haryana,Rural,Rural,28.018668,93.880401,True,Central
+167853,Nizamabad,Anand,Tamil Nadu,Tier-3,Rural,17.82017,73.773505,True,South
+723861,Surendranagar Dudhrej,Maheshtala,Delhi,Tier-2,Urban,30.788797,79.724382,True,North
+978821,Hosur,Bally,Delhi,Metro,Urban,19.467014,82.474193,True,North
+848152,Sambalpur,Kirari Suleman Nagar,Kerala,Metro,Urban,28.681248,85.215849,True,South
+927843,Barasat,Parbhani,Kerala,Tier-3,Rural,29.626574,95.353527,True,South
+598940,Satna,Ghaziabad,Rajasthan,Metro,Urban,26.000279,95.554026,True,North
+636256,Mumbai,Panvel,West Bengal,Tier-2,Urban,15.530047,90.271987,True,East
+228125,Patiala,Jamalpur,Karnataka,Tier-3,Rural,14.768626,82.42094,True,South
+241147,Ozhukarai,Karimnagar,Telangana,Tier-2,Urban,8.802535,89.396152,True,South
+171542,Dhanbad,Patna,Assam,Tier-2,Urban,21.449643,68.775718,True,Northeast
+501219,Pondicherry,Pali,Tamil Nadu,Rural,Rural,24.323766,77.481721,True,South
+752179,Kolhapur,Machilipatnam,Gujarat,Rural,Rural,24.827281,90.044972,True,West
+888119,Giridih,Machilipatnam,Telangana,Metro,Urban,22.038621,82.273438,True,South
+311740,Dindigul,South Dumdum,West Bengal,Tier-2,Urban,15.926199,82.439072,True,East
+374375,Sri Ganganagar,Karaikudi,Punjab,Rural,Rural,22.645829,91.474966,True,North
+673172,Belgaum,Bellary,Punjab,Metro,Urban,8.477101,90.154982,True,North
+224921,Purnia,Malda,Uttar Pradesh,Rural,Rural,18.358007,77.122217,True,North
+564053,Bongaigaon,Guna,Uttar Pradesh,Metro,Urban,20.410718,68.952934,True,North
+791442,Malegaon,Secunderabad,Punjab,Rural,Rural,31.229739,76.788293,True,North
+272117,Begusarai,Mira-Bhayandar,Madhya Pradesh,Tier-2,Urban,21.269949,71.900159,True,Central
+507980,Bijapur,Burhanpur,Madhya Pradesh,Rural,Rural,21.161283,71.172078,True,Central
+614382,Agartala,Jammu,Telangana,Tier-2,Urban,25.822122,87.875851,True,South

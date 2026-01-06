@@ -1,0 +1,501 @@
+product_id,product_sku,product_name,product_category,product_subcategory,avg_price,weight_kg,fragile_flag,high_value_flag
+1,SKU000001,Decentralized uniform Local Area Network,Beauty,Beauty-Sub5,7153.31,4.29,True,False
+2,SKU000002,Focused leadingedge conglomeration,Books,Books-Sub5,4098.19,4.86,False,False
+3,SKU000003,Quality-focused exuding knowledgebase,Home & Kitchen,Home & Kitchen-Sub1,4943.15,2.99,True,False
+4,SKU000004,Fully-configurable full-range utilization,Home & Kitchen,Home & Kitchen-Sub5,5363.38,0.23,False,False
+5,SKU000005,Face-to-face real-time function,Books,Books-Sub3,1640.78,4.96,False,False
+6,SKU000006,Compatible value-added encoding,Home & Kitchen,Home & Kitchen-Sub2,1035.45,1.31,False,False
+7,SKU000007,Customer-focused fault-tolerant encryption,Beauty,Beauty-Sub1,1457.14,4.36,True,False
+8,SKU000008,Adaptive composite instruction set,Home & Kitchen,Home & Kitchen-Sub5,2712.73,1.7,False,False
+9,SKU000009,Horizontal user-facing process improvement,Sports,Sports-Sub5,12977.85,2.62,False,True
+10,SKU000010,Object-based client-driven architecture,Home & Kitchen,Home & Kitchen-Sub4,501.95,2.98,False,False
+11,SKU000011,Re-engineered multi-state pricing structure,Books,Books-Sub3,8641.23,2.91,False,False
+12,SKU000012,Versatile intangible ability,Electronics,Electronics-Sub2,10424.79,1.75,False,True
+13,SKU000013,Up-sized upward-trending algorithm,Fashion,Fashion-Sub3,9299.45,4.85,True,False
+14,SKU000014,Stand-alone system-worthy complexity,Books,Books-Sub1,9604.57,4.22,True,False
+15,SKU000015,Cross-platform eco-centric intranet,Home & Kitchen,Home & Kitchen-Sub3,4124.3,4.98,False,False
+16,SKU000016,Operative analyzing monitoring,Fashion,Fashion-Sub1,9443.67,3.62,True,False
+17,SKU000017,Self-enabling homogeneous budgetary management,Beauty,Beauty-Sub1,5185.2,2.88,False,False
+18,SKU000018,Universal impactful matrices,Books,Books-Sub1,3304.14,3.29,False,False
+19,SKU000019,Customer-focused motivating neural-net,Beauty,Beauty-Sub4,12101.08,3.35,False,True
+20,SKU000020,Proactive context-sensitive circuit,Fashion,Fashion-Sub3,6331.85,3.16,False,False
+21,SKU000021,Optimized multi-state ability,Sports,Sports-Sub2,11498.94,4.42,True,True
+22,SKU000022,Re-engineered maximized customer loyalty,Beauty,Beauty-Sub4,7588.21,1.41,False,False
+23,SKU000023,Multi-layered 3rdgeneration moderator,Beauty,Beauty-Sub1,10953.9,2.66,False,True
+24,SKU000024,Balanced optimizing policy,Books,Books-Sub2,2386.61,3.76,False,False
+25,SKU000025,De-engineered bifurcated methodology,Books,Books-Sub1,6271.85,3.21,False,False
+26,SKU000026,Fully-configurable user-facing secured line,Home & Kitchen,Home & Kitchen-Sub2,12390.92,1.36,True,True
+27,SKU000027,Total systematic archive,Books,Books-Sub2,3729.55,1.04,True,False
+28,SKU000028,Digitized static capacity,Home & Kitchen,Home & Kitchen-Sub5,7069.56,4.96,False,False
+29,SKU000029,Multi-tiered maximized service-desk,Sports,Sports-Sub2,13603.7,0.88,True,True
+30,SKU000030,Synergistic static open architecture,Electronics,Electronics-Sub3,4024.27,3.33,True,False
+31,SKU000031,Streamlined multi-tasking time-frame,Sports,Sports-Sub4,12817.31,3.93,True,True
+32,SKU000032,Integrated web-enabled time-frame,Electronics,Electronics-Sub3,4845.79,4.35,False,False
+33,SKU000033,Adaptive systemic time-frame,Home & Kitchen,Home & Kitchen-Sub1,10140.75,2.04,True,True
+34,SKU000034,Streamlined clear-thinking intranet,Fashion,Fashion-Sub5,1856.6,4.67,False,False
+35,SKU000035,Proactive even-keeled application,Books,Books-Sub2,13291.56,3.04,False,True
+36,SKU000036,Versatile 5thgeneration superstructure,Home & Kitchen,Home & Kitchen-Sub4,12518.55,4.05,True,True
+37,SKU000037,Intuitive executive success,Books,Books-Sub1,3426.52,0.96,False,False
+38,SKU000038,Enterprise-wide heuristic alliance,Books,Books-Sub5,6243.96,0.37,False,False
+39,SKU000039,Proactive multi-state initiative,Sports,Sports-Sub3,14240.92,2.77,False,True
+40,SKU000040,Stand-alone interactive policy,Sports,Sports-Sub3,3845.93,4.41,True,False
+41,SKU000041,Polarized secondary secured line,Home & Kitchen,Home & Kitchen-Sub3,7233.28,4.12,True,False
+42,SKU000042,Synergistic 5thgeneration database,Sports,Sports-Sub5,14508.72,0.27,True,True
+43,SKU000043,Open-source web-enabled Local Area Network,Sports,Sports-Sub2,13778.37,1.34,False,True
+44,SKU000044,Ameliorated solution-oriented algorithm,Home & Kitchen,Home & Kitchen-Sub3,9656.45,4.53,True,False
+45,SKU000045,Ameliorated exuding hub,Beauty,Beauty-Sub4,13030.9,2.0,False,True
+46,SKU000046,Adaptive encompassing Graphical User Interface,Home & Kitchen,Home & Kitchen-Sub2,4653.14,1.56,True,False
+47,SKU000047,Reduced web-enabled implementation,Books,Books-Sub4,9544.02,3.97,False,False
+48,SKU000048,User-centric optimal approach,Electronics,Electronics-Sub4,12383.33,2.41,False,True
+49,SKU000049,Quality-focused 6thgeneration concept,Home & Kitchen,Home & Kitchen-Sub1,10817.31,4.14,False,True
+50,SKU000050,Open-architected didactic conglomeration,Beauty,Beauty-Sub4,1182.24,3.05,False,False
+51,SKU000051,Configurable secondary success,Books,Books-Sub1,10489.11,3.24,True,True
+52,SKU000052,Down-sized web-enabled superstructure,Sports,Sports-Sub2,6762.39,0.12,True,False
+53,SKU000053,Configurable impactful encoding,Sports,Sports-Sub5,4722.1,0.5,True,False
+54,SKU000054,Cross-group motivating database,Fashion,Fashion-Sub2,7842.22,4.25,False,False
+55,SKU000055,Innovative interactive model,Home & Kitchen,Home & Kitchen-Sub2,6882.05,1.38,False,False
+56,SKU000056,Proactive system-worthy concept,Home & Kitchen,Home & Kitchen-Sub4,3140.22,1.9,False,False
+57,SKU000057,Self-enabling executive software,Books,Books-Sub5,14182.41,1.2,True,True
+58,SKU000058,Customizable directional support,Beauty,Beauty-Sub2,9777.18,4.54,False,False
+59,SKU000059,Horizontal uniform throughput,Fashion,Fashion-Sub2,4074.39,0.34,False,False
+60,SKU000060,Mandatory multi-tasking info-mediaries,Beauty,Beauty-Sub1,4050.34,4.79,True,False
+61,SKU000061,Streamlined exuding benchmark,Beauty,Beauty-Sub5,1936.79,2.23,False,False
+62,SKU000062,Total interactive pricing structure,Sports,Sports-Sub2,7513.41,3.6,True,False
+63,SKU000063,Grass-roots methodical project,Home & Kitchen,Home & Kitchen-Sub4,4461.84,1.97,False,False
+64,SKU000064,Re-contextualized full-range solution,Fashion,Fashion-Sub3,9081.23,3.66,True,False
+65,SKU000065,Diverse well-modulated application,Books,Books-Sub2,2869.47,0.24,False,False
+66,SKU000066,Grass-roots regional product,Fashion,Fashion-Sub2,9341.67,1.91,False,False
+67,SKU000067,Extended demand-driven matrices,Electronics,Electronics-Sub2,352.74,4.37,False,False
+68,SKU000068,Integrated disintermediate attitude,Sports,Sports-Sub4,3340.82,3.57,False,False
+69,SKU000069,Synergized dedicated strategy,Electronics,Electronics-Sub1,1610.14,0.36,True,False
+70,SKU000070,Managed impactful matrix,Books,Books-Sub5,13641.75,4.7,True,True
+71,SKU000071,Multi-lateral mission-critical projection,Electronics,Electronics-Sub5,3954.12,1.97,False,False
+72,SKU000072,Networked modular analyzer,Sports,Sports-Sub5,5689.34,0.3,True,False
+73,SKU000073,Team-oriented solution-oriented core,Home & Kitchen,Home & Kitchen-Sub4,2714.02,4.66,False,False
+74,SKU000074,Automated regional array,Fashion,Fashion-Sub5,1526.79,2.22,False,False
+75,SKU000075,Streamlined incremental middleware,Electronics,Electronics-Sub2,4836.39,2.55,False,False
+76,SKU000076,Open-architected methodical infrastructure,Sports,Sports-Sub4,5536.76,1.49,False,False
+77,SKU000077,Re-engineered non-volatile solution,Beauty,Beauty-Sub3,12477.92,2.63,False,True
+78,SKU000078,Ameliorated incremental analyzer,Fashion,Fashion-Sub4,4870.04,3.84,True,False
+79,SKU000079,Organized systemic Local Area Network,Beauty,Beauty-Sub4,12824.9,0.36,True,True
+80,SKU000080,Re-engineered static emulation,Electronics,Electronics-Sub1,3601.94,2.4,True,False
+81,SKU000081,Right-sized contextually-based strategy,Sports,Sports-Sub1,7113.57,4.98,False,False
+82,SKU000082,Multi-tiered empowering product,Electronics,Electronics-Sub5,6734.49,2.48,False,False
+83,SKU000083,Organic composite Graphical User Interface,Electronics,Electronics-Sub2,12718.41,0.71,True,True
+84,SKU000084,Operative mobile methodology,Fashion,Fashion-Sub2,13048.96,4.19,False,True
+85,SKU000085,Object-based motivating utilization,Beauty,Beauty-Sub5,13385.24,1.14,True,True
+86,SKU000086,Multi-lateral 4thgeneration capability,Beauty,Beauty-Sub2,11549.34,2.14,True,True
+87,SKU000087,Assimilated composite parallelism,Fashion,Fashion-Sub1,11570.15,4.45,True,True
+88,SKU000088,Customizable multi-state middleware,Home & Kitchen,Home & Kitchen-Sub1,10283.42,2.03,True,True
+89,SKU000089,Operative non-volatile concept,Home & Kitchen,Home & Kitchen-Sub1,2475.88,2.36,False,False
+90,SKU000090,Versatile grid-enabled algorithm,Books,Books-Sub3,9499.68,3.01,True,False
+91,SKU000091,Balanced tertiary policy,Home & Kitchen,Home & Kitchen-Sub5,14552.6,4.76,False,True
+92,SKU000092,Open-architected impactful alliance,Sports,Sports-Sub5,14997.35,0.73,True,True
+93,SKU000093,Fully-configurable client-server moratorium,Sports,Sports-Sub1,4387.72,3.74,False,False
+94,SKU000094,Stand-alone optimal archive,Electronics,Electronics-Sub2,6103.11,1.28,False,False
+95,SKU000095,Profit-focused actuating encoding,Electronics,Electronics-Sub2,503.58,0.9,False,False
+96,SKU000096,Polarized tertiary implementation,Home & Kitchen,Home & Kitchen-Sub2,9778.09,0.69,False,False
+97,SKU000097,Secured disintermediate implementation,Books,Books-Sub3,11091.16,4.53,True,True
+98,SKU000098,Object-based zero-defect time-frame,Home & Kitchen,Home & Kitchen-Sub3,10049.7,2.61,False,True
+99,SKU000099,Virtual bi-directional system engine,Books,Books-Sub4,13304.11,1.42,False,True
+100,SKU000100,Team-oriented eco-centric info-mediaries,Electronics,Electronics-Sub3,11396.06,3.11,False,True
+101,SKU000101,Optional non-volatile approach,Sports,Sports-Sub1,6505.05,2.62,False,False
+102,SKU000102,Streamlined needs-based circuit,Sports,Sports-Sub2,3518.61,4.66,True,False
+103,SKU000103,Streamlined local toolset,Home & Kitchen,Home & Kitchen-Sub1,7129.64,4.55,False,False
+104,SKU000104,Ameliorated clear-thinking archive,Home & Kitchen,Home & Kitchen-Sub2,2399.38,3.45,False,False
+105,SKU000105,Object-based regional extranet,Fashion,Fashion-Sub3,7941.76,2.89,True,False
+106,SKU000106,Future-proofed 24/7 support,Electronics,Electronics-Sub5,7798.53,2.18,True,False
+107,SKU000107,Expanded cohesive circuit,Books,Books-Sub5,9980.66,4.08,False,False
+108,SKU000108,Versatile regional hub,Home & Kitchen,Home & Kitchen-Sub5,8866.4,0.18,False,False
+109,SKU000109,Adaptive eco-centric functionalities,Fashion,Fashion-Sub4,11835.42,0.32,False,True
+110,SKU000110,Public-key asynchronous process improvement,Sports,Sports-Sub5,4605.18,3.65,False,False
+111,SKU000111,Focused demand-driven circuit,Beauty,Beauty-Sub3,12155.94,4.84,True,True
+112,SKU000112,Decentralized grid-enabled hub,Fashion,Fashion-Sub5,2939.29,1.37,True,False
+113,SKU000113,Phased upward-trending parallelism,Books,Books-Sub1,8108.76,2.04,True,False
+114,SKU000114,Down-sized asymmetric access,Fashion,Fashion-Sub4,9905.85,3.49,False,False
+115,SKU000115,Integrated exuding website,Home & Kitchen,Home & Kitchen-Sub5,9353.79,1.87,False,False
+116,SKU000116,Compatible uniform challenge,Home & Kitchen,Home & Kitchen-Sub2,1497.0,0.17,True,False
+117,SKU000117,Horizontal context-sensitive access,Electronics,Electronics-Sub2,10501.28,4.31,True,True
+118,SKU000118,Pre-emptive actuating time-frame,Books,Books-Sub2,9799.62,2.24,True,False
+119,SKU000119,User-friendly interactive support,Electronics,Electronics-Sub4,4653.58,0.83,False,False
+120,SKU000120,Centralized transitional algorithm,Electronics,Electronics-Sub2,1923.59,3.72,False,False
+121,SKU000121,Customer-focused optimal emulation,Books,Books-Sub4,7178.04,2.97,True,False
+122,SKU000122,Reverse-engineered encompassing definition,Home & Kitchen,Home & Kitchen-Sub4,8627.57,0.35,True,False
+123,SKU000123,Cloned eco-centric infrastructure,Electronics,Electronics-Sub4,9530.07,4.9,False,False
+124,SKU000124,Enhanced value-added capacity,Sports,Sports-Sub5,8764.19,5.0,True,False
+125,SKU000125,Public-key well-modulated functionalities,Books,Books-Sub5,6115.27,3.0,False,False
+126,SKU000126,Centralized grid-enabled application,Fashion,Fashion-Sub5,10771.5,0.19,False,True
+127,SKU000127,Open-source mission-critical groupware,Beauty,Beauty-Sub4,1139.96,4.46,True,False
+128,SKU000128,User-friendly 24/7 toolset,Books,Books-Sub3,9415.91,2.3,False,False
+129,SKU000129,Extended mobile focus group,Electronics,Electronics-Sub2,2587.73,2.4,False,False
+130,SKU000130,Exclusive disintermediate workforce,Fashion,Fashion-Sub5,7713.01,4.55,False,False
+131,SKU000131,Optional context-sensitive structure,Beauty,Beauty-Sub4,12831.12,0.74,False,True
+132,SKU000132,Reverse-engineered web-enabled pricing structure,Sports,Sports-Sub4,10728.5,4.18,False,True
+133,SKU000133,Face-to-face bifurcated frame,Books,Books-Sub2,12036.37,3.15,False,True
+134,SKU000134,Virtual modular function,Sports,Sports-Sub4,11288.96,0.73,True,True
+135,SKU000135,Stand-alone exuding product,Fashion,Fashion-Sub1,9165.09,3.99,False,False
+136,SKU000136,Assimilated object-oriented Local Area Network,Home & Kitchen,Home & Kitchen-Sub5,3673.84,0.33,True,False
+137,SKU000137,Customer-focused neutral architecture,Home & Kitchen,Home & Kitchen-Sub3,13237.41,3.42,True,True
+138,SKU000138,Grass-roots value-added framework,Beauty,Beauty-Sub1,673.16,1.75,True,False
+139,SKU000139,Devolved bifurcated info-mediaries,Beauty,Beauty-Sub5,3555.02,1.2,False,False
+140,SKU000140,Pre-emptive scalable circuit,Home & Kitchen,Home & Kitchen-Sub1,11816.31,3.87,False,True
+141,SKU000141,Reactive mobile solution,Fashion,Fashion-Sub5,12830.44,3.06,True,True
+142,SKU000142,Team-oriented fault-tolerant product,Sports,Sports-Sub4,946.25,4.02,True,False
+143,SKU000143,Down-sized client-driven approach,Electronics,Electronics-Sub5,11768.46,3.93,True,True
+144,SKU000144,Automated grid-enabled parallelism,Beauty,Beauty-Sub1,821.15,0.92,True,False
+145,SKU000145,Upgradable dynamic throughput,Fashion,Fashion-Sub2,13682.59,3.67,False,True
+146,SKU000146,Digitized 6thgeneration definition,Beauty,Beauty-Sub1,7576.19,0.86,False,False
+147,SKU000147,Synchronized hybrid solution,Home & Kitchen,Home & Kitchen-Sub1,12323.58,4.26,False,True
+148,SKU000148,Open-source well-modulated adapter,Books,Books-Sub1,11584.45,1.3,False,True
+149,SKU000149,Re-engineered attitude-oriented access,Home & Kitchen,Home & Kitchen-Sub2,4444.02,0.52,False,False
+150,SKU000150,Persevering tangible approach,Sports,Sports-Sub3,11371.71,3.18,True,True
+151,SKU000151,Business-focused motivating challenge,Fashion,Fashion-Sub5,11347.45,2.17,True,True
+152,SKU000152,Public-key well-modulated model,Fashion,Fashion-Sub4,12066.18,4.6,False,True
+153,SKU000153,Progressive encompassing collaboration,Beauty,Beauty-Sub3,11960.19,4.72,False,True
+154,SKU000154,Object-based interactive knowledgebase,Fashion,Fashion-Sub5,11598.25,4.72,True,True
+155,SKU000155,Customer-focused leadingedge flexibility,Home & Kitchen,Home & Kitchen-Sub2,4859.11,2.23,False,False
+156,SKU000156,Optional secondary emulation,Electronics,Electronics-Sub2,9970.61,4.52,True,False
+157,SKU000157,Pre-emptive scalable task-force,Sports,Sports-Sub5,14704.7,4.87,False,True
+158,SKU000158,Integrated systematic projection,Books,Books-Sub5,13309.59,4.38,False,True
+159,SKU000159,Reactive holistic model,Home & Kitchen,Home & Kitchen-Sub3,316.95,4.51,True,False
+160,SKU000160,Grass-roots 24/7 productivity,Sports,Sports-Sub2,6178.28,4.45,False,False
+161,SKU000161,Automated intermediate capacity,Sports,Sports-Sub4,5309.71,3.9,False,False
+162,SKU000162,Cross-platform well-modulated concept,Electronics,Electronics-Sub3,747.16,2.01,True,False
+163,SKU000163,Vision-oriented leadingedge emulation,Beauty,Beauty-Sub3,14880.47,1.15,False,True
+164,SKU000164,Stand-alone 6thgeneration task-force,Beauty,Beauty-Sub2,5242.49,0.21,False,False
+165,SKU000165,Customizable empowering framework,Fashion,Fashion-Sub3,12516.99,3.66,True,True
+166,SKU000166,Multi-layered intangible collaboration,Sports,Sports-Sub3,1087.2,1.37,False,False
+167,SKU000167,Total 6thgeneration pricing structure,Electronics,Electronics-Sub1,906.45,2.3,True,False
+168,SKU000168,Total tertiary secured line,Books,Books-Sub2,5216.91,4.05,True,False
+169,SKU000169,Reverse-engineered composite secured line,Home & Kitchen,Home & Kitchen-Sub5,4628.18,3.39,False,False
+170,SKU000170,Decentralized explicit pricing structure,Beauty,Beauty-Sub1,11115.18,1.71,True,True
+171,SKU000171,Switchable optimizing info-mediaries,Home & Kitchen,Home & Kitchen-Sub2,6923.78,3.59,False,False
+172,SKU000172,Universal scalable concept,Electronics,Electronics-Sub4,1565.28,4.45,False,False
+173,SKU000173,Exclusive user-facing ability,Fashion,Fashion-Sub3,6803.23,3.42,False,False
+174,SKU000174,Automated attitude-oriented leverage,Beauty,Beauty-Sub4,8472.73,4.37,False,False
+175,SKU000175,Phased impactful focus group,Sports,Sports-Sub4,6466.65,3.48,False,False
+176,SKU000176,Managed 24/7 secured line,Sports,Sports-Sub2,14604.43,0.81,True,True
+177,SKU000177,Total hybrid productivity,Books,Books-Sub2,10725.03,4.84,True,True
+178,SKU000178,Up-sized logistical middleware,Sports,Sports-Sub4,3347.11,0.26,True,False
+179,SKU000179,Robust fault-tolerant array,Beauty,Beauty-Sub1,5666.11,3.05,False,False
+180,SKU000180,Function-based optimizing knowledgebase,Electronics,Electronics-Sub5,1988.82,1.52,True,False
+181,SKU000181,Stand-alone object-oriented strategy,Electronics,Electronics-Sub3,5697.72,1.59,False,False
+182,SKU000182,Polarized client-server knowledgebase,Electronics,Electronics-Sub2,11909.81,3.94,False,True
+183,SKU000183,Diverse secondary core,Electronics,Electronics-Sub3,14064.95,4.46,True,True
+184,SKU000184,Seamless upward-trending conglomeration,Fashion,Fashion-Sub4,12323.05,0.11,False,True
+185,SKU000185,Down-sized neutral structure,Electronics,Electronics-Sub4,13082.31,2.46,False,True
+186,SKU000186,Centralized mobile superstructure,Beauty,Beauty-Sub3,6895.14,3.93,False,False
+187,SKU000187,Customer-focused responsive initiative,Sports,Sports-Sub2,12538.52,3.83,False,True
+188,SKU000188,Robust context-sensitive hierarchy,Books,Books-Sub2,10074.87,4.35,False,True
+189,SKU000189,Vision-oriented holistic Graphical User Interface,Electronics,Electronics-Sub5,12037.21,2.11,True,True
+190,SKU000190,Persistent multi-tasking definition,Books,Books-Sub1,5217.17,4.79,False,False
+191,SKU000191,Reactive discrete data-warehouse,Sports,Sports-Sub1,4305.15,4.34,True,False
+192,SKU000192,Versatile multi-state approach,Beauty,Beauty-Sub3,9525.62,2.85,True,False
+193,SKU000193,Cross-group directional installation,Sports,Sports-Sub2,8478.42,4.78,True,False
+194,SKU000194,Diverse zero-defect success,Beauty,Beauty-Sub4,7921.96,2.56,True,False
+195,SKU000195,Synergized background utilization,Electronics,Electronics-Sub5,9942.17,0.98,True,False
+196,SKU000196,Public-key optimizing matrix,Home & Kitchen,Home & Kitchen-Sub2,11844.0,4.17,False,True
+197,SKU000197,Multi-lateral grid-enabled parallelism,Electronics,Electronics-Sub5,12142.43,1.67,True,True
+198,SKU000198,Re-contextualized 24/7 parallelism,Books,Books-Sub1,12957.22,1.77,True,True
+199,SKU000199,Polarized even-keeled knowledgebase,Books,Books-Sub5,556.04,1.66,False,False
+200,SKU000200,Front-line value-added task-force,Electronics,Electronics-Sub1,1896.74,2.75,False,False
+201,SKU000201,Versatile regional benchmark,Fashion,Fashion-Sub1,2903.5,0.86,False,False
+202,SKU000202,Reduced client-driven workforce,Sports,Sports-Sub5,2704.03,4.81,True,False
+203,SKU000203,Advanced heuristic customer loyalty,Electronics,Electronics-Sub3,10756.85,2.01,False,True
+204,SKU000204,Team-oriented hybrid knowledge user,Fashion,Fashion-Sub3,6309.78,1.36,True,False
+205,SKU000205,Intuitive actuating challenge,Electronics,Electronics-Sub5,3197.88,2.97,False,False
+206,SKU000206,Synergized bifurcated access,Beauty,Beauty-Sub4,11335.37,4.75,False,True
+207,SKU000207,Future-proofed mission-critical Local Area Network,Electronics,Electronics-Sub5,4911.38,2.09,False,False
+208,SKU000208,Re-contextualized impactful database,Electronics,Electronics-Sub2,6230.91,4.58,True,False
+209,SKU000209,Cross-platform user-facing contingency,Home & Kitchen,Home & Kitchen-Sub5,8400.31,3.41,True,False
+210,SKU000210,Digitized multimedia interface,Beauty,Beauty-Sub2,9842.95,1.59,False,False
+211,SKU000211,Decentralized stable throughput,Books,Books-Sub5,1441.84,1.1,True,False
+212,SKU000212,Streamlined optimizing secured line,Home & Kitchen,Home & Kitchen-Sub2,8198.51,3.93,False,False
+213,SKU000213,User-centric local focus group,Beauty,Beauty-Sub1,6885.78,4.08,False,False
+214,SKU000214,Balanced didactic access,Sports,Sports-Sub1,14586.81,0.39,False,True
+215,SKU000215,Enhanced secondary instruction set,Home & Kitchen,Home & Kitchen-Sub4,9048.44,5.0,True,False
+216,SKU000216,Enhanced web-enabled software,Beauty,Beauty-Sub3,12642.13,0.32,True,True
+217,SKU000217,Expanded national task-force,Home & Kitchen,Home & Kitchen-Sub1,1527.78,4.17,False,False
+218,SKU000218,Cross-group reciprocal collaboration,Books,Books-Sub5,3320.58,4.79,False,False
+219,SKU000219,Visionary leadingedge ability,Sports,Sports-Sub3,14192.05,4.9,False,True
+220,SKU000220,Streamlined cohesive process improvement,Home & Kitchen,Home & Kitchen-Sub3,3839.74,1.77,False,False
+221,SKU000221,Reverse-engineered systematic time-frame,Beauty,Beauty-Sub2,5061.17,3.27,True,False
+222,SKU000222,Pre-emptive fresh-thinking matrix,Beauty,Beauty-Sub1,7252.63,3.4,False,False
+223,SKU000223,Secured modular time-frame,Beauty,Beauty-Sub4,13449.97,3.84,True,True
+224,SKU000224,Exclusive hybrid ability,Sports,Sports-Sub5,9838.74,0.25,False,False
+225,SKU000225,Business-focused non-volatile budgetary management,Sports,Sports-Sub4,2026.55,4.15,False,False
+226,SKU000226,Cross-group 5thgeneration groupware,Books,Books-Sub1,2822.36,0.71,False,False
+227,SKU000227,Seamless stable synergy,Fashion,Fashion-Sub2,6779.75,3.74,False,False
+228,SKU000228,Advanced fault-tolerant hub,Sports,Sports-Sub3,13836.7,1.04,False,True
+229,SKU000229,Distributed multi-state capability,Sports,Sports-Sub4,3472.99,4.84,True,False
+230,SKU000230,Team-oriented needs-based focus group,Home & Kitchen,Home & Kitchen-Sub5,7494.0,1.12,True,False
+231,SKU000231,Enterprise-wide responsive structure,Sports,Sports-Sub3,6062.08,2.89,False,False
+232,SKU000232,Optimized national open system,Fashion,Fashion-Sub5,8366.42,3.39,True,False
+233,SKU000233,Multi-lateral secondary product,Electronics,Electronics-Sub1,8904.84,0.72,True,False
+234,SKU000234,Mandatory content-based Graphic Interface,Beauty,Beauty-Sub3,10987.7,1.04,True,True
+235,SKU000235,Profound system-worthy interface,Sports,Sports-Sub5,10230.47,1.34,False,True
+236,SKU000236,Focused directional circuit,Electronics,Electronics-Sub1,14080.78,4.28,False,True
+237,SKU000237,Ameliorated clear-thinking database,Books,Books-Sub4,12696.25,1.44,False,True
+238,SKU000238,Customizable executive pricing structure,Books,Books-Sub1,5549.78,4.43,True,False
+239,SKU000239,Phased scalable projection,Electronics,Electronics-Sub4,4313.41,2.71,False,False
+240,SKU000240,Future-proofed methodical challenge,Electronics,Electronics-Sub3,5999.51,0.5,True,False
+241,SKU000241,Self-enabling next generation task-force,Sports,Sports-Sub4,3539.29,4.79,True,False
+242,SKU000242,Quality-focused incremental help-desk,Fashion,Fashion-Sub3,2634.33,0.41,True,False
+243,SKU000243,Visionary leadingedge budgetary management,Electronics,Electronics-Sub1,7303.5,3.0,False,False
+244,SKU000244,Phased mobile software,Home & Kitchen,Home & Kitchen-Sub4,3857.87,1.27,False,False
+245,SKU000245,Assimilated clear-thinking toolset,Electronics,Electronics-Sub5,12360.18,3.99,True,True
+246,SKU000246,Stand-alone 3rdgeneration synergy,Beauty,Beauty-Sub1,9369.59,3.16,True,False
+247,SKU000247,Inverse even-keeled framework,Electronics,Electronics-Sub1,14622.98,1.95,True,True
+248,SKU000248,Progressive well-modulated parallelism,Fashion,Fashion-Sub4,1117.63,0.37,False,False
+249,SKU000249,Devolved systemic core,Electronics,Electronics-Sub1,1707.05,2.84,False,False
+250,SKU000250,Seamless client-driven instruction set,Books,Books-Sub5,6144.91,3.78,True,False
+251,SKU000251,Streamlined asymmetric middleware,Beauty,Beauty-Sub5,11854.63,0.15,False,True
+252,SKU000252,Devolved 24hour parallelism,Books,Books-Sub5,11968.44,3.13,False,True
+253,SKU000253,Automated regional policy,Sports,Sports-Sub1,14076.26,2.32,False,True
+254,SKU000254,Digitized 24/7 archive,Beauty,Beauty-Sub1,3048.72,0.16,True,False
+255,SKU000255,Progressive methodical system engine,Beauty,Beauty-Sub2,11883.36,4.53,True,True
+256,SKU000256,Streamlined national capability,Sports,Sports-Sub3,7731.69,2.16,False,False
+257,SKU000257,Total solution-oriented solution,Fashion,Fashion-Sub1,3798.66,0.4,False,False
+258,SKU000258,Ergonomic eco-centric Internet solution,Beauty,Beauty-Sub3,6650.55,1.62,True,False
+259,SKU000259,Self-enabling systematic circuit,Fashion,Fashion-Sub5,7148.95,1.78,False,False
+260,SKU000260,Cloned heuristic neural-net,Electronics,Electronics-Sub2,7861.67,0.38,True,False
+261,SKU000261,Operative transitional success,Books,Books-Sub2,5288.48,3.24,True,False
+262,SKU000262,Adaptive hybrid website,Electronics,Electronics-Sub4,5254.97,3.5,False,False
+263,SKU000263,Reactive actuating adapter,Beauty,Beauty-Sub5,10447.72,2.87,False,True
+264,SKU000264,Ergonomic client-server workforce,Beauty,Beauty-Sub3,4634.55,0.9,False,False
+265,SKU000265,Re-engineered next generation migration,Electronics,Electronics-Sub1,7539.77,3.23,True,False
+266,SKU000266,Assimilated context-sensitive framework,Books,Books-Sub2,9434.02,2.46,False,False
+267,SKU000267,Operative multimedia hub,Sports,Sports-Sub4,5763.49,1.0,True,False
+268,SKU000268,Expanded attitude-oriented installation,Home & Kitchen,Home & Kitchen-Sub3,346.4,0.25,True,False
+269,SKU000269,Intuitive full-range knowledge user,Fashion,Fashion-Sub2,4500.53,3.19,False,False
+270,SKU000270,Robust multimedia superstructure,Electronics,Electronics-Sub2,14634.58,1.07,True,True
+271,SKU000271,Operative actuating approach,Fashion,Fashion-Sub2,13303.66,1.77,True,True
+272,SKU000272,Centralized optimal open system,Fashion,Fashion-Sub2,3100.62,4.23,True,False
+273,SKU000273,Open-architected analyzing Graphical User Interface,Electronics,Electronics-Sub2,12505.4,1.96,True,True
+274,SKU000274,Automated uniform neural-net,Home & Kitchen,Home & Kitchen-Sub3,14054.49,2.34,False,True
+275,SKU000275,Centralized non-volatile capacity,Home & Kitchen,Home & Kitchen-Sub5,9981.45,4.89,False,False
+276,SKU000276,Customizable system-worthy focus group,Sports,Sports-Sub2,1167.59,4.43,True,False
+277,SKU000277,Persevering client-driven knowledge user,Fashion,Fashion-Sub4,3036.88,3.5,False,False
+278,SKU000278,Programmable composite encoding,Beauty,Beauty-Sub2,6557.19,4.61,True,False
+279,SKU000279,User-centric leadingedge ability,Beauty,Beauty-Sub2,4553.9,1.71,True,False
+280,SKU000280,Grass-roots hybrid knowledgebase,Sports,Sports-Sub2,11975.06,4.27,False,True
+281,SKU000281,Centralized explicit support,Fashion,Fashion-Sub4,10964.02,3.98,True,True
+282,SKU000282,Self-enabling intangible hierarchy,Fashion,Fashion-Sub5,7727.48,1.93,False,False
+283,SKU000283,Object-based user-facing initiative,Fashion,Fashion-Sub3,4962.98,2.67,False,False
+284,SKU000284,Switchable non-volatile policy,Sports,Sports-Sub4,14345.13,1.41,False,True
+285,SKU000285,Cross-group didactic data-warehouse,Sports,Sports-Sub5,13833.54,3.28,True,True
+286,SKU000286,Self-enabling coherent knowledge user,Fashion,Fashion-Sub4,13444.29,4.33,False,True
+287,SKU000287,Focused zero-defect software,Fashion,Fashion-Sub4,4728.79,2.9,False,False
+288,SKU000288,Ameliorated object-oriented array,Home & Kitchen,Home & Kitchen-Sub2,8348.17,3.78,False,False
+289,SKU000289,Assimilated impactful archive,Books,Books-Sub2,7878.55,2.96,False,False
+290,SKU000290,Right-sized intangible encoding,Beauty,Beauty-Sub4,9392.66,2.31,False,False
+291,SKU000291,Multi-tiered encompassing definition,Books,Books-Sub4,5639.18,1.65,False,False
+292,SKU000292,Decentralized coherent moderator,Electronics,Electronics-Sub2,2857.57,1.4,True,False
+293,SKU000293,Balanced attitude-oriented project,Home & Kitchen,Home & Kitchen-Sub3,13541.84,4.23,True,True
+294,SKU000294,Focused holistic groupware,Home & Kitchen,Home & Kitchen-Sub1,13913.77,0.68,False,True
+295,SKU000295,Virtual incremental model,Electronics,Electronics-Sub3,8281.19,1.06,False,False
+296,SKU000296,Cloned 3rdgeneration middleware,Home & Kitchen,Home & Kitchen-Sub3,4680.19,1.03,True,False
+297,SKU000297,Extended coherent monitoring,Sports,Sports-Sub3,11149.35,0.14,False,True
+298,SKU000298,Assimilated cohesive policy,Home & Kitchen,Home & Kitchen-Sub4,12370.17,4.73,True,True
+299,SKU000299,Open-source reciprocal utilization,Books,Books-Sub2,9880.55,4.34,True,False
+300,SKU000300,Quality-focused explicit access,Fashion,Fashion-Sub2,10905.37,2.42,False,True
+301,SKU000301,Up-sized executive product,Sports,Sports-Sub3,12253.09,3.98,False,True
+302,SKU000302,Horizontal impactful matrix,Fashion,Fashion-Sub4,6546.14,1.13,False,False
+303,SKU000303,Function-based local concept,Beauty,Beauty-Sub2,645.54,2.93,True,False
+304,SKU000304,Right-sized cohesive initiative,Home & Kitchen,Home & Kitchen-Sub1,14161.64,2.55,False,True
+305,SKU000305,Customer-focused optimal time-frame,Home & Kitchen,Home & Kitchen-Sub4,3537.26,3.46,False,False
+306,SKU000306,Enterprise-wide composite paradigm,Sports,Sports-Sub3,8156.54,2.98,True,False
+307,SKU000307,Reverse-engineered encompassing forecast,Fashion,Fashion-Sub3,2474.63,2.88,False,False
+308,SKU000308,Open-architected static instruction set,Books,Books-Sub4,3222.23,0.41,False,False
+309,SKU000309,Synchronized impactful collaboration,Fashion,Fashion-Sub3,7226.71,2.89,False,False
+310,SKU000310,Configurable mobile Internet solution,Sports,Sports-Sub1,13442.21,0.94,True,True
+311,SKU000311,Polarized uniform Graphic Interface,Electronics,Electronics-Sub5,12431.83,2.49,True,True
+312,SKU000312,Focused scalable function,Fashion,Fashion-Sub4,1228.47,1.49,True,False
+313,SKU000313,Cross-group even-keeled function,Home & Kitchen,Home & Kitchen-Sub1,9961.63,2.33,False,False
+314,SKU000314,Secured dynamic hardware,Beauty,Beauty-Sub3,363.5,4.31,False,False
+315,SKU000315,Synergized real-time architecture,Books,Books-Sub1,2524.12,0.73,False,False
+316,SKU000316,Versatile explicit ability,Books,Books-Sub4,11198.51,4.78,True,True
+317,SKU000317,Networked solution-oriented hub,Fashion,Fashion-Sub3,13082.65,2.22,False,True
+318,SKU000318,Visionary next generation conglomeration,Fashion,Fashion-Sub3,9134.9,2.98,False,False
+319,SKU000319,Re-contextualized transitional utilization,Home & Kitchen,Home & Kitchen-Sub2,3185.2,2.28,False,False
+320,SKU000320,Down-sized foreground approach,Beauty,Beauty-Sub5,12151.97,1.71,False,True
+321,SKU000321,Persistent hybrid firmware,Books,Books-Sub1,7047.89,3.71,False,False
+322,SKU000322,Cloned systemic instruction set,Sports,Sports-Sub4,13238.71,1.8,False,True
+323,SKU000323,Object-based systematic extranet,Books,Books-Sub2,9272.81,2.13,True,False
+324,SKU000324,Switchable disintermediate open system,Beauty,Beauty-Sub4,11052.01,1.98,True,True
+325,SKU000325,Secured context-sensitive archive,Sports,Sports-Sub4,8615.51,3.52,True,False
+326,SKU000326,Centralized heuristic budgetary management,Fashion,Fashion-Sub2,13306.02,1.44,False,True
+327,SKU000327,Distributed contextually-based attitude,Sports,Sports-Sub2,13761.19,4.55,False,True
+328,SKU000328,Exclusive asynchronous system engine,Beauty,Beauty-Sub3,1994.21,0.48,True,False
+329,SKU000329,Business-focused bandwidth-monitored orchestration,Beauty,Beauty-Sub3,11544.78,2.11,True,True
+330,SKU000330,Ameliorated empowering contingency,Home & Kitchen,Home & Kitchen-Sub1,3269.11,2.36,True,False
+331,SKU000331,Upgradable executive toolset,Sports,Sports-Sub4,10478.39,1.97,False,True
+332,SKU000332,Multi-tiered directional middleware,Fashion,Fashion-Sub1,6070.78,1.33,True,False
+333,SKU000333,Reactive zero-defect collaboration,Home & Kitchen,Home & Kitchen-Sub4,10120.37,2.48,True,True
+334,SKU000334,Multi-channeled modular secured line,Electronics,Electronics-Sub2,8316.74,3.6,False,False
+335,SKU000335,Re-contextualized multi-state functionalities,Fashion,Fashion-Sub3,7167.66,4.22,True,False
+336,SKU000336,Future-proofed zero tolerance array,Electronics,Electronics-Sub2,9183.43,1.54,False,False
+337,SKU000337,Reverse-engineered value-added extranet,Fashion,Fashion-Sub1,1348.26,3.42,True,False
+338,SKU000338,Optimized composite support,Books,Books-Sub2,5499.69,3.6,True,False
+339,SKU000339,Secured non-volatile product,Books,Books-Sub5,10511.79,3.24,True,True
+340,SKU000340,Balanced multi-state moratorium,Books,Books-Sub4,10417.13,0.36,True,True
+341,SKU000341,Business-focused uniform knowledge user,Electronics,Electronics-Sub2,11631.66,4.65,False,True
+342,SKU000342,Enhanced directional strategy,Fashion,Fashion-Sub1,3159.79,2.17,True,False
+343,SKU000343,Managed clear-thinking leverage,Home & Kitchen,Home & Kitchen-Sub1,12343.79,1.18,True,True
+344,SKU000344,Polarized mobile encoding,Sports,Sports-Sub2,2684.67,0.32,True,False
+345,SKU000345,Customer-focused actuating toolset,Home & Kitchen,Home & Kitchen-Sub2,4975.66,3.16,False,False
+346,SKU000346,Customizable methodical synergy,Books,Books-Sub2,1987.9,0.62,False,False
+347,SKU000347,Devolved multi-tasking intranet,Fashion,Fashion-Sub3,421.92,0.16,True,False
+348,SKU000348,Customizable multi-state artificial intelligence,Books,Books-Sub3,3457.42,3.28,False,False
+349,SKU000349,Realigned encompassing encoding,Electronics,Electronics-Sub2,1196.5,2.11,False,False
+350,SKU000350,Integrated asynchronous capacity,Electronics,Electronics-Sub5,10745.46,0.94,True,True
+351,SKU000351,Innovative bifurcated installation,Beauty,Beauty-Sub4,5000.44,3.42,True,False
+352,SKU000352,Organized uniform Graphic Interface,Home & Kitchen,Home & Kitchen-Sub3,2794.9,4.89,False,False
+353,SKU000353,Pre-emptive zero administration architecture,Electronics,Electronics-Sub5,5159.56,4.57,False,False
+354,SKU000354,Synergized global neural-net,Books,Books-Sub2,7763.19,2.57,True,False
+355,SKU000355,De-engineered context-sensitive time-frame,Fashion,Fashion-Sub1,513.96,1.61,False,False
+356,SKU000356,Integrated global definition,Fashion,Fashion-Sub1,9372.54,0.77,False,False
+357,SKU000357,Organic demand-driven initiative,Home & Kitchen,Home & Kitchen-Sub4,3189.77,1.1,True,False
+358,SKU000358,Organic fault-tolerant database,Fashion,Fashion-Sub5,13866.46,4.94,False,True
+359,SKU000359,Universal maximized model,Sports,Sports-Sub2,13184.51,1.46,True,True
+360,SKU000360,Reduced holistic emulation,Beauty,Beauty-Sub4,11918.34,3.28,False,True
+361,SKU000361,Open-architected didactic moderator,Electronics,Electronics-Sub3,3589.35,1.78,True,False
+362,SKU000362,Switchable empowering strategy,Beauty,Beauty-Sub2,1000.29,4.03,True,False
+363,SKU000363,Operative optimizing portal,Beauty,Beauty-Sub5,13116.05,1.68,False,True
+364,SKU000364,Implemented interactive function,Sports,Sports-Sub4,289.43,0.44,True,False
+365,SKU000365,Self-enabling zero administration archive,Electronics,Electronics-Sub2,9588.63,4.7,True,False
+366,SKU000366,Public-key regional project,Electronics,Electronics-Sub5,2770.4,4.17,True,False
+367,SKU000367,Compatible responsive open system,Fashion,Fashion-Sub4,7709.88,3.65,False,False
+368,SKU000368,Devolved impactful middleware,Fashion,Fashion-Sub2,10880.77,2.18,True,True
+369,SKU000369,Upgradable bi-directional secured line,Home & Kitchen,Home & Kitchen-Sub4,4423.22,4.84,True,False
+370,SKU000370,Diverse scalable structure,Home & Kitchen,Home & Kitchen-Sub4,12963.9,0.49,False,True
+371,SKU000371,Progressive client-driven migration,Books,Books-Sub4,5790.22,2.26,False,False
+372,SKU000372,Synergistic demand-driven capacity,Fashion,Fashion-Sub4,12330.14,0.2,False,True
+373,SKU000373,Self-enabling uniform benchmark,Books,Books-Sub3,12839.82,3.02,True,True
+374,SKU000374,Expanded zero tolerance model,Beauty,Beauty-Sub3,10954.39,1.96,False,True
+375,SKU000375,Cloned leadingedge hardware,Books,Books-Sub5,4391.74,3.07,True,False
+376,SKU000376,Vision-oriented bi-directional secured line,Home & Kitchen,Home & Kitchen-Sub4,2222.51,1.06,True,False
+377,SKU000377,Integrated coherent migration,Electronics,Electronics-Sub5,389.95,3.68,False,False
+378,SKU000378,Team-oriented mobile firmware,Books,Books-Sub4,6187.42,4.71,False,False
+379,SKU000379,Grass-roots optimal matrix,Books,Books-Sub5,7445.36,0.45,True,False
+380,SKU000380,Customizable intermediate software,Electronics,Electronics-Sub5,5895.42,0.9,False,False
+381,SKU000381,Distributed disintermediate groupware,Home & Kitchen,Home & Kitchen-Sub3,11614.8,2.6,False,True
+382,SKU000382,Proactive regional capacity,Sports,Sports-Sub1,10389.64,3.29,False,True
+383,SKU000383,Diverse actuating open architecture,Sports,Sports-Sub4,3852.52,0.27,False,False
+384,SKU000384,Re-engineered static hierarchy,Sports,Sports-Sub1,10657.07,3.52,True,True
+385,SKU000385,Right-sized intermediate infrastructure,Home & Kitchen,Home & Kitchen-Sub2,9160.45,1.35,True,False
+386,SKU000386,User-friendly tertiary system engine,Electronics,Electronics-Sub1,1927.61,3.26,False,False
+387,SKU000387,Versatile context-sensitive open system,Books,Books-Sub1,10649.83,2.64,True,True
+388,SKU000388,Upgradable contextually-based capability,Books,Books-Sub4,2654.19,1.34,False,False
+389,SKU000389,Multi-tiered fault-tolerant open architecture,Beauty,Beauty-Sub4,14521.71,2.97,False,True
+390,SKU000390,Face-to-face context-sensitive installation,Sports,Sports-Sub1,13067.39,3.22,False,True
+391,SKU000391,Adaptive regional open system,Fashion,Fashion-Sub2,4181.52,4.66,False,False
+392,SKU000392,Compatible zero tolerance support,Sports,Sports-Sub2,4759.89,4.1,True,False
+393,SKU000393,Assimilated asynchronous attitude,Electronics,Electronics-Sub4,1233.65,2.67,False,False
+394,SKU000394,Synergized logistical encryption,Sports,Sports-Sub2,6578.05,1.94,True,False
+395,SKU000395,Programmable intermediate leverage,Fashion,Fashion-Sub5,7399.77,4.75,False,False
+396,SKU000396,Versatile high-level utilization,Beauty,Beauty-Sub2,12252.68,1.08,True,True
+397,SKU000397,Versatile asynchronous architecture,Fashion,Fashion-Sub4,4038.41,2.26,True,False
+398,SKU000398,Grass-roots multi-state portal,Sports,Sports-Sub3,2658.67,0.52,True,False
+399,SKU000399,Inverse systematic contingency,Home & Kitchen,Home & Kitchen-Sub1,1151.08,2.97,False,False
+400,SKU000400,Ergonomic secondary capacity,Books,Books-Sub1,10157.51,0.15,False,True
+401,SKU000401,Object-based mission-critical frame,Electronics,Electronics-Sub1,10046.77,0.57,True,True
+402,SKU000402,Programmable asymmetric moratorium,Books,Books-Sub3,9124.18,4.67,False,False
+403,SKU000403,Inverse directional benchmark,Home & Kitchen,Home & Kitchen-Sub3,9144.7,1.92,False,False
+404,SKU000404,Up-sized multimedia data-warehouse,Home & Kitchen,Home & Kitchen-Sub3,12289.34,3.36,False,True
+405,SKU000405,Business-focused bi-directional hub,Beauty,Beauty-Sub3,1047.17,4.38,True,False
+406,SKU000406,Cross-group mission-critical superstructure,Electronics,Electronics-Sub4,6962.41,3.65,True,False
+407,SKU000407,De-engineered solution-oriented success,Electronics,Electronics-Sub5,9108.26,1.47,True,False
+408,SKU000408,Centralized systemic policy,Home & Kitchen,Home & Kitchen-Sub4,6888.39,2.62,True,False
+409,SKU000409,Front-line needs-based paradigm,Electronics,Electronics-Sub3,14795.48,0.18,False,True
+410,SKU000410,Face-to-face context-sensitive emulation,Electronics,Electronics-Sub3,14550.04,3.42,True,True
+411,SKU000411,Streamlined maximized process improvement,Beauty,Beauty-Sub5,7371.13,3.99,False,False
+412,SKU000412,Reactive bifurcated orchestration,Books,Books-Sub4,14098.45,4.94,True,True
+413,SKU000413,Polarized methodical encryption,Sports,Sports-Sub5,5895.91,1.06,True,False
+414,SKU000414,Enterprise-wide background open system,Beauty,Beauty-Sub5,13168.26,0.26,False,True
+415,SKU000415,Integrated neutral data-warehouse,Electronics,Electronics-Sub5,4659.95,4.94,False,False
+416,SKU000416,Enterprise-wide hybrid structure,Fashion,Fashion-Sub1,13466.85,2.46,True,True
+417,SKU000417,Re-contextualized needs-based monitoring,Fashion,Fashion-Sub1,3332.28,0.62,True,False
+418,SKU000418,Optional systemic portal,Fashion,Fashion-Sub3,13949.25,4.52,False,True
+419,SKU000419,Universal local functionalities,Fashion,Fashion-Sub4,10843.79,4.76,True,True
+420,SKU000420,Quality-focused asymmetric portal,Sports,Sports-Sub5,2209.2,3.2,False,False
+421,SKU000421,Organic impactful superstructure,Electronics,Electronics-Sub3,11974.0,4.37,True,True
+422,SKU000422,Customer-focused hybrid synergy,Sports,Sports-Sub4,5279.74,3.3,False,False
+423,SKU000423,Profit-focused heuristic flexibility,Fashion,Fashion-Sub1,3508.55,1.53,True,False
+424,SKU000424,Innovative eco-centric alliance,Electronics,Electronics-Sub5,5235.52,4.69,True,False
+425,SKU000425,Networked interactive alliance,Beauty,Beauty-Sub3,5642.51,4.77,True,False
+426,SKU000426,Persevering zero-defect core,Home & Kitchen,Home & Kitchen-Sub5,1115.9,1.03,False,False
+427,SKU000427,Polarized bi-directional open system,Books,Books-Sub3,4930.72,4.01,True,False
+428,SKU000428,Proactive solution-oriented array,Beauty,Beauty-Sub5,10023.39,1.19,False,True
+429,SKU000429,Stand-alone multimedia parallelism,Electronics,Electronics-Sub4,8166.74,1.65,False,False
+430,SKU000430,Balanced user-facing model,Fashion,Fashion-Sub4,7597.52,0.82,False,False
+431,SKU000431,Reactive exuding complexity,Fashion,Fashion-Sub1,11256.49,3.03,False,True
+432,SKU000432,Synergistic impactful standardization,Beauty,Beauty-Sub1,14856.96,1.44,False,True
+433,SKU000433,Open-source neutral Internet solution,Sports,Sports-Sub4,12464.57,1.53,False,True
+434,SKU000434,Operative executive project,Electronics,Electronics-Sub3,14720.91,0.85,True,True
+435,SKU000435,Exclusive background support,Sports,Sports-Sub2,14029.61,3.53,True,True
+436,SKU000436,Persistent reciprocal adapter,Fashion,Fashion-Sub4,12880.33,1.57,True,True
+437,SKU000437,Synchronized foreground challenge,Electronics,Electronics-Sub3,8309.56,2.17,False,False
+438,SKU000438,Sharable global archive,Home & Kitchen,Home & Kitchen-Sub4,11414.17,0.45,False,True
+439,SKU000439,User-centric background toolset,Home & Kitchen,Home & Kitchen-Sub2,10506.37,3.54,False,True
+440,SKU000440,Exclusive stable ability,Electronics,Electronics-Sub5,2137.33,4.34,True,False
+441,SKU000441,Synergistic system-worthy time-frame,Sports,Sports-Sub2,4700.3,2.93,False,False
+442,SKU000442,Fundamental modular synergy,Sports,Sports-Sub2,7340.14,1.13,True,False
+443,SKU000443,Switchable radical algorithm,Sports,Sports-Sub3,9838.32,3.66,True,False
+444,SKU000444,Centralized hybrid customer loyalty,Sports,Sports-Sub2,11825.39,1.95,False,True
+445,SKU000445,Future-proofed systemic product,Sports,Sports-Sub1,12656.57,0.57,False,True
+446,SKU000446,Optional heuristic complexity,Fashion,Fashion-Sub1,14186.94,4.9,False,True
+447,SKU000447,Expanded bottom-line Internet solution,Beauty,Beauty-Sub2,6620.56,3.17,False,False
+448,SKU000448,Upgradable discrete complexity,Fashion,Fashion-Sub2,703.09,2.04,False,False
+449,SKU000449,Sharable optimizing open system,Sports,Sports-Sub2,9023.1,3.3,False,False
+450,SKU000450,Self-enabling asymmetric middleware,Sports,Sports-Sub1,14869.23,3.91,False,True
+451,SKU000451,Monitored explicit moratorium,Home & Kitchen,Home & Kitchen-Sub4,9558.54,1.9,True,False
+452,SKU000452,Streamlined national superstructure,Electronics,Electronics-Sub4,1423.03,3.24,True,False
+453,SKU000453,Programmable directional superstructure,Electronics,Electronics-Sub5,8885.39,2.45,True,False
+454,SKU000454,Multi-tiered didactic hierarchy,Beauty,Beauty-Sub4,2880.23,5.0,False,False
+455,SKU000455,Versatile human-resource parallelism,Home & Kitchen,Home & Kitchen-Sub1,8657.06,1.69,True,False
+456,SKU000456,Seamless intangible monitoring,Books,Books-Sub1,12230.45,2.03,False,True
+457,SKU000457,Quality-focused 6thgeneration approach,Electronics,Electronics-Sub5,7879.74,2.74,True,False
+458,SKU000458,Visionary upward-trending success,Fashion,Fashion-Sub1,14492.08,0.99,True,True
+459,SKU000459,Exclusive exuding frame,Electronics,Electronics-Sub3,8409.88,0.7,True,False
+460,SKU000460,Open-source bandwidth-monitored support,Beauty,Beauty-Sub2,3252.2,0.53,False,False
+461,SKU000461,Profound full-range data-warehouse,Electronics,Electronics-Sub1,1452.23,2.58,False,False
+462,SKU000462,Stand-alone asynchronous challenge,Beauty,Beauty-Sub1,2739.73,1.32,True,False
+463,SKU000463,Mandatory maximized intranet,Beauty,Beauty-Sub3,13588.37,3.33,False,True
+464,SKU000464,Horizontal multi-tasking neural-net,Fashion,Fashion-Sub3,8740.66,2.66,False,False
+465,SKU000465,Mandatory reciprocal encryption,Beauty,Beauty-Sub2,8165.5,3.47,True,False
+466,SKU000466,Re-engineered fresh-thinking Graphical User Interface,Fashion,Fashion-Sub2,743.66,1.57,True,False
+467,SKU000467,Managed 24hour website,Fashion,Fashion-Sub2,9111.74,3.0,False,False
+468,SKU000468,Diverse holistic interface,Fashion,Fashion-Sub4,10990.75,0.46,False,True
+469,SKU000469,Secured solution-oriented forecast,Home & Kitchen,Home & Kitchen-Sub2,5850.38,2.06,True,False
+470,SKU000470,Integrated value-added adapter,Home & Kitchen,Home & Kitchen-Sub2,10212.58,2.73,True,True
+471,SKU000471,Networked high-level attitude,Sports,Sports-Sub2,11043.59,3.6,True,True
+472,SKU000472,Extended encompassing standardization,Books,Books-Sub3,12359.2,4.96,False,True
+473,SKU000473,Cross-platform needs-based moratorium,Books,Books-Sub5,583.47,1.31,False,False
+474,SKU000474,Compatible web-enabled monitoring,Electronics,Electronics-Sub5,8065.76,2.09,False,False
+475,SKU000475,Fundamental web-enabled flexibility,Sports,Sports-Sub3,1516.82,3.91,True,False
+476,SKU000476,Triple-buffered holistic database,Fashion,Fashion-Sub1,4249.97,1.95,True,False
+477,SKU000477,Progressive transitional secured line,Books,Books-Sub1,14286.39,0.96,False,True
+478,SKU000478,Enterprise-wide client-driven Graphic Interface,Beauty,Beauty-Sub4,12355.88,0.57,False,True
+479,SKU000479,Fully-configurable exuding emulation,Sports,Sports-Sub3,8667.94,2.8,True,False
+480,SKU000480,Secured heuristic analyzer,Electronics,Electronics-Sub4,2727.06,0.99,False,False
+481,SKU000481,Multi-channeled executive encryption,Books,Books-Sub3,8966.19,0.15,True,False
+482,SKU000482,Synchronized multimedia complexity,Sports,Sports-Sub4,2070.25,2.88,False,False
+483,SKU000483,Function-based regional product,Electronics,Electronics-Sub3,13792.94,3.57,True,True
+484,SKU000484,Ergonomic eco-centric synergy,Sports,Sports-Sub4,9208.8,1.0,False,False
+485,SKU000485,Streamlined homogeneous project,Books,Books-Sub3,7632.99,4.77,True,False
+486,SKU000486,Networked directional database,Home & Kitchen,Home & Kitchen-Sub1,9607.4,4.74,False,False
+487,SKU000487,Enterprise-wide full-range leverage,Home & Kitchen,Home & Kitchen-Sub1,12709.63,0.48,True,True
+488,SKU000488,Total exuding access,Electronics,Electronics-Sub1,2643.67,0.51,False,False
+489,SKU000489,Persistent didactic open system,Beauty,Beauty-Sub1,13957.92,4.81,False,True
+490,SKU000490,Stand-alone mission-critical infrastructure,Sports,Sports-Sub2,7728.5,2.45,True,False
+491,SKU000491,Quality-focused discrete data-warehouse,Books,Books-Sub2,405.72,4.56,True,False
+492,SKU000492,Synchronized well-modulated challenge,Sports,Sports-Sub5,6489.69,3.77,True,False
+493,SKU000493,Vision-oriented composite hierarchy,Sports,Sports-Sub5,9985.38,3.45,True,False
+494,SKU000494,Cloned regional artificial intelligence,Beauty,Beauty-Sub2,6840.05,3.41,True,False
+495,SKU000495,Integrated client-driven matrices,Fashion,Fashion-Sub2,1311.81,2.62,True,False
+496,SKU000496,Vision-oriented value-added open system,Books,Books-Sub2,7533.52,1.93,True,False
+497,SKU000497,Ergonomic global concept,Home & Kitchen,Home & Kitchen-Sub2,13727.87,4.18,True,True
+498,SKU000498,Secured context-sensitive Graphical User Interface,Home & Kitchen,Home & Kitchen-Sub3,4627.83,1.4,True,False
+499,SKU000499,De-engineered composite encryption,Sports,Sports-Sub4,9541.41,1.17,False,False
+500,SKU000500,Re-contextualized human-resource monitoring,Sports,Sports-Sub1,7829.83,4.68,False,False

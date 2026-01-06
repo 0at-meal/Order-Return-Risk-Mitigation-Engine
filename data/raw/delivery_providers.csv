@@ -1,0 +1,8 @@
+provider_name,provider_code,base_cost,sla_days,coverage_type,provider_id,is_active
+BlueDart Express,BLUE,50,3,Pan-India,1,True
+Delhivery Logistics,DELH,45,4,Pan-India,2,True
+Ecom Express,ECOM,40,5,Regional,3,True
+DTDC Courier,DTDC,42,4,Pan-India,4,True
+India Post,INPO,30,7,Pan-India,5,True
+Shadowfax,SHAD,38,3,Metro-only,6,True
+XpressBees,XPRS,43,4,Pan-India,7,True

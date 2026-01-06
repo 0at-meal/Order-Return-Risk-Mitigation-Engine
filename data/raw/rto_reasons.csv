@@ -1,0 +1,10 @@
+reason_category,reason_description,customer_fault,rto_reason_id,created_at
+Customer Unavailable,Customer not available at delivery address,True,1,2026-01-06 12:36:45.653143
+Customer Refused,Customer refused to accept delivery,True,2,2026-01-06 12:36:45.653143
+Cash Unavailable,Customer does not have cash for COD,True,3,2026-01-06 12:36:45.653143
+Address Issue,Incomplete or wrong address provided,True,4,2026-01-06 12:36:45.653143
+Customer Cancelled,Customer cancelled after dispatch,True,5,2026-01-06 12:36:45.653143
+Delivery Failed,Multiple delivery attempts failed,False,6,2026-01-06 12:36:45.653143
+Product Mismatch,Wrong product delivered,False,7,2026-01-06 12:36:45.653143
+Damaged Product,Product damaged in transit,False,8,2026-01-06 12:36:45.653143
+Out of Service Area,Pin code not serviceable,False,9,2026-01-06 12:36:45.653143
