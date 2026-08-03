@@ -1,101 +1,54 @@
-# Order Return Risk Mitigation System
+# E-Commerce Return To Origin (RTO) Prevention Engine
 
-## Problem:
-
-### The Challenge
-
-Return to Origin (RTO) represents a significant operational and financial burden for e-commerce companies:
-
-- **Logistics Costs**: Reverse shipping and handling incur substantial expenses
-- **Customer Dissatisfaction**: Failed deliveries lead to poor customer experience
-- **Operational Inefficiency**: Managing returns requires additional warehouse and customer service resources
-- **Revenue Impact**: Direct loss of order value and increased refund processing overhead
-
-### Current Impact
-
-Without proactive intervention, a typical e-commerce operation experiences:
-- High RTO rates across diverse delivery regions
-- Inefficient resource allocation in managing returns
-- Limited visibility into which orders are most at risk
-- Reactive rather than preventive order management
+An end-to-end Machine Learning & Data Engineering pipeline built with **Python, SQL, SQLite, Docker, and Scikit-Learn** to predict high-risk e-commerce orders and reduce Return-to-Origin (RTO) logistics expenses.
 
 ---
 
-## Solution:
+## Architecture & Engineering Highlights
+
+* **Training-Serving Skew Prevention**: Bundled categorical encoders (`ColumnTransformer`) and `HistGradientBoostingClassifier` into unified `scikit-learn` Pipeline artifacts (`rto_pipeline_v1.pkl`), ensuring identical preprocessing during training and inference.
+* **Idempotent Data Pipeline**: Engineered a custom `@pipeline_stage` context manager backed by a SQLite `pipeline_runs` table to log execution duration, status, and error stack traces for reproducible, retryable pipeline runs.
+* **In-Database Model Registry**: Replaced unversioned text files with an in-database `model_runs` tracking table that logs model versions, Git SHAs, precision/recall/AUC metrics, and feature lists for every run.
+* **Deep Relational SQL & Window Functions**: Implemented normalized star-schema tables with explicit Foreign Key constraints, multi-column indexes, and analytical SQL views using Window Functions (`OVER ... ROWS BETWEEN`) to track 7-day rolling precision metrics.
+* **Production Observability & Containerization**: Built structured JSON logging across all pipeline modules and containerized the entire ecosystem with `Dockerfile` and `docker-compose.yml`.
+
+---
+
+## Solution Overview
 
 ### Core Strategy
 
-The RTO Prevention Engine employs a **predictive machine learning model** to:
+The RTO Prevention Engine analyzes historical customer, geographic, product, and delivery partner patterns to:
 
-1. **Identify Risk Factors**: Analyze historical patterns across customer, product, location, and delivery dimensions
-2. **Score Orders in Real-Time**: Assign risk probabilities to incoming orders before they are dispatched
-3. **Enable Proactive Intervention**: Flag high-risk orders for alternative handling (verification, special packaging, selective fulfillment)
-4. **Measure Impact**: Track saved costs and prevention success rates through an executive dashboard
-
-### Key Capabilities
-
-- **Customer Risk Profiling**: Evaluate customer history, segment, and past RTO patterns
-- **Location Intelligence**: Identify high-risk pincodes, regions, and delivery tiers
-- **Product Risk Assessment**: Factor product category, value, fragility, and weight into predictions
-- **Provider Performance Analysis**: Consider delivery partner SLA and track record
-- **Temporal Insights**: Capture seasonality and order timing effects
+1. **Score Orders at Ingestion**: Assign risk probabilities to incoming orders before dispatch.
+2. **Prevent Reverse Logistics Losses**: Flag high-risk orders for pre-dispatch phone verification or alternative handling.
+3. **Monitor Model Drift**: Track 7-day rolling precision and financial metrics via analytical SQL views and an executive Streamlit dashboard.
 
 ---
 
-### Machine Learning Model
+## Machine Learning & Pipeline Architecture
 
-**Algorithm**: HistGradientBoosting Classifier
-- Efficiently handles mixed categorical and numerical features
-- Built-in support for categorical feature handling
-- Early stopping to prevent overfitting
-- Class weight balancing for imbalanced RTO distribution
-
-**Key Features**:
-- Customer historical metrics (past orders, RTO rate)
-- Pincode-level risk scores (smoothed to handle low-traffic areas)
-- Product category and product subcategory risk
-- Delivery provider performance
-- Order value and seasonality effects
-
-**Performance Metrics**:
-- Precision: Minimizes false positives (incorrectly flagged orders)
-- Recall: Captures true RTO cases
-- AUC: Measures overall discriminative ability across probability thresholds
-
-### Data Pipeline
-
-1. **Data Ingestion** (`src/etl/load_data.py`): Load raw CSV files into SQLite database
-2. **Feature Engineering** (`src/features/build_features.py`): Transform raw data into ML-ready features
-3. **Model Training** (`src/models/train_model.py`): Train and validate predictive model
-4. **Batch Scoring** (`src/models/batch_score.py`): Generate risk probabilities for orders
-5. **Dashboard Export** (`src/dashboard/export_tableau.py`): Prepare analytics data
+* **Algorithm**: `HistGradientBoostingClassifier` within `sklearn.pipeline.Pipeline`
+* **Feature Engineering**:
+  * Expanding-window customer RTO history & account age.
+  * Laplace-smoothed pincode risk scores to prevent overfitting on low-traffic locations.
+  * Order-time seasonality, high-value Cash on Delivery (COD) flags, and provider SLA metrics.
+* **Pre-Training Quality Validation**: Feature matrix assertions (`validate_features`) check target non-nullity, rate boundaries, and data volume before training begins.
 
 ---
 
-## Data Sources
+## Relational Database Schema & Tracking Tables
 
-### Raw Data Files
+SQLite serves as the relational data store with normalized master and transactional tables:
 
-| File | Purpose |
-|------|---------|
-| `customers.csv` | Customer profiles, segments, order history |
-| `orders.csv` | Order details, delivery status, RTO flags |
-| `product_master.csv` | Product attributes (category, value, weight, fragility) |
-| `pincode_master.csv` | Geographic and serviceable location data |
-| `delivery_providers.csv` | Courier partner SLA and performance data |
-| `rto_reasons.csv` | RTO cause categories and classifications |
-
-### Database Schema
-
-SQLite database with normalized tables:
-- **orders**: Core order transactions and RTO outcomes
-- **customers**: Customer master data and segments
-- **product_master**: Product catalog and attributes
-- **pincode_master**: Geographic locations and serviceability
-- **delivery_providers**: Courier partner information
-- **rto_reasons**: Return reason taxonomy
-- **model_train_data**: Feature-engineered training dataset
-- **model_predictions**: Batch scoring results with probabilities
+- **`orders`**: Core order transactions, values, and RTO status.
+- **`customers`**: Customer registration dates, segments, and order counts.
+- **`product_master`**: Catalog attributes, categories, and weights.
+- **`pincode_master`**: Geographic tiers, urban/rural flags, and serviceability.
+- **`delivery_providers`**: Courier partner SLAs and performance data.
+- **`model_runs`**: In-database experiment registry tracking model versions, Git SHAs, and metrics.
+- **`pipeline_runs`**: Operational audit trail logging stage execution states (`running`, `success`, `failed`).
+- **`model_predictions`**: Batch prediction probabilities and financial risk outputs.
 
 ---
 
@@ -103,95 +56,77 @@ SQLite database with normalized tables:
 
 ```
 Return to Origin Prevention Engine/
-├── README.md                          # This file
-├── requirements.txt                   # Python dependencies
+├── Dockerfile                         # Container definition
+├── docker-compose.yml                 # Multi-container orchestration (pipeline & dashboard)
+├── config.py                          # Centralized configuration dataclass
+├── requirements.txt                   # Pinned dependency specifications
+├── README.md                          # Project documentation
 ├── data/
 │   ├── raw/                           # Source CSV files
 │   ├── processed/                     # Intermediate processed data
-│   └── tableau/                       # Dashboard data exports
-├── src/
-│   ├── etl/
-│   │   └── load_data.py              # Data ingestion pipeline
-│   ├── features/
-│   │   └── build_features.py         # Feature engineering logic
-│   ├── models/
-│   │   ├── train_model.py            # Model training script
-│   │   └── batch_score.py            # Batch prediction generation
-│   ├── database/
-│   │   ├── schema.sql                # Database schema definition
-│   │   ├── create_views.sql          # Analytics views (dashboard)
-│   │   └── dashboard_views.sql       # Tableau-compatible views
-│   └── dashboard/
-│       ├── app.py                    # Streamlit dashboard application
-│       └── export_tableau.py         # Data export for Tableau
+│   └── tableau/                       # Exported analytical CSV views
 ├── models/
-│   ├── hist_gbm.pkl                  # Trained ML model (binary)
-│   └── metrics.txt                   # Model performance metrics
-├── notebooks/                        # Jupyter notebooks for EDA and analysis
+│   └── rto_pipeline_v1.pkl            # Serialized sklearn pipeline artifact
+├── src/
+│   ├── config.py                      # Config references
+│   ├── utils/
+│   │   └── logging.py                 # Structured JSON logger
+│   ├── pipeline/
+│   │   └── stage.py                   # Idempotent stage context manager
+│   ├── database/
+│   │   ├── schema.sql                 # DDL with indexes, FKs, and tracking tables
+│   │   ├── dashboard_views.sql        # Analytics views & SQL window functions
+│   │   └── create_views.py
+│   ├── etl/
+│   │   └── load_data.py               # Idempotent ingestion pipeline
+│   ├── features/
+│   │   └── build_features.py          # Feature engineering & validation
+│   ├── models/
+│   │   ├── train_model.py             # Model training & experiment tracking
+│   │   └── batch_score.py             # Inference & probability scoring
+│   └── dashboard/
+│       ├── app.py                     # Streamlit executive dashboard
+│       └── export_tableau.py          # Data exporter
 ├── scripts/
-│   ├── eda_check.py                  # Exploratory Data Analysis
-│   ├── verify_db.py                  # Database validation
-│   └── verify_features.py            # Feature quality checks
-└── docs/                             # Documentation (reserved)
+│   ├── run_pipeline.py                # End-to-end master pipeline orchestrator
+│   ├── verify_db.py                   # Database verification script
+│   └── verify_features.py            # Feature verification script
+└── notebooks/                         # Exploratory data analysis
 ```
 
 ---
 
----
+## Quick Start & Running Instructions
 
-## Key Metrics & KPIs
+### Option 1: Running via Docker (Recommended)
 
-The dashboard tracks:
+Run the end-to-end pipeline in a container:
+```bash
+docker compose up pipeline
+```
 
-| Metric | Definition |
-|--------|-----------|
-| **Orders Processed** | Total number of orders scored by the model |
-| **Actual RTO Rate** | Historical percentage of orders that resulted in RTO |
-| **Blocked Orders** | Orders flagged as high-risk (above probability threshold) |
-| **Prevention Rate** | Percentage of actual RTOs successfully identified (Recall) |
-| **Precision** | Accuracy of blocked orders (% that were true RTOs) |
-| **Shipping Cost Saved** | Estimated reverse logistics costs prevented |
-| **Revenue at Risk** | Order value of false positives (missed revenue opportunity) |
-
----
-
-## Configuration
-
-### Model Threshold Tuning
-
-Adjust the blocking probability threshold in the dashboard to balance:
-- **Lower threshold** (e.g., 0.3): Higher sensitivity, more blocked orders, potential revenue loss
-- **Higher threshold** (e.g., 0.7): Lower sensitivity, fewer blocks, higher RTO rate
-
-### Feature Engineering Parameters
-
-Modify smoothing constants in `build_features.py` to adjust:
-- Customer risk weighting
-- Pincode risk estimation (Laplace smoothing)
-- Seasonal adjustment factors
+Run the Streamlit Dashboard:
+```bash
+docker compose up dashboard
+```
+Open `http://localhost:8501` in your browser.
 
 ---
 
-## Model Performance
+### Option 2: Running Locally
 
-The HistGradientBoosting model is evaluated on a held-out test set using:
+1. **Install Dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-- **Precision**: Accuracy of positive predictions
-- **Recall**: Coverage of actual RTO cases
-- **ROC-AUC**: Overall discrimination performance
-- **Confusion Matrix**: Breakdown of correct/incorrect predictions
+2. **Execute Full Pipeline**:
+   Run ingestion, feature engineering, model training, scoring, and view exports in one command:
+   ```bash
+   python scripts/run_pipeline.py
+   ```
 
-Performance metrics are saved to `models/metrics.txt` after each training run.
-
-## Future Enhancements
-
-1. **Real-Time Scoring**: Deploy model as a REST API for order-at-intake scoring
-2. **A/B Testing**: Measure business impact of intervention strategies
-3. **Model Explainability**: Add SHAP values to explain individual predictions
-4. **Multi-Model Ensemble**: Combine XGBoost with other algorithms for improved accuracy
-5. **Automated Retraining**: Implement pipeline for periodic model updates
-6. **Customizable Interventions**: Define automated actions (hold, re-route, waive shipping) based on risk scores
-7. **Regional Calibration**: Develop region-specific models for localized patterns
-8. **Provider Integration**: Connect to courier APIs for real-time order tracking
-
-
+3. **Launch Executive Dashboard**:
+   ```bash
+   streamlit run src/dashboard/app.py
+   ```
