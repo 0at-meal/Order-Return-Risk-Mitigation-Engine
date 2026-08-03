@@ -25,3 +25,22 @@ SELECT
     SUM(CASE WHEN t.pred_prob > 0.5 AND t.actual_rto = 0 THEN 1 ELSE 0 END) as false_positives
 FROM model_predictions t
 GROUP BY date(t.order_date);
+
+DROP VIEW IF EXISTS view_rolling_model_performance;
+CREATE VIEW view_rolling_model_performance AS
+SELECT
+    date(order_date)                                          AS day,
+    COUNT(*)                                                  AS total,
+    SUM(actual_rto)                                           AS actual_rtos,
+    SUM(CASE WHEN pred_prob > 0.5 AND actual_rto = 1 THEN 1 ELSE 0 END) AS tp,
+    SUM(CASE WHEN pred_prob > 0.5 AND actual_rto = 0 THEN 1 ELSE 0 END) AS fp,
+    -- 7-day rolling precision using window function
+    ROUND(
+        AVG(
+            CAST(CASE WHEN pred_prob > 0.5 AND actual_rto = 1 THEN 1 ELSE 0 END AS REAL) /
+            NULLIF(CAST(CASE WHEN pred_prob > 0.5 THEN 1 ELSE 0 END AS REAL), 0)
+        ) OVER (ORDER BY date(order_date) ROWS BETWEEN 6 PRECEDING AND CURRENT ROW),
+    4) AS rolling_7d_precision
+FROM model_predictions
+GROUP BY date(order_date)
+ORDER BY day;

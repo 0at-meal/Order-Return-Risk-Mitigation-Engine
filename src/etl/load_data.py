@@ -1,27 +1,31 @@
 import pandas as pd
 import sqlite3
 import os
+import sys
 
-DB_PATH = 'rto_engine.db'
-SCHEMA_PATH = 'src/database/schema.sql'
-RAW_DATA_PATH = 'data/raw'
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')))
+from config import config
+from src.utils.logging import get_logger
+from src.pipeline.stage import pipeline_stage
+
+logger = get_logger(__name__)
 
 def init_db():
-    print("Initializing database...")
-    conn = sqlite3.connect(DB_PATH)
-    with open(SCHEMA_PATH, 'r') as f:
+    logger.info("Initializing database...")
+    conn = sqlite3.connect(config.DB_PATH)
+    with open(config.SCHEMA_PATH, 'r') as f:
         schema = f.read()
     conn.executescript(schema)
     conn.close()
-    print("Database initialized.")
+    logger.info("Database initialized.")
 
-def load_csv_to_db(csv_name, table_name, deduplicate_cols=None, rename_map=None):
-    file_path = os.path.join(RAW_DATA_PATH, csv_name)
+def load_csv_to_db(conn, csv_name, table_name, deduplicate_cols=None, rename_map=None):
+    file_path = os.path.join(config.RAW_DATA_PATH, csv_name)
     if not os.path.exists(file_path):
-        print(f"File {file_path} not found. Skipping.")
+        logger.warning(f"File {file_path} not found. Skipping.")
         return
 
-    print(f"Loading {csv_name} into {table_name}...")
+    logger.info(f"Loading {csv_name} into {table_name}...")
     df = pd.read_csv(file_path)
     df.columns = df.columns.str.strip()
     
@@ -33,18 +37,16 @@ def load_csv_to_db(csv_name, table_name, deduplicate_cols=None, rename_map=None)
         if len(existing_cols) == len(deduplicate_cols):
             df.drop_duplicates(subset=deduplicate_cols, inplace=True)
         else:
-            print(f"Warning: Could not deduplicate {csv_name}, missing columns: {set(deduplicate_cols) - set(df.columns)}")
+            logger.warning(f"Could not deduplicate {csv_name}, missing columns")
 
-    conn = sqlite3.connect(DB_PATH)
     try:
-
+        # Idempotent: delete existing rows
+        conn.execute(f"DELETE FROM {table_name}")
         df.to_sql(table_name, conn, if_exists='append', index=False)
-        print(f"Loaded {len(df)} rows into {table_name}.")
+        logger.info(f"Loaded {len(df)} rows into {table_name}.")
     except Exception as e:
-        print(f"Error loading {table_name}: {e}")
-    finally:
-        conn.commit()
-        conn.close()
+        logger.error(f"Error loading {table_name}: {e}")
+        raise
 
 def main():
     init_db()
@@ -62,13 +64,13 @@ def main():
         'pin_code': 'pincode'
     }
     
-    load_csv_to_db('product_master.csv', 'product_master', deduplicate_cols=['product_id'])
-    load_csv_to_db('pincode_master.csv', 'pincode_master', deduplicate_cols=['pincode'], rename_map=pincode_map)
-    load_csv_to_db('rto_reasons.csv', 'rto_reasons', deduplicate_cols=['rto_reason_id'])
-    load_csv_to_db('delivery_providers.csv', 'delivery_providers', deduplicate_cols=['provider_id'])
-    
-    load_csv_to_db('customers.csv', 'customers', deduplicate_cols=['customer_id'])
-    load_csv_to_db('orders.csv', 'orders', deduplicate_cols=['order_id'], rename_map=order_map)
+    with pipeline_stage('ingest', snapshot='local_csv') as conn:
+        load_csv_to_db(conn, 'product_master.csv', 'product_master', deduplicate_cols=['product_id'])
+        load_csv_to_db(conn, 'pincode_master.csv', 'pincode_master', deduplicate_cols=['pincode'], rename_map=pincode_map)
+        load_csv_to_db(conn, 'rto_reasons.csv', 'rto_reasons', deduplicate_cols=['rto_reason_id'])
+        load_csv_to_db(conn, 'delivery_providers.csv', 'delivery_providers', deduplicate_cols=['provider_id'])
+        load_csv_to_db(conn, 'customers.csv', 'customers', deduplicate_cols=['customer_id'])
+        load_csv_to_db(conn, 'orders.csv', 'orders', deduplicate_cols=['order_id'], rename_map=order_map)
 
 if __name__ == "__main__":
     main()

@@ -92,3 +92,51 @@ CREATE TABLE orders (
     FOREIGN KEY(rto_reason_id) REFERENCES rto_reasons(rto_reason_id),
     FOREIGN KEY(provider_id) REFERENCES delivery_providers(provider_id)
 );
+
+-- ─────────────────────────────────────────────────────
+-- ML EXPERIMENT TRACKING
+-- ─────────────────────────────────────────────────────
+CREATE TABLE IF NOT EXISTS model_runs (
+    run_id          INTEGER PRIMARY KEY AUTOINCREMENT,
+    run_ts          TIMESTAMP NOT NULL DEFAULT (datetime('now')),
+    model_version   TEXT NOT NULL,
+    git_sha         TEXT,
+    train_rows      INTEGER NOT NULL,
+    test_rows       INTEGER NOT NULL,
+    features        TEXT NOT NULL,
+    precision       REAL NOT NULL,
+    recall          REAL NOT NULL,
+    auc             REAL NOT NULL,
+    threshold       REAL NOT NULL DEFAULT 0.5,
+    artifact_path   TEXT NOT NULL,
+    notes           TEXT
+);
+
+-- ─────────────────────────────────────────────────────
+-- PIPELINE OBSERVABILITY
+-- ─────────────────────────────────────────────────────
+CREATE TABLE IF NOT EXISTS pipeline_runs (
+    run_id          INTEGER PRIMARY KEY AUTOINCREMENT,
+    stage           TEXT NOT NULL,
+    status          TEXT NOT NULL CHECK(status IN ('running', 'success', 'failed')),
+    started_at      TIMESTAMP NOT NULL DEFAULT (datetime('now')),
+    finished_at     TIMESTAMP,
+    rows_affected   INTEGER,
+    error_msg       TEXT,
+    data_snapshot   TEXT
+);
+
+-- ─────────────────────────────────────────────────────
+-- MISSING INDEXES (performance)
+-- ─────────────────────────────────────────────────────
+CREATE INDEX IF NOT EXISTS idx_orders_customer  ON orders(customer_id);
+CREATE INDEX IF NOT EXISTS idx_orders_pincode   ON orders(pincode);
+CREATE INDEX IF NOT EXISTS idx_orders_date      ON orders(order_date);
+CREATE INDEX IF NOT EXISTS idx_orders_product   ON orders(product_id);
+CREATE INDEX IF NOT EXISTS idx_orders_provider  ON orders(provider_id);
+
+-- ─────────────────────────────────────────────────────
+-- MISSING CONSTRAINTS (correctness)
+-- ─────────────────────────────────────────────────────
+CREATE UNIQUE INDEX IF NOT EXISTS uq_orders_uuid     ON orders(order_uuid);
+CREATE UNIQUE INDEX IF NOT EXISTS uq_customers_uuid  ON customers(customer_uuid);

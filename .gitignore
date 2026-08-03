@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Database & SQLite files
+*.db
+*.sqlite3
+rto_engine.db
+
+# IDE & Editor settings
+.vscode/
+.idea/
+.DS_Store
+
+# OS generated files
+Thumbs.db
+
+# Large dataset exports / temp files (optional)
+# data/tableau/*.csv

@@ -3,44 +3,37 @@ import sqlite3
 import pickle
 import os
 import numpy as np
+import sys
 
-DB_PATH = 'rto_engine.db'
-MODEL_PATH = 'models/hist_gbm.pkl'
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')))
+from config import config
+from src.utils.logging import get_logger
+from src.pipeline.stage import pipeline_stage
 
-def load_data():
-    conn = sqlite3.connect(DB_PATH)
+logger = get_logger(__name__)
 
+def load_data(conn):
     df = pd.read_sql("SELECT * FROM model_train_data ORDER BY order_date", conn)
-    conn.close()
     return df
 
-def batch_score():
-    if not os.path.exists(MODEL_PATH):
-        print("Model not found. Train model first.")
+def batch_score(conn):
+    if not os.path.exists(config.MODEL_PATH):
+        logger.error(f"Model not found at {config.MODEL_PATH}. Train model first.")
         return
 
-    print("Loading data and model...")
-    df = load_data()
+    logger.info("Loading data and model...")
+    df = load_data(conn)
     
-    with open(MODEL_PATH, 'rb') as f:
-        clf = pickle.load(f)
+    with open(config.MODEL_PATH, 'rb') as f:
+        pipeline = pickle.load(f)
         
     X = df.drop(columns=['order_uuid', 'is_rto', 'order_date', 'delivery_days'])
-       
-    from sklearn.preprocessing import OrdinalEncoder
+    
     cat_cols = X.select_dtypes(include=['object']).columns.tolist()
     X[cat_cols] = X[cat_cols].fillna('Missing')
-
-    split_idx = int(len(df) * 0.8)
-    X_train_part = X.iloc[:split_idx].copy()
     
-    encoder = OrdinalEncoder(handle_unknown='use_encoded_value', unknown_value=np.nan)
-    encoder.fit(X_train_part[cat_cols])
-    
-    X[cat_cols] = encoder.transform(X[cat_cols])
-    
-    print("Generating predictions...")
-    probs = clf.predict_proba(X)[:, 1]
+    logger.info("Generating predictions...")
+    probs = pipeline.predict_proba(X)[:, 1]
     
     results = pd.DataFrame({
         'order_uuid': df['order_uuid'],
@@ -51,11 +44,15 @@ def batch_score():
         'shipping_cost': 100 
     })
     
-    print("Saving predictions to 'model_predictions'...")
-    conn = sqlite3.connect(DB_PATH)
+    logger.info("Saving predictions to 'model_predictions'...")
     results.to_sql('model_predictions', conn, if_exists='replace', index=False)
-    conn.close()
-    print("Done.")
+    
+    conn.execute("CREATE INDEX IF NOT EXISTS idx_predictions_date ON model_predictions(order_date);")
+    logger.info("Done.")
+
+def main():
+    with pipeline_stage('score') as conn:
+        batch_score(conn)
 
 if __name__ == "__main__":
-    batch_score()
+    main()
